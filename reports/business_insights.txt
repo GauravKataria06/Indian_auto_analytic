@@ -1,0 +1,25 @@
+INDIAN AUTOMOBILE MARKET - BUSINESS INSIGHTS REPORT
+======================================================
+Author  : Gaurav Kataria
+Datasets: cars_ds_final, Auto_Sales_data, CAR_DETAILS_FROM_CAR_DEKHO, car_dataset_india
+
+KEY METRICS:
+- Volume Leader     : Maruti Suzuki
+- Dominant Segment  : Rs.<3L
+- Median Used Price : Rs.3.5 Lakhs
+- Top Fuel Type     : Diesel
+- Top Body Type     : SUV
+- Total Sales Value : $9,760,222
+
+KEY INSIGHTS:
+1. Maruti Suzuki dominates used car listings - highest brand loyalty in Rs.3-6L range
+2. Rs.3-6L is the most popular price segment - India is a value-driven market
+3. Petrol dominates used market; EV share growing YoY in new car market
+4. SUV is the fastest-growing body type; Tata & Mahindra leading
+5. KM driven has strong negative correlation with resale price
+6. Premium brands (BMW, Mercedes) retain value better as % of original price
+
+RECOMMENDATIONS:
+- Maruti should defend Rs.3-6L segment vs Tata's electric push
+- EV infrastructure investment critical for market share by 2027
+- Service cost is a key differentiator for resale value

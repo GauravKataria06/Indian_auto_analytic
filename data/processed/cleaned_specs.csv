@@ -1,0 +1,1268 @@
+Make,Model,Variant,Fuel_Type,Body_Type,Displacement,Power,Torque,Mileage_Num,Price_Lakh,Seating_Capacity,Drivetrain,Emission_Norm,Gears,City_Mileage,Engine_Type,Turbocharger
+Tata,Nano Genx,Xt,Petrol,Hatchback,624 cc,38PS@5500rpm,51Nm@4000rpm,23.6,2.93,4.0,RWD (Rear Wheel Drive),BS IV,4,?23.6 km/litre,,
+Tata,Nano Genx,Xe,Petrol,Hatchback,624 cc,38PS@5500rpm,51Nm@4000rpm,23.6,2.36,4.0,RWD (Rear Wheel Drive),BS IV,4,?23.6 km/litre,,
+Tata,Nano Genx,Emax Xm,CNG,Hatchback,624 cc,38PS@5500rpm,51Nm@4000rpm,,2.97,4.0,RWD (Rear Wheel Drive),BS IV,4,,,
+Tata,Nano Genx,Xta,Petrol,Hatchback,624 cc,38PS@5500rpm,51Nm@4000rpm,21.9,3.35,4.0,RWD (Rear Wheel Drive),BS IV,5,?23.6 km/litre,,
+Tata,Nano Genx,Xm,Petrol,Hatchback,624 cc,38PS@5500rpm,51Nm@4000rpm,23.6,2.72,4.0,RWD (Rear Wheel Drive),BS IV,4,?23.6 km/litre,,
+Tata,Nano Genx,Xma,Petrol,Hatchback,624 cc,38PS@5500rpm,51Nm@4000rpm,21.9,3.15,4.0,RWD (Rear Wheel Drive),BS IV,5,?23.6 km/litre,,
+Datsun,Redi-Go,D,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,2.8,5.0,FWD (Front Wheel Drive),BS IV,5,21.38 km/litre,,
+Datsun,Redi-Go,T,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,3.52,5.0,FWD (Front Wheel Drive),BS IV,5,21.38 km/litre,,
+Datsun,Redi-Go,A,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,3.33,5.0,FWD (Front Wheel Drive),BS IV,5,21.38 km/litre,,
+Datsun,Redi-Go,S,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,3.62,5.0,FWD (Front Wheel Drive),BS IV,5,21.38 km/litre,,
+Datsun,Redi-Go,1.0 S,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,22.5,3.9,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Datsun,Redi-Go,1.0 S Amt,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,23.0,4.37,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Renault,Kwid,Rxe 0.8,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,3.53,5.0,FWD (Front Wheel Drive),BS 6,6,25.17 km/litre,,
+Renault,Kwid,Std 0.8,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,2.83,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Rxl 0.8,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,3.83,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Rxt 0.8,Petrol,Hatchback,799 cc,54PS@5678rpm,72Nm@4386rpm,25.17,4.13,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Rxt 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,23.01,4.33,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Climber 1.0 Mt,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,23.01,4.54,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Rxt Amt 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,24.04,4.63,5.0,FWD (Front Wheel Drive),BS 6,,25.17 km/litre,,
+Renault,Kwid,Climber Amt 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,24.04,4.84,5.0,FWD (Front Wheel Drive),BS 6,,25.17 km/litre,,
+Renault,Kwid,Rxt (O) 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,23.01,4.41,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Rxt (O) Amt 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,23.01,4.71,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Climber (O) Mt 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,23.01,4.62,5.0,FWD (Front Wheel Drive),BS 6,5,25.17 km/litre,,
+Renault,Kwid,Climber (O) Amt 1.0,Petrol,Hatchback,999 cc,68PS@5500rpm,91Nm@4250RPM,24.04,4.92,5.0,FWD (Front Wheel Drive),BS 6,,25.17 km/litre,,
+Maruti Suzuki,Eeco,5 Str,Petrol,MPV,1196 cc,73PS@6000rpm,101Nm@3000rpm,15.0,3.52,5.0,RWD (Rear Wheel Drive),BS 6,5,12 km/litre,,
+Maruti Suzuki,Eeco,7 Str,Petrol,MPV,1196 cc,74PS@6000RPM,101Nm@3000rpm,15.0,3.81,7.0,FWD (Front Wheel Drive),BS 6,5,12 km/litre,,
+Maruti Suzuki,Eeco,5 Str With Ac+Htr,Petrol,MPV,1196 cc,73PS@6000rpm,101Nm@3000rpm,15.0,3.93,5.0,RWD (Rear Wheel Drive),BS 6,5,11 km/litre,,
+Maruti Suzuki,Eeco,5 Str With Ac+Htr Cng,CNG,MPV,1196 cc,62PS@6000rpm,85Nm@3000rpm,,4.66,5.0,RWD (Rear Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Eeco,5 Str With Htr Cng,CNG,MPV,1196 cc,62PS@6000rpm,85Nm@3000rpm,,4.25,5.0,RWD (Rear Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto K10,Lxi,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,24.07,3.78,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Maruti Suzuki,Alto K10,Vxi,Petrol,Hatchback,998 cc,68PS@6200rpm,90Nm@3500rpm,24.07,3.94,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Maruti Suzuki,Alto K10,Lx,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,24.07,3.61,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,
+Maruti Suzuki,Alto K10,Vxi (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,24.07,4.07,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Maruti Suzuki,Alto K10,Lxi Cng (O),CNG,Hatchback,998 cc,59PS@6000rpm,78Nm@3500rpm,,4.4,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Maruti Suzuki,Alto K10,Vxi Amt (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,24.07,4.39,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Datsun,Go,D,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,3.75,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Datsun,Go,T,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,4.68,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Datsun,Go,T (O),Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,5.02,5.0,FWD (Front Wheel Drive),BS IV,5,20.6 km/litre,,
+Datsun,Go,A (O),Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,5.0,5.0,FWD (Front Wheel Drive),BS IV,5,20.6 km/litre,,
+Datsun,Go,A,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,4.7,5.0,FWD (Front Wheel Drive),BS IV,5,20.6 km/litre,,
+Datsun,Go,T Vdc,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,5.28,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Datsun,Go,T (O) Vdc,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.1,5.53,5.0,FWD (Front Wheel Drive),BS IV,5,20.6 km/litre,,
+Datsun,Go,T Cvt,Petrol,Hatchback,1198 cc,78PS@5000rpm,104Nm@4000rpm,20.1,5.94,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Datsun,Go,T (O) Cvt,Petrol,Hatchback,1198 cc,78PS@5000rpm,104Nm@4000rpm,20.1,6.18,5.0,FWD (Front Wheel Drive),BS IV,5,20.6 km/litre,,
+Maruti Suzuki,Celerio Tour,H2,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.22,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio Tour,H2 Cng,CNG,Hatchback,998 cc,59bhp@6000rpm,78Nm@3500rpm,,4.81,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Era Mt,Petrol,Hatchback,1086 cc,69PS@5500rpm,99.04nm@4500RPM,20.3,4.3,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Magna Mt,Petrol,Hatchback,1086 cc,69PS@5500rpm,99.04nm@4500RPM,20.3,5.04,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Magna Mt Cng,CNG,Hatchback,1086 cc,59PS@5500RPM,99.04nm@4500RPM,,5.48,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Magna Amt,Petrol,Hatchback,1086 cc,69PS@5500rpm,10.1kgm@4500RPM,20.3,5.31,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Sportz Mt,Petrol,Hatchback,1086 cc,69PS@5500rpm,10.1kgm@4500RPM,20.3,5.13,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Sportz Mt Cng,CNG,Hatchback,1086 cc,59PS@5500RPM,8.3KGM@4500rpm,,5.79,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Sportz Amt,Petrol,Hatchback,1086 cc,69PS@5500rpm,10.1kgm@4500RPM,20.3,5.71,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Santro,Asta Mt,Petrol,Hatchback,1086 cc,69PS@5500rpm,99.04nm@4500RPM,20.3,5.56,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Tata,Tiago,Revotron Xe,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,23.0,4.6,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Tata,Tiago,Revotron Xt,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,23.0,5.2,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Tata,Tiago,Revotron Xz,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,23.0,5.7,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Tata,Tiago,Revotron Xz Plus,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,23.0,5.99,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Tata,Tiago,Revotron Xz Plus Dual Tone,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,23.0,6.1,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Tata,Tiago,Revotron Xza,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,24.0,6.2,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Tata,Tiago,Revotron Xza Plus,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,24.0,6.49,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Tata,Tiago,Revotron Xza Plus Dual Tone,Petrol,Hatchback,1199 cc,86PS@6000rpm,114NM@3300rpm,24.0,6.6,5.0,FWD (Front Wheel Drive),BS 6,5,23.84 km/litre,,
+Maruti Suzuki,Celerio X,Vxi (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.81,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Vxi,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.75,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Vxi Amt,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.18,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Vxi Amt (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.24,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Zxi,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.0,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Zxi (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.4,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Zxi Amt,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.43,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Celerio X,Zxi Amt (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.52,5.0,FWD (Front Wheel Drive),BS IV,5,23 km/litre,,
+Maruti Suzuki,Ignis,Alpha 1.2 Amt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,7.14,5.0,FWD (Front Wheel Drive),BS IV,,20.89 km/litre,,
+Maruti Suzuki,Ignis,Alpha 1.2 Mt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,6.67,5.0,FWD (Front Wheel Drive),BS IV,,20.89 km/litre,,
+Maruti Suzuki,Ignis,Delta 1.2 Amt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,6.08,5.0,FWD (Front Wheel Drive),BS IV,5,20.89 km/litre,,
+Maruti Suzuki,Ignis,Delta 1.2 Mt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,5.61,5.0,FWD (Front Wheel Drive),BS IV,5,20.89 km/litre,,
+Maruti Suzuki,Ignis,Sigma 1.2 Mt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,4.83,5.0,FWD (Front Wheel Drive),BS IV,,20.89 km/litre,,
+Maruti Suzuki,Ignis,Zeta 1.2 Amt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,6.3,5.0,FWD (Front Wheel Drive),BS IV,,15.1 km/litre,,
+Maruti Suzuki,Ignis,Zeta 1.2 Mt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.89,5.83,5.0,FWD (Front Wheel Drive),BS IV,,20.89 km/litre,,
+Renault,Triber,Rxe,Petrol,MUV,999 cc,72PS@62050rpm,96Nm@3500rpm,20.5,4.95,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Renault,Triber,Rxl,Petrol,MUV,999 cc,72PS@62050rpm,96Nm@3500rpm,20.5,5.59,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Renault,Triber,Rxt,Petrol,MUV,999 cc,72PS@62050rpm,96Nm@3500rpm,20.5,6.09,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Renault,Triber,Rxz,Petrol,MUV,999 cc,72PS@62050rpm,96Nm@3500rpm,20.5,6.63,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Premier,Rio,Gx,Petrol,SUV,1173 cc,76.6PS@5800rpm,103.9Nm@3500-4250rpm,16.0,5.06,5.0,FWD (Front Wheel Drive),BS IV,5,13 km/litre,,
+Premier,Rio,Ex,Diesel,SUV,1489 cc,64PS@4000rpm,152Nm@2500RPM,16.0,5.69,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,Yes
+Premier,Rio,Glx,Petrol,SUV,1173 cc,76.6PS@5800rpm,103.9Nm@3500-4250rpm,16.0,6.7,5.0,FWD (Front Wheel Drive),BS IV,5,13 km/litre,,
+Premier,Rio,Dx,Diesel,SUV,1489 cc,64PS@4000rpm,152Nm@2250RPM,16.0,6.03,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,Yes
+Premier,Rio,Lx,Diesel,SUV,1489 cc,64PS@4000rpm,152Nm@2250RPM,16.0,7.39,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,Yes
+Premier,Rio,Crdi4,Diesel,SUV,1248 cc,72PS@4000rpm,183Nm@1800-2400rpm,23.7,7.39,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Toyota,Etios Liva,G,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,5.2,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,V,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,5.81,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,Gd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,6.48,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,
+Toyota,Etios Liva,Vx,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,6.3,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,Vxd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.45,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,
+Toyota,Etios Liva,Vd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.04,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,Yes
+Toyota,Etios Liva,Dual Tone V,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,5.98,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,Dual Tone Vd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.21,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,Yes
+Toyota,Etios Liva,Dual Tone Vx,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,6.42,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,Dual Tone Vxd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.57,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,
+Toyota,Etios Liva,Gx,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,5.58,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,Gxd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,6.86,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,
+Toyota,Etios Liva,Vx Dual Tone Limited Edition,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,18.16,6.63,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Toyota,Etios Liva,Vxd Dual Tone Limited Edition,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.78,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,
+Nissan,Micra Active,Xl,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,18.97,5.25,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Nissan,Micra Active,Xv,Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,19.49,6.0,5.0,FWD (Front Wheel Drive),BS IV,5,19.49 km/litre,,
+Nissan,Micra Active,Xl (O),Petrol,Hatchback,1198 cc,68PS@5000rpm,104Nm@4000rpm,18.97,5.63,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Tata,Bolt,Xt Diesel,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,22.95,7.88,5.0,FWD (Front Wheel Drive),BS IV,5,"22,95 km/litre",,Yes
+Tata,Bolt,Xe Diesel,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,22.95,6.61,5.0,FWD (Front Wheel Drive),BS IV,5,"22,95 km/litre",,Yes
+Tata,Bolt,Xm Diesel,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,22.95,6.94,5.0,FWD (Front Wheel Drive),BS IV,5,"22,95 km/litre",,Yes
+Tata,Bolt,Xms Diesel,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,22.95,7.2,5.0,FWD (Front Wheel Drive),BS IV,5,"22,95 km/litre",,
+Tata,Bolt,Xt Petrol,Petrol,Hatchback,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.57,6.75,5.0,FWD (Front Wheel Drive),BS IV,5,"17,57 km/litre",,
+Tata,Bolt,Xe Petrol,Petrol,Hatchback,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.57,5.29,5.0,FWD (Front Wheel Drive),BS IV,5,"17,57 km/litre",,Yes
+Tata,Bolt,Xm Petrol,Petrol,Hatchback,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.57,5.9,5.0,FWD (Front Wheel Drive),BS IV,5,"17,57 km/litre",,Yes
+Tata,Bolt,Xms Petrol,Petrol,Hatchback,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.57,6.15,5.0,FWD (Front Wheel Drive),BS IV,5,"17,57 km/litre",,Yes
+Hyundai,Xcent Prime,Cng T + (Cng +,CNG + Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@6000rpm,,5.56,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Xcent Prime,T,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@6000rpm,15.7,5.37,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Xcent Prime,T+,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@6000rpm,,5.56,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Xcent Prime,Cng T (Cng +,CNG + Petrol,Sedan,1197 cc,81.8bhp@6000rpm,114Nm@6000rpm,,5.37,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Xcent Prime,T+ Crdi,Diesel,Sedan,1197 cc,70bhp@4000RPM,114Nm@6000rpm,20.14,6.4,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Xcent Prime,T Crdi,Diesel,Sedan,1197 cc,71PS@4000rpm,114Nm@6000rpm,20.0,6.2,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Maruti Suzuki,Dzire Tour,Ldi,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,6.54,5.0,FWD (Front Wheel Drive),BS IV,,14.6 km/litre,,Yes
+Maruti Suzuki,Dzire Tour,Lxi,Petrol,Sedan,1197 cc,83PS@6000rpm,115Nm@4000rpm,22.0,5.53,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire Tour,Lxi Cng,CNG,Sedan,1197 cc,69bhp@6000rpm,115Nm@4000rpm,,5.99,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Elite I20,Era 1.2,Petrol,Hatchback,1197 cc,84PS@6000rpm,115Nm@4000rpm,18.6,5.6,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Era 1.4 Crdi,Diesel,Hatchback,1396 cc,90PS@4000rpm,220Nm@1500rpm,22.54,6.98,5.0,FWD (Front Wheel Drive),BS IV,6,18.4 km/litre,,Yes
+Hyundai,Elite I20,Magna Plus,Petrol,Hatchback,1197 cc,84PS@6000rpm,115Nm@4000rpm,18.6,6.35,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Magna Plus Crdi,Diesel,Hatchback,1396 cc,90PS@4000rpm,220Nm@1500rpm,22.54,7.71,5.0,FWD (Front Wheel Drive),BS IV,6,18.4 km/litre,,Yes
+Hyundai,Elite I20,Sportz Plus,Petrol,Hatchback,1197 cc,84PS@6000rpm,115Nm@4000rpm,18.6,7.22,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Sportz Plus Crdi Dual Tone,Diesel,Hatchback,1396 cc,90PS@4000rpm,220Nm@1500rpm,22.54,8.76,5.0,FWD (Front Wheel Drive),BS IV,6,18.4 km/litre,,Yes
+Hyundai,Elite I20,Asta (O) 1.2,Petrol,Hatchback,1197 cc,84PS@6000rpm,114Nm@4000rpm,18.15,8.09,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Asta (O) Crdi,Diesel,Hatchback,1396 cc,90PS@4000rpm,220Nm@1500-2750rpm,22.54,9.34,5.0,FWD (Front Wheel Drive),BS IV,6,18.4 km/litre,,
+Hyundai,Elite I20,Asta (O) Cvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,115Nm@4000rpm,18.6,9.21,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Sportz Plus Dual Tone,Petrol,Hatchback,1197 cc,84PS@6000rpm,115Nm@4000rpm,18.6,7.52,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Sportz Plus Cvt,Petrol,Hatchback,1197 cc,84PS@6000rpm,115Nm@4000rpm,18.6,8.32,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,
+Hyundai,Elite I20,Sportz Plus Crdi,Diesel,Hatchback,1396 cc,90PS@4000rpm,220Nm@1500rpm,22.54,8.46,5.0,FWD (Front Wheel Drive),BS IV,6,18.4 km/litre,,Yes
+Hyundai,Aura,E 1.2 Petrol,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.5,5.8,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,S 1.2 Petrol,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.5,6.56,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,S 1.2 Amt Petrol,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.1,7.06,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,Sx 1.2 Petrol,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.5,7.3,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,Sx Plus 1.2 Amt Petrol,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.1,8.05,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,Sx (O) 1.2 Petrol,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.5,7.86,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,S 1.2 Cng Petrol (Cng +,CNG + Petrol,Sedan,1197 cc,69PS@6000rpm,95Nm@4000rpm,20.5,7.29,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,Sx Plus 1.0 Petrol,Petrol,Sedan,998 cc,100PS@6000rpm,172Nm@1500-4000rpm,20.5,8.55,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,S 1.2 Diesel,Diesel,Sedan,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,25.35,7.74,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,S 1.2 Amt Diesel,Diesel,Sedan,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,20.4,8.24,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,Sx Plus 1.2 Amt Diesel,Diesel,Sedan,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,25.4,9.23,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Aura,Sx (O) 1.2 Diesel,Diesel,Sedan,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,25.35,9.04,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Volkswagen,Polo,Trendline 1.0L (P),Petrol,Hatchback,999 cc,76PS@6200RPM,95Nm@3000-4300rpm,18.78,5.82,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Volkswagen,Polo,Comfortline 1.0 (P),Petrol,Hatchback,999 cc,76PS@6200RPM,95Nm@3000-4300rpm,18.78,6.76,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Volkswagen,Polo,Highline Plus 1.0 (P),Petrol,Hatchback,999 cc,76PS@6200RPM,95Nm@3000-4300rpm,18.78,7.76,5.0,FWD (Front Wheel Drive),BS IV,5,14 km/litre,,
+Volkswagen,Polo,Trendline 1.5L (D),Diesel,Hatchback,1498 cc,90PS@4200rpm,230Nm@1500-2500rpm,20.14,7.34,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Volkswagen,Polo,Comfortline 1.5 (D),Diesel,Hatchback,1498 cc,90PS@4200rpm,230Nm@1500-2500rpm,20.14,8.52,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Volkswagen,Polo,Highline Plus 1.5 (D),Diesel,Hatchback,1498 cc,90PS@4200rpm,230Nm@1500-2500rpm,20.14,9.32,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Volkswagen,Polo,Gt Tsi,Petrol,Hatchback,1197 cc,105PS@5000rpm,175Nm@1500-4100rpm,17.21,9.76,5.0,FWD (Front Wheel Drive),BS IV,7,17 km/litre,,
+Volkswagen,Polo,Gt Tdi,Diesel,Hatchback,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,19.91,9.88,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Maruti Suzuki,Dzire,Lxi,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,5.83,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire,Vxi,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,6.73,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire,Ldi,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,6.67,5.0,FWD (Front Wheel Drive),BS IV,5,"28,4 km/litre",,Yes
+Maruti Suzuki,Dzire,Zxi,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,7.32,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire,Vdi,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,7.58,5.0,FWD (Front Wheel Drive),BS IV,5,28.4 km/litre,,Yes
+Maruti Suzuki,Dzire,Vxi Amt,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,7.2,5.0,FWD (Front Wheel Drive),BS IV,4,16.3 km/litre,,
+Maruti Suzuki,Dzire,Zdi Amt,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,8.63,5.0,FWD (Front Wheel Drive),BS IV,5,28.4 km/litre,,Yes
+Maruti Suzuki,Dzire,Zdi,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,8.17,5.0,FWD (Front Wheel Drive),BS IV,5,"28,4 km/litre",,Yes
+Maruti Suzuki,Dzire,Zxi Plus,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,8.22,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire,Zxi At,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,7.79,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire,Zxi Plus Amt,Petrol,Sedan,1197 cc,84.3PS@6000rpm,115Nm@4000rpm,22.0,8.69,5.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Dzire,Zdi Plus,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,9.06,5.0,FWD (Front Wheel Drive),BS IV,5,"28,4 km/litre",,Yes
+Maruti Suzuki,Dzire,Vdi Amt,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,8.05,5.0,FWD (Front Wheel Drive),BS IV,5,28.4 km/litre,,Yes
+Maruti Suzuki,Dzire,Zdi Plus Amt,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@2000rpm,28.4,9.53,5.0,FWD (Front Wheel Drive),BS IV,5,28.4 km/litre,,Yes
+Ford,Freestyle,1.5L Tdci Ambiente,Diesel,Crossover,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,24.4,6.76,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.5L Tdci Titanium,Diesel,Hatchback,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,24.4,7.91,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.5L Tdci Titanium Plus,Diesel,Hatchback,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,24.4,8.36,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.2L Ti-Vct Ambiente,Petrol,Hatchback,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.0,5.91,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.2L Ti-Vct Titanium,Petrol,Hatchback,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.0,7.21,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.2L Ti-Vct Titanium Plus,Petrol,Hatchback,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.0,7.56,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.2L Ti-Vct Trend Plus,Petrol,Crossover,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.0,6.81,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Freestyle,1.5L Tdci Trend Plus,Diesel,Crossover,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,24.4,7.46,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Ameo,Trendline 1.5L Tdi,Diesel,Sedan,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,21.66,7.12,5.0,FWD (Front Wheel Drive),BS IV,,15.3 km/litre,,
+Volkswagen,Ameo,Comfortline 1.5L Tdi,Diesel,Sedan,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,21.66,8.1,5.0,FWD (Front Wheel Drive),BS IV,,15.3 km/litre,,
+Volkswagen,Ameo,Highline Plus 1.5L Tdi Dsg,Diesel,Sedan,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,21.73,10.0,5.0,FWD (Front Wheel Drive),BS IV,7,15.3 km/litre,,
+Volkswagen,Ameo,Highline Plus 1.5L Tdi,Diesel,Sedan,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,21.66,9.26,5.0,FWD (Front Wheel Drive),BS IV,,15.3 km/litre,,
+Volkswagen,Ameo,Trendline 1.0L,Petrol,Sedan,999 cc,76PS@6200RPM,95Nm@3000-4300rpm,19.0,5.94,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Ameo,Comfortline 1.0L,Petrol,Sedan,999 cc,76PS@6200RPM,95Nm@3000-4300rpm,19.0,6.65,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Ameo,Highline Plus 1.0L,Petrol,Sedan,999 cc,76PS@6200RPM,95Nm@3000-4300rpm,19.0,8.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Ameo,Gt Line Tdi Dsg,Diesel,Sedan,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,21.73,10.0,5.0,FWD (Front Wheel Drive),BS IV,7,15.3 km/litre,,
+Ford,Aspire,1.2 Ti-Vct Ambiente,Petrol,Sedan,1194 cc,96PS@6500rpm,120Nm@4250rpm,20.4,5.98,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.2 Ti-Vct Trend Plus,Petrol,Sedan,1194 cc,96PS@6500rpm,120Nm@4250rpm,20.4,6.97,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.2 Ti-Vct Trend,Petrol,Sedan,1194 cc,96PS@6500rpm,120Nm@4250rpm,20.4,6.63,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.5 Tdci Ambiente,Diesel,Sedan,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,26.1,6.99,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.5 Tdci Trend,Diesel,Sedan,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,26.1,7.37,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.5 Tdci Trend Plus,Diesel,Sedan,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,26.1,7.77,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.5 Tdci Titanium,Diesel,Sedan,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,26.1,8.17,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.5 Tdci Titanium Plus,Diesel,Sedan,1498 cc,100PS@3700RPM,215Nm@1750-3000RPM,26.1,8.62,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.2 Ti-Vct Titanium Plus,Petrol,Sedan,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.4,7.82,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.2 Ti-Vct Titanium,Petrol,Sedan,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.4,7.37,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.2 Trend Plus Cng,CNG,Sedan,1194 cc,96PS@6300rpm,120Nm@4250rpm,,7.58,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.2 Ti-Vct Blu,Petrol,Sedan,1194 cc,96PS@6500rpm,120Nm@4250rpm,19.4,7.62,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Aspire,1.5 Tdci Blu,Diesel,Sedan,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,26.1,8.42,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Toyota,Platinum Etios,G,Petrol,Sedan,1496 cc,90PS@5600rpm,132Nm@3000rpm,16.78,6.27,5.0,FWD (Front Wheel Drive),BS IV,5,"13,6 km/litre",,
+Toyota,Platinum Etios,V,Petrol,Sedan,1496 cc,90PS@5600rpm,132Nm@3000rpm,16.78,7.19,5.0,FWD (Front Wheel Drive),BS IV,5,"13,6 km/litre",,
+Toyota,Platinum Etios,Gd,Diesel,Sedan,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.35,5.0,FWD (Front Wheel Drive),BS IV,5,20.32 km/litre,,Yes
+Toyota,Platinum Etios,Vd,Diesel,Sedan,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,8.29,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,Yes
+Toyota,Platinum Etios,Vxd,Diesel,Sedan,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,8.88,5.0,FWD (Front Wheel Drive),BS IV,5,20.32 km/litre,,Yes
+Toyota,Platinum Etios,Vx,Petrol,Sedan,1496 cc,90PS@5600rpm,132Nm@3000rpm,16.78,7.78,5.0,FWD (Front Wheel Drive),BS IV,5,"13,6 km/litre",,
+Toyota,Platinum Etios,Gx,Petrol,Sedan,1496 cc,90PS@5600rpm,132Nm@3000rpm,16.78,6.9,5.0,FWD (Front Wheel Drive),BS IV,5,13.6 km/litre,,
+Toyota,Platinum Etios,Gxd,Diesel,Sedan,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,8.0,5.0,FWD (Front Wheel Drive),BS IV,5,20.3 km/litre,,Yes
+Toyota,Platinum Etios,Vxd Limited Edition,Diesel,Sedan,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,9.13,5.0,FWD (Front Wheel Drive),BS IV,5,20.32 km/litre,,Yes
+Toyota,Platinum Etios,Vx Limited Edition,Petrol,Sedan,1496 cc,90PS@5600rpm,132Nm@3000rpm,16.78,8.03,5.0,FWD (Front Wheel Drive),BS IV,5,13.6 km/litre,,
+Toyota,Etios Cross,V,Petrol,Hatchback,1496 cc,90PS@5600rpm,132Nm@3000rpm,16.78,8.02,5.0,FWD (Front Wheel Drive),BS IV,5,15 km/litre,,
+Toyota,Etios Cross,G,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,17.71,6.5,5.0,FWD (Front Wheel Drive),BS IV,5,"16,78 km/litre",,
+Toyota,Etios Cross,Vd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.98,5.0,FWD (Front Wheel Drive),BS IV,5,18.1 km/litre,,
+Toyota,Etios Cross,Gd,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,7.66,5.0,FWD (Front Wheel Drive),BS IV,5,18.1 km/litre,,
+Toyota,Etios Cross,1.2 X Edition,Petrol,Hatchback,1197 cc,80PS@5600rpm,104Nm@3100rpm,17.71,6.68,5.0,FWD (Front Wheel Drive),BS IV,5,16.78 km/litre,,
+Toyota,Etios Cross,1.4 X Edition,Diesel,Hatchback,1364 cc,68PS@3800rpm,170Nm@1800-2400rpm,23.59,8.16,5.0,FWD (Front Wheel Drive),BS IV,5,18.1 km/litre,,
+Mahindra,Verito Vibe,D2,Diesel,Hatchback,1461 cc,65PS@4000rpm,160Nm@2000rpm,20.08,6.58,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Mahindra,Verito Vibe,D4,Diesel,Hatchback,1461 cc,65PS@4000rpm,160Nm@2000rpm,20.08,6.86,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Mahindra,Verito Vibe,D6,Diesel,Hatchback,1461 cc,65PS@4000rpm,160Nm@2000rpm,20.08,7.5,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Fiat,Urban Cross,1.3 Multijet Active,Diesel,Crossover,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.0,6.78,5.0,FWD (Front Wheel Drive),BS IV,,20 km/litre,,Yes
+Fiat,Urban Cross,1.3 Multijet Dynamic,Diesel,Crossover,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.0,7.39,5.0,FWD (Front Wheel Drive),BS IV,,20 km/litre,,Yes
+Fiat,Urban Cross,1.4 T-Jet Emotion,Petrol,Crossover,1368 cc,140ps@5500rpm,210Nm@2000-4000RPM,17.1,9.78,5.0,FWD (Front Wheel Drive),BS IV,,17 km/litre,,Yes
+Fiat,Urban Cross,1.3 Multijet Emotion,Diesel,Crossover,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.0,8.1,5.0,FWD (Front Wheel Drive),BS IV,,20 km/litre,,Yes
+Toyota,Glanza,G Hybrid,Petrol,Hatchback,1197 cc,89PS@6000 rpm,113Nm@4400 rpm,23.87,7.22,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Toyota,Glanza,V,Petrol,Hatchback,1197 cc,82PS@6000 rpm,113Nm@4200 rpm,21.01,7.58,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Toyota,Glanza,G Cvt,Petrol,Hatchback,1197 cc,82PS@6000 rpm,113Nm@4200 rpm,19.56,8.3,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Toyota,Glanza,V Cvt,Petrol,Hatchback,1197 cc,82PS@6000 rpm,113Nm@4200 rpm,19.56,8.9,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Toyota,Glanza,G Mt,Petrol,Hatchback,1197 cc,82PS@6000 rpm,113Nm@4200 rpm,19.56,6.98,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Fiat,Avventura,Multijet Dynamic,Diesel,Crossover,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.5,7.96,5.0,FWD (Front Wheel Drive),BS IV,5,11.2 km/litre,,Yes
+Fiat,Avventura,Multijet Active,Diesel,Crossover,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.5,7.12,5.0,FWD (Front Wheel Drive),BS IV,5,11.2 km/litre,,Yes
+Fiat,Avventura,Multijet Emotion,Diesel,Crossover,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.5,8.76,5.0,FWD (Front Wheel Drive),BS IV,5,11.2 km/litre,,Yes
+Honda,Jazz,V Petrol,Petrol,Hatchback,1199 cc,90PS@6000rpm,110Nm@4800rpm,18.2,7.45,5.0,FWD (Front Wheel Drive),BS IV,5,11.3 km/litre,,
+Honda,Jazz,Vx Cvt,Petrol,Hatchback,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.0,9.09,5.0,FWD (Front Wheel Drive),BS IV,5,11.3 km/litre,,
+Honda,Jazz,Vx Petrol,Petrol,Hatchback,1199 cc,90PS@6000rpm,110Nm@4800rpm,18.2,7.89,5.0,FWD (Front Wheel Drive),BS IV,5,11.3 km/litre,,
+Honda,Jazz,V Cvt,Petrol,Hatchback,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.0,8.65,5.0,FWD (Front Wheel Drive),BS IV,5,11.3 km/litre,,
+Honda,Jazz,S Diesel,Diesel,Hatchback,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.3,8.16,5.0,FWD (Front Wheel Drive),BS IV,6,12 km/litre,,
+Honda,Jazz,V Diesel,Diesel,Hatchback,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.3,8.96,5.0,FWD (Front Wheel Drive),BS IV,6,12 km/litre,,
+Honda,Jazz,Vx Diesel,Diesel,Hatchback,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.3,9.4,5.0,FWD (Front Wheel Drive),BS IV,6,12 km/litre,,
+Honda,Jazz,Exclusive Edition Cvt,Petrol,Hatchback,1199 cc,89 bhp@6000rpm,110 Nm@4800rpm,18.2,9.28,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Jeep,Compass Trailhawk,2.0 Trailhawk 4X4 At,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,16.3,26.8,5.0,AWD (All Wheel Drive),BS 6,9,,,Yes
+Jeep,Compass Trailhawk,2.0 Trailhawk (O) 4X4 At,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,16.3,27.6,5.0,AWD (All Wheel Drive),BS 6,9,,,Yes
+Isuzu,Mu-X,4X2,Diesel,SUV,2999 cc,177PS@3600rpm,380Nm@1800-2800rpm,13.8,27.35,7.0,RWD (Rear Wheel Drive),BS IV,5,13.8 km/litre,,Yes
+Isuzu,Mu-X,4X4,Diesel,SUV,2999 cc,177PS@3600rpm,380Nm@1800-2800rpm,13.8,29.32,7.0,AWD (All Wheel Drive),BS IV,5,13.8 km/litre,,Yes
+Mahindra,Alturas G4,2Wd At,Diesel,,2157 cc,178bhp@400rpm,420Nm@1600-2600rpm,12.35,27.7,,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Mahindra,Alturas G4,4Wd At,Diesel,SUV,2157 cc,178Bhp @ 4000,420Nm @1600-2600,12.05,30.7,7.0,4WD,,7,,,Yes
+Volkswagen,Tiguan,Comfortline 2.0L Tdi Amt,Diesel,SUV,1968 cc,141PS@4000rpm,340Nm@1750-2750rpm,17.06,28.14,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Volkswagen,Tiguan,Highline 2.0L Tdi Amt,Diesel,SUV,1968 cc,141PS@4000rpm,340Nm@1750-2750rpm,17.06,31.54,,AWD (All Wheel Drive),BS IV,,,,Yes
+Honda,Cr-V,2Wd Petrol Cvt,Petrol,SUV,1997 cc,154PS@6500rpm,189NM@4300rpm,14.4,28.27,5.0,FWD (Front Wheel Drive),,7,,,
+Honda,Cr-V,2Wd Diesel At,Diesel,SUV,1597 cc,120PS@4000RPM,300NM@2000rpm,19.5,30.67,7.0,FWD (Front Wheel Drive),BS IV,9,,,Yes
+Honda,Cr-V,Awd Diesel At,Diesel,SUV,1597 cc,120PS@4000RPM,300NM@2000rpm,18.3,32.77,7.0,AWD (All Wheel Drive),BS IV,9,,,
+Skoda,Superb Sportline,Sportline 1.8L Tsi At,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,13.7,29.0,5.0,FWD (Front Wheel Drive),BS IV,7,11.3 km/litre,,Yes
+Skoda,Superb Sportline,Sportline 2.0L Tdi At,Diesel,Sedan,1968 cc,177PS@4000RPM,350Nm@1500-3500rpm,18.19,31.5,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Audi,A3,35 Tdi Premium Plus,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,20.38,30.21,5.0,FWD (Front Wheel Drive),BS IV,6,18 km/litre,,Yes
+Audi,A3,35 Tdi Technology,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,20.38,32.21,5.0,FWD (Front Wheel Drive),BS IV,6,18 km/litre,,Yes
+Audi,A3,35 Tfsi Premium Plus,Petrol,Sedan,1395 cc,150PS@6000RPM,250NM@1250-5000rpm,19.2,29.21,5.0,FWD (Front Wheel Drive),BS IV,7,12.4 km/litre,,
+Audi,A3,35 Tfsi Technology,Petrol,Sedan,1395 cc,150PS@6000RPM,250NM@1250-5000rpm,19.2,31.21,5.0,FWD (Front Wheel Drive),BS IV,7,12.4 km/litre,,
+Audi,Mercedes-Benz B-Class,B 180 Sport,Petrol,MPV,1595 cc,122PS@5000rpm,200Nm@1250-4000rpm,14.81,29.88,5.0,FWD (Front Wheel Drive),BS IV,7,9.5 km/litre,,
+Audi,Mercedes-Benz B-Class,B 200 Cdi Sport,Diesel,MPV,2143 cc,136PS@4400RPM,300Nm@1600-3000rpm,15.0,30.9,5.0,FWD (Front Wheel Drive),BS IV,7,11.5 km/litre,,Yes
+Audi,Mercedes-Benz B-Class,B 180 Night Edition,Petrol,MPV,1595 cc,122PS@5000rpm,200Nm@1250-4000rpm,14.81,31.99,5.0,FWD (Front Wheel Drive),BS IV,7,9.5 km/litre,,
+Audi,Mercedes-Benz B-Class,B 200 Cdi Night Edition,Diesel,MPV,2143 cc,136PS@4400RPM,300Nm@1600-3000rpm,15.0,33.03,5.0,FWD (Front Wheel Drive),BS IV,7,11.5 km/litre,,Yes
+Audi,Mercedes-Benz Cla-Class,200 Sport,Petrol,Sedan,1991 cc,183PS@5500rpm,300Nm@1200-4000rpm,15.04,35.99,5.0,FWD (Front Wheel Drive),BS IV,7,11.04 km/litre,,
+Audi,Mercedes-Benz Cla-Class,200 Cdi Style,Diesel,Sedan,2143 cc,136PS@4400RPM,300Nm@1600-3000rpm,17.9,31.72,5.0,FWD (Front Wheel Drive),BS IV,,13.9 km/litre,,Yes
+Audi,Mercedes-Benz Cla-Class,200 D Sport,Diesel,Sedan,2143 cc,136PS@4400RPM,300Nm@1600-3000rpm,17.9,36.99,5.0,FWD (Front Wheel Drive),BS IV,,13.9 km/litre,,Yes
+Skoda,Kodiaq,Style 2.0 Tdi 4X4 At,Diesel,SUV,1968 cc,177PS@4000RPM,350Nm@1500-3500rpm,18.19,33.0,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Skoda,Kodiaq,Laurin And Klement,Diesel,SUV,1968 cc,148bhp@4000RPM,340Nm@1500-3500rpm,18.19,36.79,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Skoda,Kodiaq,Corporate Edition,Diesel,SUV,1968 cc,177PS@4000RPM,350Nm@1500-3500rpm,18.19,33.0,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Dc,Avanti,Standard,Petrol,Coupe,2000 cc,250PS@5500RPM,340NM@2750-5000rpm,10.0,34.07,2.0,RWD (Rear Wheel Drive),BS IV,6,8 km/litre,,Yes
+Audi,Q3,30 Tdi Premium Fwd,Diesel,SUV,1968 cc,148hp@3500-4000rpm,340Nm@1750-2750rpm,15.73,36.77,5.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,Yes
+Audi,Q3,35 Tdi Quattro Premium Plus,Diesel,SUV,1968 cc,177PS@4200rpm,380Nm@1750-2500rpm,15.73,39.92,5.0,AWD (All Wheel Drive),BS IV,7,12 km/litre,,Yes
+Audi,Q3,35 Tdi Quattro Technology,Diesel,SUV,1968 cc,177PS@4200rpm,380Nm@1750-2500rpm,15.73,43.61,5.0,AWD (All Wheel Drive),BS IV,7,12 km/litre,,Yes
+Audi,Q3,30 Tfsi Premium,Petrol,SUV,1395 cc,150PS@4200rpm,250Nm@1750-2500rpm,16.9,34.97,5.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,Yes
+Mini,Cooper 5 Door,Cooper D,Petrol,Hatchback,1496 cc,116PS@4000rpm,270Nm@1750-2250rpm,21.15,36.0,5.0,FWD (Front Wheel Drive),BS IV,6,10.3 km/litre,,Yes
+Mini,Convertible,Cooper S,Petrol,Convertible,1998 cc,192PS@5000-6000rpm,280NM@1250-4600rpm,14.59,38.3,4.0,FWD (Front Wheel Drive),BS IV,6,,,
+Volvo,Xc40,D4 Momentum,Diesel,SUV,1969 cc,190bhp,400Nm,,39.9,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Volvo,Xc40,D4 Inscription,Diesel,SUV,1969 cc,190bhp,400Nm,,43.9,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Volvo,Xc40,T4 R-Design,Petrol,SUV,1969 cc,190PS@4000rpm,300Nm@1750rpm,,39.9,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Mini,Clubman,Cooper S,Petrol,Hatchback,1998 cc,192PS@6200RPM,280NM@1250rpm,13.8,41.2,5.0,,BS IV,,12.3 km/litre,,Yes
+Audi,A4,Premium Plus 35 Tfsi,Petrol,Sedan,1395 cc,150PS@5000-6000rpm,250Nm@1500-3500,,41.49,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Audi,A4,Technology 35 Tfsi,Petrol,Sedan,1395 cc,150PS@5000-6000rpm,250Nm@1500-3500,,45.07,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Mini,John Cooper Works,Hatch,Petrol,"Sports, Hatchback",1998 cc,231hp@5200-6200rpm,320 Nm@1450-4800rpm,16.47,43.5,2.0,FWD (Front Wheel Drive),BS 6,8,,,Yes
+Jaguar,Xe,S Petrol,Petrol,Sedan,1997 cc,250PS@5500RPM,365Nm@1500-4000rpm,11.0,44.98,5.0,RWD (Rear Wheel Drive),BS 6,8,,,
+Jaguar,Xe,S Diesel,Diesel,Sedan,1999 cc,180PS@4000rpm,430NM@1750-2500rpm,11.0,44.98,4.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Jaguar,Xe,Se Diesel,Diesel,Sedan,1999 cc,180PS@4000rpm,430NM@1750-2500rpm,11.0,46.33,4.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Jaguar,Xe,Se Petrol,Petrol,Sedan,1997 cc,250PS@5500RPM,365Nm@1500-4000rpm,11.0,46.33,5.0,RWD (Rear Wheel Drive),BS 6,8,,,
+Jaguar,Xf,2.0 Prestige,Petrol,Sedan,1999 cc,247PS@5500rpm,340Nm@1750-2000RPM,13.12,54.36,5.0,RWD (Rear Wheel Drive),BS IV,8,5.7 km/litre,,
+Jaguar,Xf,2.0 Portfolio,Petrol,Sedan,1999 cc,247PS@5500rpm,340Nm@1750-2000RPM,13.12,60.73,5.0,RWD (Rear Wheel Drive),BS IV,8,5.7 km/litre,,
+Jaguar,Xf,2.0 Portfolio Diesel,Diesel,Sedan,1999 cc,180ps@5500rpm,430Nm@1750-2000rpm,19.33,61.39,5.0,RWD (Rear Wheel Drive),BS IV,8,5.7 km/litre,,
+Jaguar,Xf,2.0 Prestige Diesel,Diesel,Sedan,1999 cc,180ps@5500rpm,430Nm@1750-2000rpm,19.33,55.07,5.0,RWD (Rear Wheel Drive),BS IV,8,5.7 km/litre,,
+Jaguar,Xf,2.0 Pure Diesel,Diesel,Sedan,1999 cc,180ps@5500rpm,430Nm@1750-2000rpm,19.33,49.77,5.0,RWD (Rear Wheel Drive),BS IV,8,5.7 km/litre,,
+Audi,A3 Cabriolet,40 Tfsi,Petrol,Convertible,1395 cc,148 bhp @ 5100 rpm,250 Nm @ 1250 RPM,19.2,50.38,4.0,FWD (Front Wheel Drive),BS IV,7,19.2 km/litre,,
+Audi,A6,Premium Plus 45 Tfsi,Petrol,Sedan,1984 cc,245PS@5000-6500rpm,370Nm@1600-4500rpm,14.11,54.42,5.0,FWD (Front Wheel Drive),BS 6,7,,,Yes
+Audi,A6,Technology 45 Tfsi,Petrol,Sedan,1984 cc,245PS@5000-6500rpm,370Nm@1600-4500rpm,14.11,59.42,5.0,FWD (Front Wheel Drive),BS 6,7,,,Yes
+Bmw,X3,Xdrive 20D Luxury Line,Diesel,SUV,1995 cc,190PS@4000rpm,400Nm@1750-2500rpm,18.56,59.3,5.0,4WD,BS IV,8,16 km/litre,,Yes
+Bmw,X3,Xdrive 30I Luxury Line,Petrol,SUV,1998 cc,248 bhp @ 5200 rpm,350 Nm @ 1450 rpm,18.56,58.8,5.0,4WD,BS IV,8,16 km/litre,,Yes
+Bmw,X3,Xdrive20D Xline,Diesel,SUV,1995 cc,190PS@4000rpm,400Nm@1750-2500rpm,18.56,56.0,5.0,4WD,BS IV,8,16 km/litre,,Yes
+Land Rover,Discovery Sport,S,Diesel,SUV,1999 cc,179PS@4000rpm,430NM@1750rpm,,57.06,7.0,4WD,BS 6,9,,2.0 Diesel,Yes
+Land Rover,Discovery Sport,R-Dynamic Se,Diesel,SUV,1999 cc,179PS@4000rpm,430NM@1750rpm,,60.89,7.0,4WD,BS 6,9,,2.0 Diesel,Yes
+Volvo,S90,D4 Inscription,Diesel,Sedan,1969 cc,190PS@4250rpm,400NM@1750rpm,,58.9,5.0,FWD (Front Wheel Drive),BS IV,,"11,44 km/litre",,Yes
+Audi,S5,Sportback,Petrol,Sedan,2995 cc,333PS@5400-6400RPM,500Nm@1370-4500rpm,13.57,72.43,5.0,AWD (All Wheel Drive),BS IV,7,,,Yes
+Bmw,X5,Xdrive30D Sport,Diesel,SUV,2993 cc,265HP@4000rpm,620Nm@1500-2500rpm,13.38,73.3,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Bmw,X5,Xdrive30D Xline,Diesel,SUV,2993 cc,265HP@4000rpm,620Nm@1500-2500rpm,13.38,82.9,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Bmw,X5,Xdrive40I M Sport,Petrol,SUV,2998 cc,340HP@4000rpm,450Nm@1500-5200rpm,11.24,82.9,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Ford,Mustang,Fastback V8,Petrol,"Sedan, Coupe",4951 cc,401PS@6550RPM,515Nm@4250-4300RPM,13.0,74.62,4.0,RWD (Rear Wheel Drive),BS IV,6,10 km/litre,,
+Jeep,Grand Cherokee,Limited,Diesel,SUV,2987 cc,240PS@3600rpm,570Nm@2000rpm,12.8,78.83,5.0,AWD (All Wheel Drive),BS IV,,12.8 km/litre,,Yes
+Jeep,Grand Cherokee,Summit,Diesel,SUV,2987 cc,240PS@3600rpm,570Nm@2000rpm,12.8,89.32,5.0,AWD (All Wheel Drive),BS IV,,12.8 km/litre,,Yes
+Jeep,Grand Cherokee,Srt,Petrol,SUV,6417 cc,468 bhp @ 6250 rpm,624 Nm @ 4100 rpm,12.8,114.0,5.0,AWD (All Wheel Drive),BS IV,8,12.8 km/litre,,Yes
+Jeep,Grand Cherokee,Summit Petrol,Petrol,SUV,3604 cc,286PS@6350rpm,347Nm@4300rpm,8.61,75.15,5.0,AWD (All Wheel Drive),BS IV,,,,Yes
+Jeep,Mercedes-Benz E-Class Cabriolet,E400,Petrol,Convertible,2996 cc,334PS@6000RPM,480Nm@1600-4000RPM,10.0,77.11,4.0,,BS IV,,4.5 km/litre,,
+Bmw,M2 Competition,Coupe,Petrol,Coupe,2979 cc,410hp@5230-7000RPM,550Nm@2350-5230rpm,9.8,81.8,4.0,RWD (Rear Wheel Drive),BS 6,7,12.5-12.7 km/litre,,
+Porsche,718,Boxster,Petrol,Convertible,1988 cc,300PS@6500rpm,380Nm@1950-4500RPM,7.4,89.95,2.0,RWD (Rear Wheel Drive),BS IV,,9 km/litre,,Yes
+Porsche,718,Cayman,Petrol,Coupe,1988 cc,300PS@6500rpm,380Nm@1950-4500RPM,7.4,85.95,2.0,RWD (Rear Wheel Drive),BS IV,,9 km/litre,,Yes
+Porsche,Mercedes-Benz Gls,350 Cdi,Diesel,SUV,2987 cc,258PS@3600rpm,619Nm@1600-2400RPM,11.6,88.2,5.0,AWD (All Wheel Drive),BS IV,7,6.5 km/litre,,
+Porsche,Mercedes-Benz Gls,63 Amg,Petrol,SUV,5461 cc,557PS@5500RPM,760Nm@5250RPM,12.0,191.99,7.0,AWD (All Wheel Drive),BS IV,7,9 km/litre,,
+Porsche,Mercedes-Benz Gls,400 4Matic,Petrol,SUV,2996 cc,333PS@5250rpm,480Nm@5250rpm,12.0,87.77,7.0,AWD (All Wheel Drive),BS IV,7,9 km/litre,,
+Porsche,Mercedes-Benz Gls,Grand Edition Petrol,Petrol,SUV,2996 cc,333PS@5250rpm,480Nm@5250rpm,12.0,86.9,7.0,AWD (All Wheel Drive),BS IV,7,9 km/litre,,
+Porsche,Mercedes-Benz Gls,Grand Edition Diesel,Diesel,SUV,2987 cc,258PS@3600rpm,619Nm@1600-2400RPM,11.6,86.9,5.0,AWD (All Wheel Drive),BS IV,7,6.5 km/litre,,
+Toyota,Land Cruiser Prado,Vx L,Diesel,SUV,2982 cc,173PS@3400rpm,410Nm@1600-2800rpm,11.13,96.3,7.0,4WD,BS IV,5,7 km/litre,,Yes
+Lexus,Rx 450H,450Hl Luxury,Petrol,SUV,3456 cc,262PS@6000rpm,335Nm@4600rpm,18.0,99.0,5.0,AWD (All Wheel Drive),BS IV,,18.8 km/litre,,
+Audi,Rs5,Coupe,Petrol,Coupe,2894 cc,450PS@5700-6700rpm,600Nm@1900-5000rpm,10.8,111.41,4.0,AWD (All Wheel Drive),BS IV,7,,,
+Bmw,7-Series,730Ld Design Pure Excellence,Diesel,Sedan,2993 cc,265PS@4000RPM,620Nm@2000-2500RPM,17.66,122.9,4.0,AWD (All Wheel Drive),BS 6,8,13.5 km/litre,,Yes
+Bmw,7-Series,730Ld Design Pure Excellence Signature,Diesel,Sedan,2993 cc,265PS@4000RPM,620Nm@2000-2500RPM,17.66,132.0,4.0,AWD (All Wheel Drive),BS 6,8,13.5 km/litre,,Yes
+Bmw,7-Series,730Ld M Sport,Diesel,Sedan,2993 cc,265PS@4000RPM,620Nm@2000-2500RPM,17.66,135.1,4.0,AWD (All Wheel Drive),BS 6,8,13.5 km/litre,,Yes
+Bmw,7-Series,740Li Design Pure Excellence Signature,Petrol,Sedan,2998 cc,340PS@5500-6500RPM,450Nm@1500-5200rpm,11.86,135.1,4.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Bmw,7-Series,745Le Xdrive,Hybrid,Sedan,2998 cc,286PS@5000-6000RPM,450Nm@1380-5000RPM,,165.0,4.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Bmw,7-Series,M760Li Xdrive,Petrol,Sedan,6592 cc,609PS@5400-6500RPM,850Nm@1550-5000RPM,7.96,242.5,4.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Audi,Q8,55 Tfsi Quattro Tiptronic,Petrol,SUV,2995 cc,340PS@5000rpm,500Nm@1370rpm,,133.6,7.0,AWD (All Wheel Drive),BS 6,8,,"Roller cam follower, continuous intake and exhaust camshaft adjustment, hydraulic valve-play compensation / 2/2 inlet/exhaust valves per cylinder",Yes
+Audi,Mercedes-Benz S-Class,S 350 D,Diesel,Sedan,2987 cc,258PS@3600rpm,620Nm@1600-2400rpm,13.5,135.58,5.0,RWD (Rear Wheel Drive),BS IV,7,9 km/litre,,
+Audi,Mercedes-Benz S-Class,S 450,Petrol,Sedan,2996 cc,333PS@6000RPM,480Nm@1600-4000RPM,7.8,139.77,5.0,RWD (Rear Wheel Drive),BS IV,7,5.4 km/litre,,
+Audi,Mercedes-Benz S-Class,Amg S 63 Coupe,Petrol,Coupe,3982 cc,450PS@5500-6000RPM,900Nm@2750-4500rpm,14.0,255.0,4.0,AWD (All Wheel Drive),BS IV,7,5.4 km/litre,,
+Maserati,Levante,Diesel,Diesel,SUV,2987 cc,275PS@4000rpm,600Nm@2000-2600rpm,7.9,145.12,4.0,AWD (All Wheel Drive),BS IV,6,5.2 km/litre,,Yes
+Maserati,Levante,Gransport,Diesel,SUV,2979 cc,350PS@5750rpm,500Nm@4500-5000rpm,7.9,148.64,4.0,AWD (All Wheel Drive),BS IV,6,5.2 km/litre,,Yes
+Maserati,Levante,Granlusson,Diesel,SUV,2979 cc,430PS@5750rpm,580Nm@4500-5000rpm,7.9,153.83,4.0,AWD (All Wheel Drive),BS IV,6,5.2 km/litre,,Yes
+Maserati,Mercedes-Benz G-Class,Amg G 63,Petrol,SUV,3982 cc,585hp@6000rpm,850Nm@2500-3500rpm,,218.75,7.0,AWD (All Wheel Drive),BS 6,9,,,
+Maserati,Mercedes-Benz G-Class,G 350D,Diesel,SUV,2925 cc,289PS@1200rpm,600Nm@2500rpm,,150.0,7.0,AWD (All Wheel Drive),BS 6,9,,,Yes
+Audi,A8 L,55 Tfsi Quattro,Petrol,Sedan,2995 cc,340PS@5000rpm,500Nm@1370rpm,,156.0,4.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Maserati,Granturismo,Sport,Petrol,Coupe,4691 cc,460PS@7000RPM,520NM@4750rpm,10.0,172.3,4.0,RWD (Rear Wheel Drive),BS IV,6,4.6 km/litre,,
+Maserati,Quattroporte,Granlusso,Diesel,Sports,2987 cc,275PS@7000rpm,600Nm@2000-2600rpm,7.9,179.0,4.0,RWD (Rear Wheel Drive),BS 6,6,5.2 km/litre,,Yes
+Lexus,Lc 500H,Coupe,Hybrid,Coupe,3456 cc,299PS@6600rpm,350Nm@5100rpm,,196.0,4.0,AWD (All Wheel Drive),BS IV,,,,
+Lexus,Mercedes-Benz Maybach,S650,Petrol,Sedan,5980 cc,630PS@4800RPM,1000Nm@2300-4300rpm,7.8,273.08,4.0,AWD (All Wheel Drive),BS IV,7,,,Yes
+Lexus,Mercedes-Benz Maybach,S560,Petrol,Sedan,4663 cc,453PS@5500RPM,700Nm@1800-3500RPM,7.8,198.9,4.0,AWD (All Wheel Drive),BS IV,9,7.81 km/litre,,Yes
+Porsche,Panamera,Turbo,Petrol,Sedan,3996 cc,550PS@6000RPM,770Nm@1960 - 4500rpm,10.63,212.63,4.0,AWD (All Wheel Drive),BS IV,7,7.1 km/litre,,
+Porsche,Panamera,Turbo Executive,Petrol,Sedan,3996 cc,550PS@6000RPM,770Nm@1960 - 4500rpm,10.63,226.13,4.0,AWD (All Wheel Drive),BS IV,7,7.1 km/litre,,
+Porsche,Panamera,Turbo Sport Turismo,Petrol,Sedan,3996 cc,550PS@6000RPM,770Nm@1960 - 4500rpm,10.63,217.47,4.0,AWD (All Wheel Drive),BS IV,7,7.1 km/litre,,
+Lexus,Lx 450D,V8,Diesel,SUV,4461 cc,261PS@6000rpm,650Nm@1600-2600rpm,18.0,232.9,7.0,FWD (Front Wheel Drive),BS IV,6,18 km/litre,,
+Lexus,Mercedes-Benz S-Class Cabriolet,S500,Petrol,Convertible,4663 cc,455PS@5500RPM,700Nm@1800-3500RPM,7.8,234.91,4.0,RWD (Rear Wheel Drive),BS IV,,5.4 km/litre,,
+Audi,R8,V10 Plus,Petrol,Coupe,5204 cc,610PS@8250rpm,560Nm@6500rpm,6.71,272.45,2.0,AWD (All Wheel Drive),BS IV,7,7.8 km/litre,,
+Lamborghini,Urus,V8,Petrol,SUV,3996 cc,650PS@6000rpm,850Nm@2250-4500rpm,7.8,300.0,5.0,AWD (All Wheel Drive),BS IV,,,,
+Bentley,Continental Gt,Coupe,Petrol,Coupe,5998 cc,590PS@6000rpm,720Nm@1800rpm,8.6,337.91,4.0,AWD (All Wheel Drive),BS IV,8,5.3 km/litre,,Yes
+Ferrari,Portofino,V8 Convertible,Petrol,Convertible,3855 cc,560PS@7500rpm,755NM@4750rpm,9.0,350.0,2.0,AWD (All Wheel Drive),BS IV,7,6 km/litre,,
+Bentley,Bentayga,W12,Petrol,SUV,5950 cc,608PS@6000RPM,900Nm@1350rpm,19.0,459.42,5.0,AWD (All Wheel Drive),BS IV,8,"9,6 km/litre",,Yes
+Bentley,Bentayga,V8,Petrol,SUV,3996 cc,550PS@6000RPM,770Nm@1350rpm,8.77,375.42,5.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Aston Martin,Db 11,V12,Petrol,Coupe,5198 cc,608PS@6500rpm,700Nm@1500rpm,,404.57,2.0,AWD (All Wheel Drive),,,6 km/litre,,
+Ferrari,458 Speciale,Coupe,Petrol,Coupe,4497 cc,605PS@9000rpm,540Nm@6000rpm,9.0,425.32,2.0,AWD (All Wheel Drive),BS IV,7,6 km/litre,,
+Ferrari,Rolls-Royce Ghost Series Ii,6.6,Petrol,Sedan,6593 cc,563PS@5250rpm,780Nm@1700rpm,17.3,467.1,5.0,RWD (Rear Wheel Drive),BS IV,8,10.5 km/litre,,
+Ferrari,Rolls-Royce Ghost Series Ii,Ewb,Petrol,Sedan,6592 cc,570 bhp @ 5250 rpm,780 Nm @ 1500-5000 rpm,7.29,532.47,5.0,RWD (Rear Wheel Drive),BS IV,8,,,
+Ferrari,Rolls-Royce Wraith,Coupe,Petrol,Coupe,6592 cc,625PS@5600rpm,800Nm@1500-5500rpm,10.2,500.26,4.0,AWD (All Wheel Drive),BS IV,8,4.7 km/litre,,
+Bentley,Mulsanne,Sedan,Petrol,Sedan,6752 cc,512PS@4200rpm,1020Nm@1750rpm,9.5,525.71,4.0,RWD (Rear Wheel Drive),BS IV,8,6.2 km/litre,,Yes
+Bentley,Rolls-Royce Cullinan,Suv,Petrol,SUV,6750 cc,563@5000rpm,850 Nm@1600rpm,22.4,695.0,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Bentley,Rolls-Royce Phantom Coupe,6.8 L,Petrol,Coupe,6749 cc,460PS@5350rpm,720Nm@3500rpm,22.8,773.13,4.0,RWD (Rear Wheel Drive),BS IV,8,10.2 km/litre,,
+Bugatti,Chiron,W16,Petrol,Sports,7993 cc,1479bhp@6700rpm,1600Nm@2000-6000rpm,5.95,1921.43,2.0,RWD (Rear Wheel Drive),BS 6,7,,,Yes
+Bugatti,Chiron,Sport,Petrol,Sports,7993 cc,1600Nm@2000-6000rpm,1479bhp@6700rpm,5.95,2121.55,2.0,RWD (Rear Wheel Drive),BS 6,7 Dual Clutch,,,Yes
+Bajaj,Qute (Re60),Qcar,Petrol,Hatchback,216 cc,13bhp@5500rpm,18.9Nm@4000rpm,35.0,2.63,4.0,RWD (Rear Wheel Drive),BS IV,5,,,
+Bajaj,Qute (Re60),Qcar Cng,CNG,Hatchback,216 cc,12bhp@5500rpm,16.1Nm@4000rpm,,2.83,4.0,RWD (Rear Wheel Drive),BS IV,5,,,
+Maruti Suzuki,Alto,Std,Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,22.05,2.95,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Std (O),Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,22.05,3.0,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Lxi,Petrol,Hatchback,796 cc,47hp@6000rpm,69Nm@3500rpm,22.05,3.53,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Lxi (O),Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,22.05,3.57,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Vxi,Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,22.05,3.76,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Lxi Cng (Cng +,CNG + Petrol,Hatchback,796 cc,47hp@6000rpm,69Nm@3500rpm,22.05,4.06,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Lxi (O) Cng (Cng +,CNG + Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,22.05,4.09,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Alto,Vxi Plus,Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,22.05,3.9,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Std,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.4,3.7,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Std (O),Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.4,3.76,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Lxi,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.4,4.09,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Lxi (O),Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.4,4.15,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Vxi,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.7,4.32,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Vxi (O),Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.7,4.38,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Vxi Ags,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.7,4.76,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Vxi+,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.7,4.56,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Vxi (O) Ags,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.7,4.82,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,S-Presso,Vxi+ Ags,Petrol,Hatchback,998 cc,67PS@5500rpm,90Nm@3500rpm,21.7,4.99,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Celerio,Lxi,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.26,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Vxi,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.65,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Vxi At,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.08,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Zxi,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.91,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Zxi (Opt),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.31,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Vxi Cng Mt,CNG,Hatchback,998 cc,59PS@6000rpm,78Nm@3500rpm,,5.3,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Celerio,Zxi Ags,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.34,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Lxi Mt (O),Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.35,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Vxi (O) Mt,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,4.72,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Vxi (O) Ags,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.15,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Maruti Suzuki,Celerio,Zxi (O) Ags,Petrol,Hatchback,998 cc,68PS@6000rpm,90Nm@3500rpm,23.1,5.43,5.0,FWD (Front Wheel Drive),BS 6,5,23 km/litre,,
+Hyundai,Grand I10 Prime,Era T Crdi,Diesel,Hatchback,1120 cc,71PS@4000rpm,16.3Nm@1500-2750RPM,,5.52,5.0,FWD (Front Wheel Drive),BS IV,5,24 km/litre,,
+Hyundai,Grand I10 Prime,Era T+ Crdi,Diesel,Hatchback,1120 cc,71PS@4000rpm,16.3Nm@1500-2750RPM,,5.69,5.0,FWD (Front Wheel Drive),BS IV,5,24 km/litre,,
+Hyundai,Grand I10 Prime,Era T Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,19.77,4.6,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10 Prime,Era T+ Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,19.77,4.78,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10 Prime,Era T+ Cng Vtvt,CNG,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,,5.46,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Grand I10 Prime,Era T Cng Vtvt,CNG,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,,5.29,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Mahindra,Kuv100 Nxt,K2 6Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,4.88,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K2+ 6Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,5.32,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K2 D 6Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,5.91,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K2+ D 6Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,6.19,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K4+ D 6Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,6.67,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K4+ 6Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,5.8,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K6+ 6Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,6.31,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K6+ D 6Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,7.55,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K8 6Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,6.94,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K8 D 6Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,7.87,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K8 6 Str Dual Tone,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,7.01,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K8 D 6 Str Dual Tone,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,7.95,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K4+ 5Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,5.73,5.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K6+ 5Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,6.31,5.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K8 5Str,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,6.87,5.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K4+ D 5Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,6.61,5.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K6+ D 5Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,7.48,5.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K8 D 5Str,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,7.81,5.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K2 D 5Str Taxi,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,5.5,5.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K2 D 6Str Taxi,Diesel,Hatchback,1198 cc,77PS@3750RPM,190NM@1750-2250RPM,25.32,5.6,6.0,FWD (Front Wheel Drive),BS IV,5,22.25 km/litre,,Yes
+Mahindra,Kuv100 Nxt,K2 5Str Cng Taxi,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,5.24,5.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Mahindra,Kuv100 Nxt,K2 6Str Cng Taxi,Petrol,Hatchback,1198 cc,82PS@5500RPM,115NM@3500-3600RPM,18.15,5.43,6.0,FWD (Front Wheel Drive),BS IV,5,15.5 km/litre,,
+Maruti Suzuki,Swift,Lxi,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,5.19,5.0,FWD (Front Wheel Drive),BS 6,5,12.6 km/litre,,
+Maruti Suzuki,Swift,Vxi,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,6.19,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Swift,Vxi Amt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,6.66,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Swift,Zxi,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,6.78,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Swift,Zxi Amt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,7.25,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Swift,Zxi Plus,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,7.58,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Swift,Ldi,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,5.99,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Maruti Suzuki,Swift,Vdi,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,6.98,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Maruti Suzuki,Swift,Vdi Amt,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,7.45,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Maruti Suzuki,Swift,Zdi,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,7.57,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Maruti Suzuki,Swift,Zdi Amt,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,8.04,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Maruti Suzuki,Swift,Zdi Plus,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,8.38,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Maruti Suzuki,Swift,Zxi Plus Amt,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,20.4,8.02,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Swift,Zdi Plus Amt,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,25.2,8.84,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Tata,Altroz,Xe Petrol,Petrol,Hatchback,1199 cc,86PS@6000rpm,113Nm@3300rpm,18.0,5.29,5.0,FWD (Front Wheel Drive),BS 6,5,,1.2 L Revotron (BS VI),
+Tata,Altroz,Xm Petrol,Petrol,Hatchback,1199 cc,86PS@6000rpm,113Nm@3300rpm,,6.15,5.0,FWD (Front Wheel Drive),BS 6,5,,1.2 L Revotron (BS VI),
+Tata,Altroz,Xt Petrol,Petrol,Hatchback,1199 cc,86PS@6000rpm,113Nm@3300rpm,,6.84,5.0,FWD (Front Wheel Drive),BS 6,5,,1.2 L Revotron (BS VI),
+Tata,Altroz,Xz Petrol,Petrol,Hatchback,1199 cc,86PS@6000rpm,113Nm@3300rpm,,7.44,5.0,FWD (Front Wheel Drive),BS 6,5,,1.2 L Revotron (BS VI),
+Tata,Altroz,Xz (O) Petrol,Petrol,Hatchback,1199 cc,86PS@6000rpm,113Nm@3300rpm,,7.69,5.0,FWD (Front Wheel Drive),BS 6,5,,1.2 L Revotron (BS VI),
+Tata,Altroz,Xe Diesel,Diesel,Hatchback,1497 cc,90PS@4000rpm,200Nm@1250-3000rpm,25.0,6.99,5.0,FWD (Front Wheel Drive),BS 6,5,,1.5L Turbocharged Revotorq (BS VI),Yes
+Tata,Altroz,Xm Diesel,Diesel,Hatchback,1497 cc,90PS@4000rpm,200Nm@1250-3000rpm,,7.75,5.0,FWD (Front Wheel Drive),BS 6,5,,1.5L Turbocharged Revotorq (BS VI),Yes
+Tata,Altroz,Xt Diesel,Diesel,Hatchback,1497 cc,90PS@4000rpm,200Nm@1250-3000rpm,,8.44,5.0,FWD (Front Wheel Drive),BS 6,5,,1.5L Turbocharged Revotorq (BS VI),Yes
+Tata,Altroz,Xz Diesel,Diesel,Hatchback,1497 cc,90PS@4000rpm,200Nm@1250-3000rpm,,9.04,5.0,FWD (Front Wheel Drive),BS 6,5,,1.5L Turbocharged Revotorq (BS VI),Yes
+Tata,Altroz,Xz (O) Diesel,Diesel,Hatchback,1497 cc,90PS@4000rpm,200Nm@1250-3000rpm,,9.29,5.0,FWD (Front Wheel Drive),BS 6,5,,1.5L Turbocharged Revotorq (BS VI),Yes
+Icml,Extreme,Ld Di Non Ac 9 Seater Bsiii,Diesel,SUV,1994 cc,101.4PS@3600RPM,240Nm@2000-2500RPM,11.12,6.42,9.0,RWD (Rear Wheel Drive),BS III,5,8.6 km/litre,,Yes
+Icml,Extreme,Ld Crdfi Non Ac 9 Seater Bsiv,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,5.9,9.0,RWD (Rear Wheel Drive),BS IV,5,8.6 km/litre,,Yes
+Icml,Extreme,Ld Di Ps Ac 9 Seater Bsiii,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,6.9,9.0,RWD (Rear Wheel Drive),BS III,5,8.6 km/litre,,Yes
+Icml,Extreme,Ld Crdfi Ps Ac 9 Seater Bsiii,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,7.88,9.0,RWD (Rear Wheel Drive),BS IV,5,8.6 km/litre,,Yes
+Icml,Extreme,Sd Di 9 Seater Bsiii,Diesel,SUV,1994 cc,101.4PS@3600RPM,240Nm@2000-2500RPM,11.12,26.51,9.0,RWD (Rear Wheel Drive),BS III,5,8.6 km/litre,,Yes
+Icml,Extreme,Ld Crdfi Ps Ac 9 Seater Bsiv,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,6.28,9.0,RWD (Rear Wheel Drive),BS IV,5,8.6 km/litre,,Yes
+Icml,Extreme,Vd Crdfi 7 Seater Bsiii,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,9.01,7.0,RWD (Rear Wheel Drive),BS III,5,8.6 km/litre,,Yes
+Icml,Extreme,Vd Di 7 Seater Bsiii,Diesel,SUV,1994 cc,101.4PS@3600RPM,240Nm@2000-2500RPM,11.12,14.65,7.0,RWD (Rear Wheel Drive),BS III,5,8.6 km/litre,,Yes
+Icml,Extreme,Sd Crdfi 9 Seater Bsiv,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,5.53,9.0,RWD (Rear Wheel Drive),BS IV,5,8.6 km/litre,,Yes
+Icml,Extreme,Vd Crdfi 7 Seater Bsiv,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,9.28,7.0,RWD (Rear Wheel Drive),BS IV,5,8.6 km/litre,,Yes
+Icml,Extreme,Sd Crdfi 9 Seater Bsiii,Diesel,SUV,1994 cc,122PS@4000RPM,270Nm@2500RPM,11.12,8.35,9.0,RWD (Rear Wheel Drive),BS III,5,8.6 km/litre,,Yes
+Tata,Tigor,Revotron Xe,Petrol,Sedan,1199 cc,86PS@6000rpm,113Nm@3300rpm,23.0,5.75,5.0,FWD (Front Wheel Drive),BS 6,5,24.12 km/litre,"Revotron 1.2 L, BS6 Engine",
+Tata,Tigor,Revotron Xm,Petrol,Sedan,1199 cc,86PS@6000rpm,113Nm@3300rpm,23.0,6.1,5.0,FWD (Front Wheel Drive),BS 6,5,24.12 km/litre,"Revotron 1.2 L, BS6 Engine",
+Tata,Tigor,Revotron Xz,Petrol,Sedan,1199 cc,86PS@6000rpm,113Nm@3300rpm,23.0,6.5,5.0,FWD (Front Wheel Drive),BS 6,5,24.12 km/litre,"Revotron 1.2 L, BS6 Engine",
+Tata,Tigor,Revotron Xz Plus,Petrol,Sedan,1199 cc,86PS@6000rpm,113Nm@3300rpm,23.0,6.99,5.0,FWD (Front Wheel Drive),BS 6,5,24.12 km/litre,"Revotron 1.2 L, BS6 Engine",
+Tata,Tigor,Revotron Xma,Petrol,Sedan,1199 cc,86PS@6000rpm,113Nm@3300rpm,23.0,6.6,5.0,FWD (Front Wheel Drive),BS 6,5,24.12 km/litre,"Revotron 1.2 L, BS6 Engine",
+Tata,Tigor,Revotron Xza Plus,Petrol,Sedan,1199 cc,86PS@6000rpm,113Nm@3300rpm,23.0,7.49,5.0,FWD (Front Wheel Drive),BS 6,5,24.12 km/litre,"Revotron 1.2 L, BS6 Engine",
+Tata,Zest,Xe Petrol,Petrol,Sedan,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.6,5.82,5.0,FWD (Front Wheel Drive),BS IV,5,13.2 km/litre,,Yes
+Tata,Zest,Xe Diesel,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,23.0,7.03,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Tata,Zest,Xm Petrol,Petrol,Sedan,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.6,6.54,5.0,FWD (Front Wheel Drive),BS IV,5,13.2 km/litre,,Yes
+Tata,Zest,Xms Petrol,Petrol,Sedan,1193 cc,90PS@5000rpm,140Nm@1500-4000rpm,17.6,6.73,5.0,FWD (Front Wheel Drive),BS IV,5,13.2 km/litre,,Yes
+Tata,Zest,Xt Petrol,Petrol,Sedan,1193 cc,90PS@5000rpm,140Nm@1750-3000rpm,17.6,7.32,5.0,FWD (Front Wheel Drive),BS IV,5,13.2 km/litre,,Yes
+Tata,Zest,Xm Diesel,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,23.0,7.67,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Tata,Zest,Xms Diesel,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,20.65,7.94,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Tata,Zest,Xt Diesel,Diesel,Sedan,1248 cc,90PS@4000rpm,200NM@1750-3000rpm,23.0,8.55,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Tata,Zest,Xma Diesel,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,23.0,8.36,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Tata,Zest,Xta Diesel,Diesel,Sedan,1248 cc,90PS@4000rpm,200NM@1750-3000rpm,23.0,9.89,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Tata,Zest,Zest Premio Edition,Diesel,Sedan,1248 cc,75PS@4000rpm,190Nm@1750-3000rpm,20.65,7.89,5.0,FWD (Front Wheel Drive),BS IV,5,19.2 km/litre,,Yes
+Honda,Amaze,S Cvt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.0,7.63,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,E Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,7.05,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,E Mt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,5.93,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,S Cvt Diesel,Diesel,Sedan,1498 cc,80PS@3600rpm,160Nm@1750rpm,23.8,8.65,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,V Cvt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.0,8.23,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,V Cvt Diesel,Diesel,Sedan,1498 cc,80PS@3600rpm,160Nm@1750rpm,23.8,9.25,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,S Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,7.85,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,Vx Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,8.93,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,V Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,8.45,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,Vx Mt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,7.81,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,V Mt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,7.33,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,S Mt Petrol,Petrol,Sedan,1198 cc,90PS@6000rpm,110Nm@4800rpm,19.5,6.73,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,Exclusive Edition Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,9.06,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,Exclusive Edition Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,7.94,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,Vx Cvt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,9.66,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,Vx Cvt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,8.64,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,Ace Edition Cvt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,9.79,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,Ace Edition Cvt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,8.77,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Honda,Amaze,Ace Edition Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,27.4,9.06,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Honda,Amaze,Ace Edition Mt Petrol,Petrol,Sedan,1199 cc,90PS@6000rpm,110Nm@4800rpm,19.5,7.94,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Gypsy,Hard Top,Petrol,SUV,1298 cc,80PS@6000rpm,103Nm@4500RPM,11.9,6.37,8.0,4WD,BS III,5,10.2 km/litre,,
+Maruti Suzuki,Gypsy,Soft Top,Petrol,SUV,1298 cc,80PS@6000rpm,103Nm@4500RPM,11.9,6.23,8.0,4WD,BS III,5,10.2 km/litre,,
+Hyundai,Venue,1.2 Kappa Mt E,Petrol,SUV,1197 cc,82hp@6000rpm,112.7Nm@4000rpm,17.52,6.55,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Venue,1.0 Turbo Gdi Mt S,Petrol,SUV,998 cc,117hp@6000rpm,172Nm@4000rpm,18.27,8.26,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Hyundai,Venue,1.4 Crdi Mt E,Diesel,SUV,1397 cc,89hp@4000rpm,220Nm@1500-2750rpm,23.7,7.8,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.0 Turbo Gdi Mt Sx,Petrol,SUV,998 cc,117bhp@6000rpm,172Nm@1500-4000rpm,18.27,9.59,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.0 Turbo Gdi Mt Sx Dual Tone,Petrol,SUV,998 cc,117hp@6000rpm,172Nm@1500-4000rpm,18.27,9.74,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.0 Turbo Gdi Mt Sx(O),Petrol,SUV,998 cc,117hp@6000rpm,1712Nm@1500-4000rpm,18.27,10.65,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.0 Turbo Gdi Dct S,Petrol,SUV,998 cc,118hp@6000rpm,172Nm@4000rpm,18.15,9.4,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Hyundai,Venue,1.0 Turbo Gdi Dct Sx Plus,Petrol,SUV,998 cc,118@6000rpm,172Nm@1500-4000rpm,18.15,11.16,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Hyundai,Venue,1.2 Kappa Mt S,Petrol,SUV,1197 cc,82hp@6000rpm,115Nm@4000rpm,17.52,7.25,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Venue,1.4 Crdi Mt S,Diesel,SUV,1397 cc,89hp@4000rpm,220Nm@1500-2750rpm,23.7,8.5,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.4 Crdi Mt Sx,Diesel,SUV,1397 cc,89hp@4000rpm,220Nm@1500-2750rpm,23.7,9.83,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.4 Crdi Mt Sx Dual Tone,Diesel,SUV,1397 cc,89hp@4000rpm,220Nm@1500-2750rpm,23.7,9.98,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Hyundai,Venue,1.4 Crdi Mt Sx(O),Diesel,SUV,1397 cc,90PS,22.4,23.7,10.89,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Tata,Nexon,Xe,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,6.95,5.0,,BS 6,,,,Yes
+Tata,Nexon,Xm,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,7.7,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,8.7,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Plus,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,9.5,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Plus Dual Tone,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,9.7,5.0,FWD (Front Wheel Drive),BS 6,,,,
+Tata,Nexon,Xz Plus (O),Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,10.4,5.0,FWD (Front Wheel Drive),BS 6,,,,
+Tata,Nexon,Xz Plus (O) Dual Tone,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,10.6,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xma,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,8.3,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,10.1,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus Dual Tone,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,10.3,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus (O),Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,11.0,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus (O) Dual Tone,Petrol,SUV,1198 cc,110PS@5000rpm,170Nm@1500-2750rpm,17.6,11.2,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xe Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,8.45,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xm Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,9.2,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,10.2,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Plus Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,11.0,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Plus Diesel Dual Tone,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,11.2,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Plus (O) Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,11.9,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xz Plus (O) Diesel Dual Tone,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,12.1,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xma Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,9.8,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,11.6,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus Diesel Dual Tone,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,11.8,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus (O) Diesel,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,12.5,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Tata,Nexon,Xza Plus (O) Diesel Dual Tone,Diesel,SUV,1497 cc,110PS@3750RPM,260Nm@1500-2750rpm,23.97,12.7,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Fiat,Linea,Active Fire,Petrol,Sedan,1368 cc,114PS@5000rpm,207Nm@4500rpm,15.7,7.16,5.0,FWD (Front Wheel Drive),BS IV,5,"11,3 km/litre",,
+Fiat,Linea,Active Multijet,Diesel,Sedan,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.4,8.62,5.0,FWD (Front Wheel Drive),BS IV,5,17.2 km/litre,,Yes
+Fiat,Linea,Dynamic Multijet,Diesel,Sedan,1248 cc,93PS@4000RPM,209Nm@2000rpm,20.4,9.32,5.0,FWD (Front Wheel Drive),BS IV,5,17.2 km/litre,,Yes
+Fiat,Linea,Emotion Multijet,Diesel,Sedan,1248 cc,93PS@5000RPM,209Nm@2000rpm,20.4,9.91,5.0,FWD (Front Wheel Drive),BS IV,5,17.2 km/litre,,Yes
+Fiat,Linea,T-Jet Emotion,Petrol,Sedan,1368 cc,114PS@5000rpm,207Nm@2200rpm,15.7,9.98,5.0,FWD (Front Wheel Drive),BS IV,5,"11,3 km/litre",,
+Mahindra,Bolero Power Plus,Zlx,Diesel,SUV,1493 cc,70ps@3600rpm,195Nm@1400-2200rpm,16.5,8.86,7.0,FWD (Front Wheel Drive),BS IV,5,12.4 km/litre,,Yes
+Mahindra,Bolero Power Plus,Slx,Diesel,SUV,1493 cc,70ps@3600rpm,195Nm@1400-2200rpm,16.5,8.51,7.0,FWD (Front Wheel Drive),BS IV,5,12.4 km/litre,,Yes
+Mahindra,Bolero Power Plus,Sle,Diesel,SUV,1493 cc,70ps@3600rpm,195Nm@1400-2200rpm,16.5,7.86,7.0,FWD (Front Wheel Drive),BS IV,5,12.4 km/litre,,Yes
+Mahindra,Bolero Power Plus,Lx,Diesel,SUV,1493 cc,70 bhp @ 3600 rpm,195Nm@1400-2200rpm,16.5,7.49,7.0,RWD (Rear Wheel Drive),BS IV,5,12.4 km/litre,,Yes
+Mahindra,Bolero Power Plus,Plus Ac Bs4 Ps,Diesel,SUV,2523 cc,63PS@3200rpm,,15.96,8.59,7.0,FWD (Front Wheel Drive),BS IV,5,9.4 km/litre,,Yes
+Mahindra,Bolero Power Plus,Plus Non Ac Bs4 Ps,Diesel,SUV,2523 cc,63.9PS@3200RPM,195Nm@1440-2200RPM,15.96,8.19,9.0,FWD (Front Wheel Drive),BS III,5,12.4 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Ldi,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,7.63,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Vdi,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,8.15,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Zdi,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,8.92,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Zdi+,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,9.88,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Zdi+ Dual Tone,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,10.04,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Zdi+ Ags,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,10.38,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Vdi Ags,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,8.65,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Zdi Ags,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,9.42,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Maruti Suzuki,Vitara Brezza,Zdi+ Dual Tone Ags,Diesel,SUV,1248 cc,90PS@4000rpm,200Nm@1750rpm,24.3,10.6,5.0,FWD (Front Wheel Drive),BS IV,5,20 km/litre,,Yes
+Hyundai,I20 Active,1.2 S,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,17.19,7.74,5.0,FWD (Front Wheel Drive),BS IV,5,15 km/litre,,
+Hyundai,I20 Active,1.2 Sx,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,17.19,8.59,5.0,FWD (Front Wheel Drive),BS IV,6,15 km/litre,,
+Hyundai,I20 Active,1.2 Sx Dual Tone,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,17.19,8.82,5.0,FWD (Front Wheel Drive),BS IV,6,15 km/litre,,
+Hyundai,I20 Active,1.4 Sx,Diesel,Hatchback,1396 cc,90PS@4000rpm,220Nm@1500-2750rpm,21.19,9.93,5.0,FWD (Front Wheel Drive),BS IV,6,21.19 km/litre,,
+Ford,Ecosport,1.5L Ti-Vct Ambiente,Petrol,SUV,1497 cc,123PS@6500rpm,150Nm@4500rpm,17.0,7.91,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Ti-Vct Trend,Petrol,SUV,1497 cc,123PS@6500rpm,150Nm@4500rpm,17.0,8.71,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Ti-Vct Titanium,Petrol,SUV,1497 cc,123PS@6500rpm,150Nm@4500rpm,17.0,9.5,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Ti-Vct Titanium Plus At,Petrol,SUV,1497 cc,123PS@6500rpm,150Nm@4500rpm,14.8,11.3,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Ford,Ecosport,1.5L Tdci Ambiente,Diesel,SUV,1498 cc,100PS@3750RPM,205Nm@1750-3250rpm,23.0,8.41,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Tdci Trend,Diesel,SUV,1498 cc,100PS@3750RPM,205Nm@1750-3250rpm,23.0,9.21,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Tdci Titanium,Diesel,SUV,1498 cc,100PS@3750RPM,205Nm@1750-3250rpm,23.0,10.0,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Tdci Titanium Plus,Diesel,SUV,1498 cc,100PS@3750RPM,205Nm@1750-3250rpm,23.0,10.9,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Ti-Vct Titanium Plus,Petrol,SUV,1497 cc,123PS@6500rpm,150Nm@4500rpm,23.0,10.0,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Tdci Titanium S,Diesel,SUV,1498 cc,100PS@3750RPM,205Nm@1750-3250rpm,23.0,11.45,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Ti-Vct Thunder Edition,Petrol,SUV,1497 cc,123PS@6500rpm,150Nm@4500rpm,23.0,10.0,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Ford,Ecosport,1.5L Tdci Thunder Edition,Diesel,SUV,1498 cc,100PS@3750RPM,205Nm@1750-3250rpm,23.0,10.9,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Renault,Duster,Rxe Petrol,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,13.87,8.0,5.0,FWD (Front Wheel Drive),BS IV,5,10.2 km/litre,,Yes
+Renault,Duster,Rxs Petrol,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,13.87,9.2,5.0,FWD (Front Wheel Drive),BS IV,5,10 km/litre,,
+Renault,Duster,Rxs (Opt) Cvt,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,13.87,10.0,5.0,FWD (Front Wheel Drive),BS IV,6,10 km/litre,,
+Renault,Duster,85 Ps Rxe Mt Diesel,Diesel,SUV,1461 cc,85PS@3750rpm,200Nm@1750rpm,19.6,9.3,5.0,FWD (Front Wheel Drive),BS IV,5,16 km/litre,,Yes
+Renault,Duster,85 Ps Rxs Mt Diesel,Diesel,SUV,1461 cc,85PS@3750rpm,200Nm@1750rpm,19.6,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,16 km/litre,,Yes
+Renault,Duster,110 Ps Rxs Mt Diesel,Diesel,SUV,1461 cc,110PS@4000rpm,245Nm@1750rpm,19.6,11.2,5.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Renault,Duster,110 Ps Rxz Mt Diesel,Diesel,SUV,1461 cc,110PS@4000rpm,245Nm@1750rpm,19.6,12.1,5.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Renault,Duster,110 Ps Rxz Amt Diesel,Diesel,SUV,1461 cc,110PS@4000rpm,245Nm@1750rpm,19.6,12.5,5.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Renault,Duster,110 Ps Rxs Awd (Opt) Diesel,Diesel,SUV,1461 cc,110PS@4000rpm,245Nm@1750rpm,19.6,12.5,5.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Hyundai,Verna,1.6 Vtvt Sx,Petrol,Sedan,1591 cc,123PS@6400rpm,151Nm@4850rpm,17.7,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Verna,1.6 Crdi Sx,Diesel,Sedan,1582 cc,128ps@4000rpm,260Nm@1500-3000rpm,23.9,11.73,5.0,FWD (Front Wheel Drive),BS IV,6,19.9 km/litre,,Yes
+Hyundai,Verna,1.6 Crdi Sx (O),Diesel,Sedan,1582 cc,128ps@4000rpm,260Nm@1500-3000rpm,23.5,13.02,5.0,FWD (Front Wheel Drive),BS IV,4,19.9 km/litre,,Yes
+Hyundai,Verna,1.6 Vtvt Sx (O),Petrol,Sedan,1591 cc,123PS@6400rpm,151Nm@4850rpm,17.7,11.73,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Verna,1.6 Crdi Sx Plus At,Diesel,Sedan,1582 cc,128ps@4000rpm,260Nm@1500-3000rpm,17.1,13.29,5.0,FWD (Front Wheel Drive),BS IV,4,14 km/litre,,
+Hyundai,Verna,1.6 Vtvt Sx(O) At,Petrol,Sedan,1591 cc,123PS@6400rpm,155Nm@4850rpm,17.7,12.88,5.0,FWD (Front Wheel Drive),BS IV,4,,,
+Hyundai,Verna,1.4 Vtvt Ex,Petrol,Sedan,1396 cc,100PS@6000rpm,133Nm@4000rpm,19.1,9.33,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Verna,1.4 Vtvt E,Petrol,Sedan,1396 cc,100PS@6000rpm,133Nm@4000rpm,19.1,8.18,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Verna,1.6 Vtvt Sx (O) Anniversary Edition,Petrol,Sedan,1591 cc,123PS@6400rpm,151Nm@4850rpm,17.7,11.79,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Verna,1.6 Vtvt Sx Plus At,Petrol,Sedan,1591 cc,123PS@6400rpm,155Nm@4850rpm,17.7,11.63,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Hyundai,Verna,1.6 Crdi Sx(O) At,Diesel,Sedan,1582 cc,128ps@4000rpm,260Nm@1500-3000rpm,17.1,14.08,5.0,FWD (Front Wheel Drive),BS IV,6,14 km/litre,,
+Hyundai,Verna,1.4 Crdi E,Diesel,Sedan,1396 cc,100PS@6000rpm,133Nm@4000rpm,,9.43,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Hyundai,Verna,1.4 Crdi Ex,Diesel,Sedan,1396 cc,100PS@6000rpm,133Nm@4000rpm,,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Mahindra,Xuv300,1.2 W4,Petrol,SUV,1197 cc,109bhp@5000RPM,200Nm@2000rpm,17.0,8.3,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.2 W6,Petrol,SUV,1197 cc,109bhp@5000RPM,200Nm@2000rpm,17.0,9.15,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.2 W8,Petrol,SUV,1197 cc,109bhp@5000RPM,200Nm@2000rpm,17.0,10.6,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.2 W8(O),Petrol,SUV,1197 cc,109bhp@5000RPM,200Nm@2000rpm,17.0,11.84,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W4,Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,8.69,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W6,Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,9.5,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W8,Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,10.95,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W8 (O),Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,12.14,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W8 Amt,Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,11.5,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W8 (O) Amt,Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,12.69,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Mahindra,Xuv300,1.5 W6 Amt,Diesel,SUV,1497 cc,115bhp@3750rpm,300Nm@1500rpm,20.0,9.99,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Renault,Lodgy,85 Ps Std,Diesel,MUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,21.04,8.63,8.0,FWD (Front Wheel Drive),BS IV,5,21.04 km/litre,,Yes
+Renault,Lodgy,85 Ps Rxe 8 Seater,Diesel,MUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,21.04,9.64,8.0,FWD (Front Wheel Drive),BS IV,5,21.04 km/litre,,
+Renault,Lodgy,Stepway Rxz 110Ps 8-Seater,Diesel,MUV,1461 cc,110PS@4000rpm,245Nm@1750rpm,19.98,12.12,,FWD (Front Wheel Drive),BS IV,6,21.04 km/litre,,
+Renault,Lodgy,Stepway Rxz 110Ps 7-Seater,Diesel,MUV,1461 cc,110PS@4000rpm,245Nm@1750rpm,19.98,12.12,7.0,FWD (Front Wheel Drive),BS IV,6,21.04 km/litre,,
+Renault,Lodgy,Stepway Rxl 85Ps 8-Seater,Diesel,MUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,21.04,10.54,8.0,FWD (Front Wheel Drive),BS IV,5,21.04 km/litre,,
+Renault,Lodgy,Stepway Rxz 85Ps 8-Seater,Diesel,MUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,21.04,11.3,8.0,FWD (Front Wheel Drive),BS IV,5,21.04 km/litre,,Yes
+Renault,Lodgy,85 Ps Rxe 7 Seater,Diesel,MUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,21.04,9.64,7.0,FWD (Front Wheel Drive),BS IV,5,21.04 km/litre,,
+Volkswagen,Vento,Trendline 1.6 (P),Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3800rpm,16.09,8.76,5.0,FWD (Front Wheel Drive),BS IV,5,12.1 km/litre,,
+Volkswagen,Vento,Highline 1.6 (P),Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3800rpm,16.09,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Vento,Comfortline 1.6 (P),Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3800rpm,16.09,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Vento,Highline 1.2 (P) Dsg,Petrol,Sedan,1197 cc,105PS@5000rpm,175Nm@1500-4100rpm,18.19,11.98,5.0,FWD (Front Wheel Drive),BS IV,7,,,
+Volkswagen,Vento,Highline Plus 1.2 (P) Dsg,Petrol,Sedan,1197 cc,105PS@5000rpm,175Nm@1500-4100rpm,18.19,14.5,5.0,FWD (Front Wheel Drive),BS IV,7,,,
+Volkswagen,Vento,Trendline 1.5 (D),Diesel,Sedan,1498 cc,105PS@4400rpm,250Nm@1500-2500rpm,20.64,9.59,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Volkswagen,Vento,Comfortline 1.5 (D),Diesel,Sedan,1498 cc,105PS@4400rpm,250Nm@1500-2500rpm,20.64,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Volkswagen,Vento,Highline 1.5 (D),Diesel,Sedan,1498 cc,105PS@4400rpm,250Nm@1500-2500rpm,20.64,12.1,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Volkswagen,Vento,Highline 1.5 (D) Dsg,Diesel,Sedan,1498 cc,105PS@4400rpm,250Nm@1500-2500rpm,21.5,13.36,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Volkswagen,Vento,Highline Plus 1.5 (D) Dsg,Diesel,Sedan,1498 cc,105PS@4400rpm,250Nm@1500-2500rpm,20.64,13.18,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Volkswagen,Vento,Gt Line (D),Diesel,Hatchback,1498 cc,110PS@4400rpm,250Nm@1500-2500rpm,19.91,14.5,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Volkswagen,Vento,Gt Line (P) Dsg,Petrol,Hatchback,1197 cc,105PS@5000rpm,175Nm@1500-4100rpm,17.21,13.18,5.0,FWD (Front Wheel Drive),BS IV,7,17 km/litre,,
+Mahindra,E2O Plus,P4,Electric,Hatchback,,25.8PS@3500rpm,70Nm@1000rpm,,8.81,4.0,RWD (Rear Wheel Drive),BS IV,,80 km/litre,,
+Mahindra,E2O Plus,P6,Electric,Hatchback,,25.8PS@3500rpm,70Nm@1000rpm,,9.57,4.0,RWD (Rear Wheel Drive),BS IV,,80 km/litre,,
+Tata,Tigor Ev,Xm+,Electric,Sedan,,41.5PS@4500rpm,105Nm@2500RPM,,9.61,5.0,FWD (Front Wheel Drive),BS VI,,,M1 Category,
+Tata,Tigor Ev,Xt+,Electric,Sedan,,41.5PS@4500rpm,105Nm@2500RPM,,9.76,5.0,FWD (Front Wheel Drive),BS VI,,,M1 Category,
+Tata,Tigor Ev,Xe+,Electric,Sedan,,41.5PS@4500rpm,105Nm@2500RPM,,9.44,5.0,FWD (Front Wheel Drive),BS VI,,,M1 Category,
+Honda,Brv,E Petrol,Petrol,SUV,1497 cc,119PS@6600rpm,145Nm@4600rpm,15.4,9.53,7.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Honda,Brv,S Petrol,Petrol,SUV,1497 cc,119PS@6600rpm,145Nm@4600rpm,15.4,10.53,7.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Honda,Brv,V Petrol,Petrol,SUV,1497 cc,119PS@6600rpm,145Nm@4600rpm,15.4,11.68,7.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Honda,Brv,Vx Petrol,Petrol,SUV,1497 cc,119PS@6600rpm,145Nm@4600rpm,15.4,12.72,7.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Honda,Brv,V Cvt Petrol,Petrol,SUV,1497 cc,119PS@6600rpm,145Nm@4600rpm,16.0,12.86,7.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Honda,Brv,S Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,21.9,11.88,7.0,FWD (Front Wheel Drive),BS IV,7,16.2 km/litre,,Yes
+Honda,Brv,V Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,21.9,12.74,7.0,FWD (Front Wheel Drive),BS IV,7,16.2 km/litre,,Yes
+Honda,Brv,Vx Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,21.9,13.83,7.0,FWD (Front Wheel Drive),BS IV,7,16.2 km/litre,,Yes
+Mahindra,Thar,Crde,Diesel,SUV,2498 cc,105 Bhp@ 3800 rpm,247Nm@1800-2000rpm,13.0,9.6,6.0,4WD,BS IV,5,,,Yes
+Mahindra,Thar,700 Special Edition,Diesel,SUV,2498 cc,105PS@3800rpm,247Nm@1800-2000rpm,13.0,9.99,6.0,4WD,BS IV,5,,,Yes
+Mahindra,Thar,Crde Abs,Diesel,SUV,2498 cc,105 Bhp@ 3800 rpm,247Nm@1800-2000rpm,13.0,9.75,6.0,4WD,BS IV,5,,,Yes
+Force,Gurkha,Xpedition 5 Door,Diesel,SUV,2596 cc,85PS@3200rpm,230Nm@1400-2400rpm,17.0,9.99,7.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Force,Gurkha,Xplorer 3 Door,Diesel,SUV,2596 cc,85PS@3200rpm,230Nm@1400-2400rpm,17.0,10.75,5.0,4WD,BS IV,6,14 km/litre,,Yes
+Force,Gurkha,Xtreme,Diesel,SUV,2149 cc,140 bhp @ 3800 rpm,321 Nm @ 1600 rpm,,12.99,5.0,AWD (All Wheel Drive),BS IV,5,,,Yes
+Force,Gurkha,Xtreme Abs,Diesel,SUV,2149 cc,140 bhp @ 3800 rpm,321 Nm @ 1600 rpm,,13.3,5.0,AWD (All Wheel Drive),BS IV,5,,,Yes
+Force,Gurkha,Xpedition 3 Door,Diesel,SUV,2596 cc,85PS@3200rpm,230Nm@1400-2400rpm,17.0,9.75,7.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Force,Gurkha,Xplorer 5 Door,Diesel,SUV,2596 cc,85PS@3200rpm,230Nm@1400-2400rpm,17.0,12.25,5.0,4WD,BS IV,6,14 km/litre,,Yes
+Maruti Suzuki,Xl6,Zeta Mt,Petrol,MPV,1462 cc,104PS@6000rpm,138Nm@4400rpm,19.01,9.85,6.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Maruti Suzuki,Xl6,Alpha Mt,Petrol,MPV,1462 cc,104PS@6000rpm,138Nm@4400rpm,19.01,10.41,6.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Maruti Suzuki,Xl6,Zeta At,Petrol,MPV,1462 cc,104PS@6000rpm,138Nm@4400rpm,17.01,10.95,6.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Maruti Suzuki,Xl6,Alpha At,Petrol,MPV,1462 cc,104PS@6000rpm,138Nm@4400rpm,17.01,11.51,6.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Fiat,Abarth Avventura,1.4 T-Jet,Petrol,Crossover,1368 cc,143PS@5500RPM,210Nm@2000-4000RPM,17.1,9.89,5.0,FWD (Front Wheel Drive),BS IV,5,17 km/litre,,Yes
+Mahindra,Tuv300 Plus,P4,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@1800-2800rpm,18.49,9.93,9.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300 Plus,P6,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@1800-2800rpm,18.49,10.3,9.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300 Plus,P8,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@1800-2800rpm,18.49,11.42,9.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Marazzo,M2 7 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,10.0,7.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M4 7 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,11.56,7.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M6 7 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,13.09,7.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M8 7 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,14.68,7.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M2 8 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,10.0,8.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M4 8 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,11.65,8.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M6 8 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,13.17,8.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Marazzo,M8 8 Str,Diesel,MPV,1497 cc,121Bhp@3500rpm,300Nm@1750-2500rpm,17.3,14.77,8.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mahindra,Scorpio,S3 2Wd,Diesel,SUV,2523 cc,75PS@3200rpm,200Nm@1400-2200rpm,15.4,10.0,9.0,FWD (Front Wheel Drive),BS IV,5,11.5 km/litre,,Yes
+Mahindra,Scorpio,4Wd Getaway,Diesel,SUV,2179 cc,121PS@4000rpm,280Nm@1800-2800rpm,10.22,12.36,5.0,4WD,BS IV,5,8.1 km/litre,,Yes
+Mahindra,Scorpio,2Wd Getaway,Diesel,SUV,2179 cc,121PS@4000rpm,280Nm@1800-2800rpm,13.5,11.23,5.0,RWD (Rear Wheel Drive),BS IV,5,9.4 km/litre,,Yes
+Mahindra,Scorpio,S5 2Wd,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@1800-2800rpm,15.4,12.2,9.0,FWD (Front Wheel Drive),BS IV,5,11.5 km/litre,,Yes
+Mahindra,Scorpio,S7 120 2Wd,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@1800-2800rpm,15.4,13.3,9.0,FWD (Front Wheel Drive),BS IV,5,11.5 km/litre,,Yes
+Mahindra,Scorpio,S7 140 2Wd,Diesel,SUV,2179 cc,140PS@3750rpm,320Nm@1500-2800rpm,15.4,13.61,9.0,FWD (Front Wheel Drive),BS IV,5,11.5 km/litre,,Yes
+Mahindra,Scorpio,S11 2Wd,Diesel,SUV,2179 cc,140PS@3750rpm,320Nm@1500-2800rpm,15.4,15.4,9.0,FWD (Front Wheel Drive),BS IV,5,11.5 km/litre,,Yes
+Mahindra,Scorpio,S11 4Wd,Diesel,SUV,2179 cc,140PS@3750rpm,320Nm@1500-2800rpm,15.4,16.63,9.0,FWD (Front Wheel Drive),BS IV,5,11.5 km/litre,,Yes
+Mahindra,Scorpio,S9 2Wd,Diesel,SUV,2179 cc,140PS@3750rpm,320Nm@1500-2800rpm,15.4,14.24,9.0,FWD (Front Wheel Drive),BS IV,6,11.5 km/litre,,Yes
+Skoda,Monte Carlo,Monte Carlo 1.5 Tdi At,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.72,14.26,5.0,FWD (Front Wheel Drive),BS IV,7,18 km/litre,,Yes
+Skoda,Monte Carlo,Monte Carlo 1.6 Mpi At,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,14.84,12.7,5.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Skoda,Monte Carlo,Monte Carlo 1.5 Tdi Mt,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.13,13.0,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Skoda,Monte Carlo,Monte Carlo 1.6 Mpi Mt,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,15.41,11.4,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Mahindra,Xuv500,G At,Petrol,SUV,2179 cc,140PS@4500rpm,320Nm@2000 - 3000rpm,13.85,16.1,7.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Mahindra,Xuv500,W7,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,15.1,14.18,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W7 At,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,15.39,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W9,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,15.89,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W9 At,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,17.1,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W11,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,17.16,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W11 At,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,18.38,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W11 (O),Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,17.41,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W11 (O) At,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,18.63,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W11 (O) Awd,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,18.52,7.0,AWD (All Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W11 (O) Awd At,Diesel,SUV,2179 cc,155PS@3750rpm,330Nm@1750-2800rpm,16.0,19.74,7.0,AWD (All Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,Xuv500,W3,Diesel,SUV,2179 cc,155PS@3750rpm,360Nm@1750-2800rpm,16.0,12.31,7.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,Yes
+Mahindra,E Verito,D4,Electric,Sedan,72 cc,41PS@3500RPM,91Nm@3000rpm,,12.93,5.0,FWD (Front Wheel Drive),,,110 km/litre,,
+Mahindra,E Verito,D2,Electric,Sedan,72 cc,41PS@3500RPM,91Nm@3000rpm,,12.67,5.0,FWD (Front Wheel Drive),,,110 km/litre,,
+Mahindra,E Verito,D6,Electric,Sedan,72 cc,41PS@3500RPM,91Nm@3000rpm,,13.03,5.0,FWD (Front Wheel Drive),,,110 km/litre,,
+Tata,Hexa,Xm Plus 4X2,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1700-2700rpm,17.6,16.39,7.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Tata,Hexa,Xt 4X4,Diesel,SUV,2179 cc,156PS@4000rpm,320Nm@1700-2700rpm,17.6,19.29,6.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Tata,Hexa,Xta 4X2,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1700-2700rpm,17.6,19.13,6.0,AWD (All Wheel Drive),BS IV,6,14 km/litre,,Yes
+Tata,Hexa,Xt 4X2,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1700-2700rpm,17.6,17.96,6.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Tata,Hexa,Xe 4X2,Diesel,SUV,2179 cc,150PS@4000rpm,320Nm@1700-2700rpm,17.6,13.72,7.0,RWD (Rear Wheel Drive),BS IV,5,14 km/litre,,Yes
+Tata,Hexa,Xm 4X2,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1700-2700rpm,17.6,15.31,7.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Tata,Hexa,Xma 4X2,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1700-2700rpm,17.6,16.56,7.0,RWD (Rear Wheel Drive),BS IV,6,14 km/litre,,Yes
+Toyota,Innova Crysta,2.4 Gx 7 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.4,16.05,7.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Toyota,Innova Crysta,2.4 Vx 7 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.0,19.27,7.0,RWD (Rear Wheel Drive),BS IV,5,12 km/litre,,Yes
+Toyota,Innova Crysta,2.4 Gx 8 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.4,16.1,8.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Toyota,Innova Crysta,2.4 Vx 8 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.4,19.32,8.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Toyota,Innova Crysta,2.4 Zx 7 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.1,21.13,7.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Toyota,Innova Crysta,2.7 Gx At 8 Str,Petrol,MUV,2694 cc,166PS@5200rpm,245Nm@4000rpm,10.83,16.2,8.0,RWD (Rear Wheel Drive),BS VI,6,11.2 km/litre,,Yes
+Toyota,Innova Crysta,2.7 Gx At 7 Str,Petrol,MUV,2694 cc,166PS@3400rpm,245Nm@1200-3400RPM,10.83,16.15,7.0,RWD (Rear Wheel Drive),BS VI,6,11.2 km/litre,,Yes
+Toyota,Innova Crysta,2.7 Zx At 7 Str,Petrol,MUV,2393 cc,164 bhp @ 5200 rpm,245 Nm @ 4000 rpm,10.75,21.03,7.0,RWD (Rear Wheel Drive),BS IV,6,11.2 km/litre,,Yes
+Toyota,Innova Crysta,2.7 Vx 7 Str,Petrol,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,11.25,18.07,7.0,RWD (Rear Wheel Drive),BS IV,5,11.2 km/litre,,Yes
+Toyota,Innova Crysta,2.7 Gx Mt 7 Str,Petrol,MUV,2755 cc,174PS@3400rpm,360Nm@1200-3400rpm,11.25,14.93,7.0,RWD (Rear Wheel Drive),BS VI,6,11.2 km/litre,,Yes
+Toyota,Innova Crysta,2.7 Gx Mt 8 Str,Petrol,MUV,2755 cc,174PS@3400rpm,360Nm@1200-3400rpm,11.25,14.98,8.0,RWD (Rear Wheel Drive),BS VI,6,11.2 km/litre,,Yes
+Toyota,Innova Crysta,Touring Sport 2.4 Vx 7 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.0,20.97,7.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Toyota,Innova Crysta,Touring Sport 2.7 Vx 7 Str,Petrol,MUV,2393 cc,166PS@5200rpm,245Nm@4000rpm,11.25,18.92,7.0,RWD (Rear Wheel Drive),BS VI,5,11.2 km/litre,,Yes
+Toyota,Innova Crysta,Touring Sport 2.7 Zx At 7 Str,Petrol,MUV,2694 cc,166PS@5200rpm,245Nm@4000rpm,10.75,21.71,7.0,RWD (Rear Wheel Drive),BS VI,6,11.2 km/litre,,Yes
+Toyota,Innova Crysta,2.4 G Plus 7 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.4,15.92,7.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Toyota,Innova Crysta,2.4 G Plus 8 Str,Diesel,MUV,2393 cc,150PS@3400rpm,343Nm@1400-2800rpm,15.1,15.87,8.0,RWD (Rear Wheel Drive),BS VI,5,12 km/litre,,Yes
+Jeep,Compass,1.4 Limited At,Petrol,SUV,1368 cc,162PS@3750rpm,250Nm@1750-2500rpm,16.3,19.96,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,1.4 Sport,Petrol,SUV,1368 cc,162PS@3750rpm,250Nm@1750-2500rpm,16.3,15.6,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,1.4 Limited (O) At,Petrol,SUV,1368 cc,162PS@3750rpm,250Nm@1750-2500rpm,14.1,20.55,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Sport,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,16.61,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Longitude,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,18.03,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Longitude (O),Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,18.88,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Jeep,Compass,2.0 Limited,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,19.73,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Limited (O),Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,20.22,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Limited 4X4,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,16.3,21.51,5.0,AWD (All Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Limited (O) 4X4,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,16.3,21.99,5.0,AWD (All Wheel Drive),BS IV,,,,Yes
+Jeep,Compass,1.4 Limited Plus At Petrol,Petrol,SUV,1368 cc,162PS@3750rpm,250Nm@1750-2500rpm,16.3,21.67,5.0,FWD (Front Wheel Drive),BS 6,7,,,Yes
+Jeep,Compass,2.0 Limited Plus 4X2 Diesel,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,21.33,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Jeep,Compass,2.0 Limited Plus 4X4 Diesel,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,16.3,23.11,5.0,AWD (All Wheel Drive),BS 6,6,,,Yes
+Jeep,Compass,2.0 Sport Plus,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,16.99,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,1.4 Sport Plus,Petrol,SUV,1368 cc,162PS@3750rpm,250Nm@1750-2500rpm,16.3,15.99,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,1.4 Longitude (O) At,Petrol,SUV,1368 cc,163PS@5500rpm,250Nm@2500-4000rpm,14.1,19.0,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,1.4 Limited (O) At Petrol Black Pack,Petrol,SUV,1368 cc,162PS@3750rpm,250Nm@1750-2500rpm,16.3,20.7,5.0,FWD (Front Wheel Drive),BS 6,7,,,Yes
+Jeep,Compass,2.0 Limited (O) Black Pack,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,20.36,5.0,FWD (Front Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Limited (O) 4X4 Black Pack,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,16.3,22.14,5.0,AWD (All Wheel Drive),BS 6,,,,Yes
+Jeep,Compass,2.0 Limited Plus 4X4 At,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,24.99,5.0,AWD (All Wheel Drive),BS 6,9,,,Yes
+Jeep,Compass,2.0 Longitude 4X4 At,Diesel,SUV,1956 cc,173PS@3750rpm,350Nm@1750-2500rpm,17.1,21.96,5.0,AWD (All Wheel Drive),BS 6,9,,,Yes
+Toyota,Corolla Altis,G Petrol,Petrol,Sedan,1798 cc,140PS@6400rpm,173Nm@4000rpm,16.7,16.45,5.0,FWD (Front Wheel Drive),BS IV,6,9.5 km/litre,,
+Toyota,Corolla Altis,G At Petrol,Petrol,Sedan,1798 cc,140PS@6400rpm,173Nm@4000rpm,16.7,18.06,5.0,FWD (Front Wheel Drive),BS IV,7,9.5 km/litre,,
+Toyota,Corolla Altis,Gl Petrol,Petrol,Sedan,1798 cc,140PS@6400rpm,173Nm@4000rpm,16.7,18.82,5.0,FWD (Front Wheel Drive),BS IV,6,9.5 km/litre,,
+Toyota,Corolla Altis,Gl Diesel,Diesel,Sedan,1364 cc,88.4PS@3800rpm,205Nm@1800-2800rpm,21.0,19.36,5.0,FWD (Front Wheel Drive),BS IV,6,18.2 km/litre,,Yes
+Toyota,Corolla Altis,G Diesel,Diesel,Sedan,1364 cc,88.4PS@3800rpm,205Nm@1800-2800rpm,21.0,17.71,5.0,FWD (Front Wheel Drive),BS IV,6,18.4 km/litre,,Yes
+Toyota,Corolla Altis,Vl At Petrol,Petrol,Sedan,1798 cc,140PS@6400rpm,173Nm@4000rpm,16.7,20.19,5.0,FWD (Front Wheel Drive),BS IV,6,9.5 km/litre,,
+Honda,Civic,1.8 V Cvt,Petrol,Sedan,1799 cc,141PS@6500rpm,174Nm@4300rpm,16.5,17.94,5.0,FWD (Front Wheel Drive),BS 6,7,,,
+Honda,Civic,1.8 Vx Cvt,Petrol,Sedan,1799 cc,141PS@6500rpm,174Nm@4300rpm,16.5,19.45,5.0,FWD (Front Wheel Drive),BS 6,7,,,
+Honda,Civic,1.8 Zx Cvt,Petrol,Sedan,1799 cc,141PS@6500rpm,174Nm@4300rpm,16.8,21.25,5.0,FWD (Front Wheel Drive),BS 6,7,,,
+Honda,Civic,1.6 Vx Mt,Diesel,Sedan,1597 cc,120ps@4000,300Nm@2000,26.8,20.55,5.0,FWD (Front Wheel Drive),BS 6,6,,,
+Honda,Civic,1.6 Zx Mt,Diesel,Sedan,1597 cc,120PS@4000RPM,300NM@2000rpm,26.8,22.35,5.0,FWD (Front Wheel Drive),BS 6,6,,,
+Mg,Zs Ev,Excite,Electric,SUV,,142.76PS@3500rpm,353Nm@5000rpm,,20.88,5.0,RWD (Rear Wheel Drive),BS 6,,,,Yes
+Mg,Zs Ev,Exclusive,Electric,SUV,,142.76PS@3500rpm,353Nm@5000rpm,,23.58,5.0,RWD (Rear Wheel Drive),BS 6,,,,Yes
+Kia,Carnival,Premium 7 Str,Diesel,MUV,2199 cc,200PS@3800rpm,440Nm@1750-2750rpm,,24.95,7.0,FWD (Front Wheel Drive),BS 6,8,,CRDi,Yes
+Kia,Carnival,Premium 8 Str,Diesel,MUV,2199 cc,200PS@3800rpm,440Nm@1750-2750rpm,,25.15,7.0,FWD (Front Wheel Drive),BS 6,8,,CRDi,Yes
+Kia,Carnival,Prestige 7 Str,Diesel,MUV,2199 cc,200PS@3800rpm,440Nm@1750-2750rpm,,28.95,7.0,FWD (Front Wheel Drive),BS 6,8,,CRDi,Yes
+Kia,Carnival,Prestige 9 (6+3) Str,Diesel,MUV,2199 cc,200PS@3800rpm,440Nm@1750-2750rpm,,29.95,7.0,FWD (Front Wheel Drive),BS 6,8,,CRDi,Yes
+Kia,Carnival,Limousine 7 Str,Diesel,MUV,2199 cc,200PS@3800rpm,440Nm@1750-2750rpm,,33.95,7.0,FWD (Front Wheel Drive),BS 6,8,,CRDi,Yes
+Skoda,Superb,Style 1.8 Tsi Mt,Petrol,Sedan,1798 cc,180PS@6200RPM,320Nm@1450-3900rpm,14.12,26.0,5.0,FWD (Front Wheel Drive),BS IV,6,10.6 km/litre,,
+Skoda,Superb,Style 1.8 Tsi At,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,14.67,27.8,5.0,FWD (Front Wheel Drive),BS IV,7,10.1 km/litre,,Yes
+Skoda,Superb,L & K 1.8 Tsi At,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,13.7,31.0,5.0,FWD (Front Wheel Drive),BS IV,7,"11,3 km/litre",,Yes
+Skoda,Superb,L & K 2.0 Tdi At,Diesel,Sedan,1968 cc,177PS@4000RPM,350Nm@1500-3500rpm,18.19,33.5,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Skoda,Superb,Style 2.0 Tdi At,Diesel,Sedan,1968 cc,177PS@4000RPM,350Nm@1500-3500rpm,18.19,30.3,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Skoda,Superb,Corporate Edition 1.8 Tsi At,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,14.67,26.0,5.0,FWD (Front Wheel Drive),BS IV,7,10.1 km/litre,,Yes
+Skoda,Superb,Corporate Edition 2.0 Tdi At,Diesel,Sedan,1968 cc,177PS@4000RPM,350Nm@1500-3500rpm,18.19,28.5,5.0,FWD (Front Wheel Drive),BS IV,6,15.1 km/litre,,Yes
+Volvo,V40,Kinetic,Diesel,Hatchback,1984 cc,150PS@150rpm,350Nm@1500-2750rpm,16.81,27.69,5.0,FWD (Front Wheel Drive),BS IV,6,"16,8 km/litre",,Yes
+Volvo,V40,R Design,Diesel,Hatchback,1984 cc,150PS@3500rpm,350Nm@1500-2750rpm,16.81,31.91,5.0,FWD (Front Wheel Drive),BS IV,6,"16,8 km/litre",,Yes
+Toyota,Fortuner,2.8 4X2 At,Diesel,SUV,2755 cc,177PS@3400rpm,450Nm@1600-2400rpm,12.9,32.05,7.0,RWD (Rear Wheel Drive),BS IV,5,12.55 km/litre,,Yes
+Toyota,Fortuner,2.8 4X2 Mt,Diesel,SUV,2755 cc,177PS@3400rpm,420Nm@1600-2400rpm,14.24,30.19,7.0,RWD (Rear Wheel Drive),BS IV,5,"12,55 km/litre",,Yes
+Toyota,Fortuner,2.8 4X4 Mt,Diesel,SUV,2755 cc,177PS@3400rpm,420Nm@1600-2400rpm,14.24,32.16,7.0,4WD,BS IV,5,"12,55 km/litre",,Yes
+Toyota,Fortuner,2.8 4X4 At,Diesel,SUV,2755 cc,177PS@3400rpm,450Nm@1600-2400rpm,12.9,33.95,7.0,4WD,BS IV,5,"12,55 km/litre",,Yes
+Toyota,Fortuner,2.7 4X2 At,Petrol,SUV,2694 cc,166PS@5200rpm,245Nm@4000rpm,10.26,29.77,7.0,RWD (Rear Wheel Drive),BS IV,5,7.8 km/litre,,Yes
+Toyota,Fortuner,2.7 4X2 Mt,Petrol,SUV,2694 cc,166PS@5200rpm,245Nm@4000rpm,10.01,28.18,7.0,RWD (Rear Wheel Drive),BS IV,5,7.8 km/litre,,Yes
+Toyota,Fortuner,Trd Celebratory Edition,Diesel,SUV,2755 cc,177PS@3400rpm,450Nm@1600-2400rpm,12.9,34.2,7.0,RWD (Rear Wheel Drive),BS IV,6,12.55 km/litre,,Yes
+Ford,Endeavour,3.2L 4X4 At Titanium Plus,Diesel,SUV,3198 cc,200PS@3000rpm,470Nm@1750-2500rpm,10.91,34.7,7.0,AWD (All Wheel Drive),BS IV,6,7.7 km/litre,,Yes
+Ford,Endeavour,2.2L 4X2 At Titanium Plus,Diesel,SUV,2198 cc,160PS@3200rpm,385Nm@1600-2500rpm,12.62,32.33,7.0,RWD (Rear Wheel Drive),BS IV,6,9.3 km/litre,,Yes
+Ford,Endeavour,2.2L 4X2 Mt Titanium,Diesel,SUV,2198 cc,160PS@3200rpm,385Nm@1600-2500rpm,12.62,29.2,7.0,RWD (Rear Wheel Drive),BS IV,6,9.3 km/litre,,Yes
+Mini,Cooper 3 Door,Cooper D,Diesel,Hatchback,1496 cc,116PS@4000rpm,270Nm@1750-2250rpm,21.15,29.9,4.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Mini,Cooper 3 Door,Cooper S,Petrol,Hatchback,1998 cc,192PS@5000-6000rpm,280NM@1250-4600rpm,15.75,34.2,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Kodiaq Scout,2.0 Tdi At,Diesel,SUV,1968 cc,148 bhp @ 3500 rpm,340 Nm @ 1750 rpm,16.25,33.99,7.0,4WD,BS 6,7,,,Yes
+Bmw,X1,Sdrive20D Expedition,Diesel,"Crossover, SUV",1995 cc,190hp@4000rpm,400Nm@1750-2500rpm,20.68,35.2,5.0,AWD (All Wheel Drive),BS IV,8,18 km/litre,,Yes
+Bmw,X1,Sdrive20D Xline,Diesel,"SUV, Crossover",1995 cc,190PS@4000rpm,400Nm@1750-2500rpm,20.68,39.3,5.0,AWD (All Wheel Drive),BS IV,8,18 km/litre,,Yes
+Bmw,X1,Xdrive20D M Sport,Diesel,"SUV, Crossover",1995 cc,190PS@4000rpm,400Nm@1750-2500rpm,20.68,45.7,5.0,AWD (All Wheel Drive),BS IV,8,18 km/litre,,Yes
+Bmw,X1,Sdrive20D M Sport,Diesel,SUV,1995 cc,187bhp@4000rpm,400Nm@1750-2500rpm,17.05,42.4,5.0,RWD (Rear Wheel Drive),BS IV,8,,,Yes
+Bmw,X1,Sdrive20I Xline,Petrol,"Crossover, SUV",1998 cc,192hp@5000rpm,280Nm@1350-4600rpm,16.3,38.3,5.0,AWD (All Wheel Drive),BS 6,7,15.71 km/litre,,Yes
+Volvo,S60,Polestar,Petrol,Sedan,1969 cc,372Ps@5700rpm,470Nm@2100-4800rpm,,56.02,5.0,FWD (Front Wheel Drive),BS IV,8,13.2 km/litre,,Yes
+Volvo,S60,Momentum,Diesel,Sedan,1984 cc,181 bhp @ 4250 rpm,400 Nm @ 1750 RPM,21.7,38.51,5.0,FWD (Front Wheel Drive),BS IV,8,,,Yes
+Bmw,3-Series,320D Sport,Diesel,Sedan,1995 cc,190PS@400RPM,400NM@1750rpm,19.62,41.4,5.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Bmw,3-Series,320D Luxury Line,Diesel,Sedan,1995 cc,190PS@400RPM,400NM@1750rpm,19.62,46.9,5.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Bmw,3-Series,330I M Sport,Petrol,Sedan,1998 cc,258PS@500RPM,400NM@1550rpm,16.13,47.9,5.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Volvo,S60 Cross Country,D4,Diesel,"Sedan, Crossover",2400 cc,190PS@4000rpm,420Nm@1500-3000rpm,19.6,44.26,4.0,AWD (All Wheel Drive),BS IV,6,15.6 km/litre,,Yes
+Audi,Q5,35 Tdi Premium Plus,Diesel,SUV,1968 cc,190PS@3800-4000rpm,400Nm@1750-2500rpm,16.9,50.21,5.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,Yes
+Audi,Q5,35 Tdi Technology,Diesel,SUV,1968 cc,190PS@3800-4000rpm,400Nm@1750-2500rpm,15.73,56.21,5.0,AWD (All Wheel Drive),BS IV,7,12 km/litre,,Yes
+Audi,Q5,45 Tfsi Premium Plus,Petrol,SUV,1984 cc,248 bhp @ 5000-6000 rpm,370 Nm @ 1600-4500 rpm,12.44,50.21,5.0,AWD (All Wheel Drive),BS IV,7,,,Yes
+Audi,Q5,45 Tfsi Technology,Petrol,SUV,1984 cc,248 bhp @ 5000-6000 rpm,370 Nm @ 1600-4500 rpm,12.44,56.21,5.0,AWD (All Wheel Drive),BS IV,7,,,Yes
+Land Rover Rover,Range Evoque,S,Diesel,SUV,1999 cc,179PS@4000rpm,430NM@1750-2500rpm,15.6,54.94,5.0,AWD (All Wheel Drive),BS 6,9,,D180,Yes
+Land Rover Rover,Range Evoque,Se R-Dynamic,Diesel,SUV,1999 cc,179PS@4000rpm,430NM@1750-2500rpm,15.6,59.85,5.0,AWD (All Wheel Drive),BS 6,9,,D180,Yes
+Land Rover Rover,Range Evoque,S Petrol,Petrol,SUV,1997 cc,245PS@5500rpm,365Nm@1500-4500rpm,,54.94,5.0,AWD (All Wheel Drive),BS 6,9,,P 250,Yes
+Land Rover Rover,Range Evoque,Se R-Dynamic Petrol,Petrol,SUV,1997 cc,245PS@5500rpm,365Nm@1500-4500rpm,,59.85,5.0,AWD (All Wheel Drive),BS 6,9,,P 250,Yes
+Land Rover Rover,Mercedes-Benz E-Class,E200,Petrol,Sedan,1991 cc,184PS@5500rpm,300Nm@1200-4000rpm,12.0,58.61,5.0,RWD (Rear Wheel Drive),BS IV,,8.5 km/litre,,
+Land Rover Rover,Mercedes-Benz E-Class,E350 D,Diesel,Sedan,2987 cc,268.7PS@3800rpm,620Nm@1600rpm,142.0,72.85,5.0,RWD (Rear Wheel Drive),BS IV,,7.45 km/litre,,Yes
+Land Rover Rover,Mercedes-Benz E-Class,E220D,Diesel,Sedan,2987 cc,268.7PS@3800rpm,620Nm@1600rpm,142.0,59.64,5.0,RWD (Rear Wheel Drive),BS IV,,,,Yes
+Land Rover Rover,Mercedes-Benz E-Class,E 63 S Amg,Petrol,Sedan,5461 cc,549bhp@5500rpm,720Nm@1750-5250RPM,8.5,150.0,4.0,AWD (All Wheel Drive),BS IV,7,4.5 km/litre,,
+Land Rover Rover,Mercedes-Benz E-Class,E200 Expression,Petrol,Sedan,1991 cc,184PS@5500rpm,300Nm@1200-4000rpm,12.0,57.5,5.0,RWD (Rear Wheel Drive),BS IV,,8.5 km/litre,,
+Land Rover Rover,Mercedes-Benz E-Class,E200 Exclusive,Petrol,Sedan,1991 cc,184PS@5500rpm,300Nm@1200-4000rpm,12.0,61.5,5.0,RWD (Rear Wheel Drive),BS IV,,8.5 km/litre,,
+Land Rover Rover,Mercedes-Benz E-Class,E220D Expression,Diesel,Sedan,2987 cc,268.7PS@3800rpm,620Nm@1600rpm,142.0,58.5,5.0,RWD (Rear Wheel Drive),BS IV,,,,Yes
+Land Rover Rover,Mercedes-Benz E-Class,E220D Exclusive,Diesel,Sedan,2987 cc,268.7PS@3800rpm,620Nm@1600rpm,142.0,62.5,5.0,RWD (Rear Wheel Drive),BS IV,,,,Yes
+Volvo,Xc60,Inscription D5,Diesel,SUV,1969 cc,233PS@4250rpm,480Nm@1750rpm,18.8,59.9,5.0,AWD (All Wheel Drive),BS IV,6,11.7 km/litre,,Yes
+Bmw,X4,Xdrive20D M Sport X,Diesel,SUV,1995 cc,188bhp@4000RPM,400NM@1750rpm,16.4,60.6,5.0,AWD (All Wheel Drive),BS 6,8,,,
+Bmw,X4,Xdrive30D M Sport X,Diesel,SUV,2993 cc,265PS@4000RPM,620Nm@2000-2500RPM,16.4,65.9,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Bmw,X4,Xdrive30I M Sport X,Petrol,SUV,1998 cc,248bhp@5200rpm,350Nm@1450rpm,13.32,63.5,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Jeep,Wrangler,Unlimited,Petrol,SUV,1999 cc,268PS@6350rpm,400Nm@4300rpm,8.4,63.94,5.0,AWD (All Wheel Drive),BS 6,8,17.5 km/litre,,Yes
+Jeep,Mercedes-Benz C-Class Cabriolet,C300,Petrol,Convertible,1991 cc,258bhp@5800-6100rpm,370Nm@1800-4000rpm,,64.26,4.0,RWD (Rear Wheel Drive),BS 6,9,,,
+Bmw,Z4 Roadster,Sdrive 20I,Petrol,"Sports, Convertible",1998 cc,197hp@4500-6500rpm,320hp@1450-2000rpm,7.6,64.9,2.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Bmw,Z4 Roadster,M 40I,Petrol,"Sports, Convertible",2998 cc,340hp@5000-6000rpm,500@1600-4500rpm,7.6,78.9,2.0,RWD (Rear Wheel Drive),BS 6,8,,,Yes
+Bmw,Mercedes-Benz V-Class,Expression Elwb,Diesel,MUV,2143 cc,163bhp@3800rpm,380Nm@1400-2400rpm,,68.4,7.0,RWD (Rear Wheel Drive),BS 6,7,,,Yes
+Bmw,Mercedes-Benz V-Class,Exclusive Lwb,Diesel,MUV,2143 cc,163bhp@3800rpm,380Nm@1400-2400rpm,,81.9,6.0,RWD (Rear Wheel Drive),BS 6,7,,,Yes
+Bmw,Mercedes-Benz V-Class,Elite,Diesel,MPV,1950 cc,163PS@4200rpm,380Nm@2400rpm,,110.0,6.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Audi,Q7,45 Tdi Premium Plus,Diesel,SUV,2967 cc,249PS@4500RPM,600Nm@1500-3000rpm,14.75,72.22,7.0,AWD (All Wheel Drive),BS IV,8,9.3 km/litre,,Yes
+Audi,Q7,45 Tdi Technology Pack,Diesel,SUV,2967 cc,249PS@4500RPM,600Nm@1500-3000rpm,14.75,80.22,7.0,AWD (All Wheel Drive),BS IV,8,9.3 km/litre,,Yes
+Audi,Q7,40 Tfsi Quattro Premium Plus,Petrol,SUV,1984 cc,252PS@4500RPM,370Nm@1600-4500rpm,11.68,69.22,7.0,AWD (All Wheel Drive),BS IV,8,,,
+Audi,Q7,40 Tfsi Quattro Technology Pack,Petrol,SUV,1984 cc,252PS@5000-6000rpm,370Nm@1600-4500rpm,,76.22,7.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Audi,Q7,45 Tdi Black Styling,Diesel,SUV,2967 cc,249PS@4500RPM,600Nm@1500-3000rpm,14.75,81.11,7.0,AWD (All Wheel Drive),BS IV,8,9.3 km/litre,,Yes
+Audi,Q7,40 Tfsi Quattro Black Styling,Petrol,SUV,1984 cc,252PS@5000-6000rpm,370Nm@1600-4500rpm,,77.11,7.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Land Rover Rover,Range Evoque Convertible,2.0 Hse Dynamic,Petrol,Convertible,1998 cc,240PS@5500rpm,340NM@1500rpm,15.7,69.53,4.0,4WD,BS IV,9,15.68 km/litre,,Yes
+Land Rover Rover,Range Velar,2.0 Diesel R-Dynamic S,Diesel,SUV,1999 cc,179PS@4000rpm,430NM@1750-2500rpm,15.7,72.47,5.0,4WD,BS IV,9,15.68 km/litre,,Yes
+Land Rover Rover,Range Velar,2.0 Petrol R-Dynamic S,Petrol,SUV,1997 cc,250PS@5500RPM,365Nm@1500rpm,12.63,72.47,5.0,4WD,BS IV,9,12.63 km/litre,,Yes
+Land Rover Rover,Mercedes-Benz E-Class All Terrain,E 220D,Diesel,SUV,1950 cc,194hp@3800rpm,400Nm@1600-2800RPM,12.06,75.0,5.0,RWD (Rear Wheel Drive),BS 6,,,,Yes
+Volvo,Xc90,D5 Inscription,Diesel,SUV,1969 cc,225PS@4250RPM,470Nm@1740RPM,17.2,87.9,7.0,AWD (All Wheel Drive),BS IV,8,13.2 km/litre,,
+Volvo,Xc90,D5 Momentum,Diesel,SUV,1969 cc,225PS@4250RPM,470Nm@1740RPM,17.2,80.9,7.0,AWD (All Wheel Drive),BS IV,8,13.2 km/litre,,
+Volvo,Xc90,T8 Excellence,Hybrid,SUV,1969 cc,407ps@5700rpm,640Nm@2200rpm,,131.24,4.0,AWD (All Wheel Drive),BS IV,8,5 km/litre,,
+Volvo,Xc90,T8 Inscription,Hybrid,SUV,1969 cc,320bhp,240Nm,17.2,96.65,7.0,AWD (All Wheel Drive),BS IV,8,,,
+Volvo,Xc90,D5 R-Design,Diesel,SUV,1969 cc,235 bhp @ 4250 rpm,480 Nm @ 1750 rpm,17.2,84.92,7.0,AWD (All Wheel Drive),BS IV,8,13.2 km/litre,,
+Land Rover Rover,Range Sport,5.0L V8 Svr Petrol,Petrol,SUV,4999 cc,567bhp@6000-6500rpm,700Nm@3500-4000rpm,,205.18,5.0,4WD,,,,,
+Land Rover Rover,Range Sport,2.0L S Petrol,Petrol,SUV,1997 cc,296bhp@5500rpm,400Nm@1500-4000rpm,,86.71,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range Sport,2.0L Se Petrol,Petrol,SUV,1997 cc,296bhp@5500rpm,400Nm@1500-4000rpm,,94.48,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range Sport,3.0L V6 Se Petrol,Petrol,SUV,2995 cc,335bhp@6500RPM,450Nm@3500-5000RPM,,114.77,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range Sport,2.0L Hse Petrol,Petrol,SUV,1997 cc,296bhp@5500rpm,400Nm@1500-4000rpm,,156.0,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range Sport,3.0L V6 Hse Petrol,Petrol,SUV,2995 cc,335bhp@6500RPM,450Nm@3500-5000RPM,,132.29,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range Sport,5.0L V8 Autobiography Dynamic Petrol,Petrol,SUV,4999 cc,518bhp@6000-6500rpm,625Nm@2500-5500rpm,,179.4,5.0,4WD,,,,,
+Land Rover Rover,Range Sport,3.0L Tdv6 S Diesel,Diesel,SUV,2993 cc,254 bhp @ 4000 rpm,600Nm @ 1750-2250 rpm,,103.74,5.0,FWD (Front Wheel Drive),BS IV,8,,,Yes
+Land Rover Rover,Range Sport,3.0L Tdv6 Se Diesel,Diesel,SUV,2993 cc,254 bhp @ 4000 rpm,600Nm @ 1750-2250 rpm,,119.13,5.0,FWD (Front Wheel Drive),BS IV,8,,,Yes
+Land Rover Rover,Range Sport,4.4L Sdv8 Hse Diesel,Diesel,SUV,4367 cc,335bhp@3500rpm,740Nm@2250rpm,11.5,149.09,7.0,4WD,BS IV,8,5.9 km/litre,,Yes
+Jaguar,Xj,3.0L,Diesel,Sedan,2993 cc,274PS@4000RPM,600Nm@3500rpm,12.9,97.39,5.0,AWD (All Wheel Drive),BS IV,8,9.5 km/litre,,Yes
+Jaguar,Xj,3.0L Portfolio,Diesel,Sedan,2993 cc,274PS@4000RPM,600Nm@3500rpm,12.9,107.25,5.0,AWD (All Wheel Drive),BS IV,8,9.5 km/litre,,Yes
+Jaguar,Xj,50,Diesel,Sedan,2993 cc,302bhp@4000RPM,689Nm@1800rpm,12.9,111.3,5.0,AWD (All Wheel Drive),BS IV,8,9.5 km/litre,,Yes
+Porsche,Cayenne,E-Hybrid,Hybrid,SUV,2995 cc,340bhp@6400RPM,450Nm@5300RPM,3.4,158.06,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Porsche,Cayenne,Turbo,Petrol,SUV,3996 cc,550bhp@6000RPM,770Nm@4500RPM,16.2,192.1,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Porsche,Cayenne,Base,Petrol,SUV,2995 cc,335PS@5300rpm,450Nm@1340 - 5300rpm,,119.36,5.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Maserati,Ghibli,Diesel,Diesel,,2987 cc,275PS@4000rpm,570Nm@2000-2600rpm,,133.88,5.0,,BS IV,8,,,
+Maserati,Ghibli,Gransport,Diesel,,2987 cc,275bhp@4000RPM,600Nm@2000rpm,,138.82,5.0,,BS IV,8,,,Yes
+Maserati,Ghibli,Granlusso,Diesel,,2987 cc,275bhp@4000RPM,600Nm@2000rpm,,142.48,5.0,,BS IV,8,,,Yes
+Toyota,Land Cruiser,Vx,Diesel,SUV,4461 cc,265PS@3400rpm,650Nm@1600-2600rpm,9.0,146.99,7.0,AWD (All Wheel Drive),BS IV,6,5.3 km/litre,,Yes
+Audi,Rs7,Sportback,Petrol,"Sedan, Coupe",3993 cc,560PS@6600RPM,700Nm@1750-5500rpm,9.8,170.72,4.0,AWD (All Wheel Drive),BS IV,8,5.6 km/litre,,
+Land Rover Rover,Range,5.0L V8 Autobiography Petrol,Petrol,SUV,4999 cc,518bhp@6000-6500rpm,625Nm@2500-5500rpm,9.6,260.38,7.0,4WD,BS IV,8,4.4 km/litre,,
+Land Rover Rover,Range,5.0L V8 Svautobiography Dynamic Petrol,Petrol,SUV,4999 cc,558PS@6000-6500rpm,700Nm@3500-5000rpm,9.6,325.22,5.0,4WD,BS IV,8,4.4 km/litre,,
+Land Rover Rover,Range,3.0L V6 Vogue Lwb Petrol,Petrol,SUV,2995 cc,335bhp@6500RPM,450Nm@3500-5000RPM,11.6,195.27,7.0,4WD,BS IV,8,8.1 km/litre,,Yes
+Land Rover Rover,Range,5.0L V8 Svautobiography Lwb Petrol,Petrol,SUV,4999 cc,558bhp@6000-6500RPM,700Nm@3500-5000rpm,10.0,405.0,5.0,4WD,BS IV,,8 km/litre,,Yes
+Land Rover Rover,Range,3.0L Tdv6 Vogue Diesel,Diesel,SUV,2993 cc,254bhp@3750rpm,600Nm@1750-2250rpm,,181.85,5.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range,3.0L Tdv6 Vogue Lwb Diesel,Diesel,SUV,2993 cc,254bhp@3750rpm,600Nm@1750-2250rpm,,195.27,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range,4.4L Sdv8 Autobiography Lwb Diesel,Diesel,SUV,4367 cc,335bhp@3500rpm,740Nm@1750-2250rpm,,251.74,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range,4.4L Sdv8 Svautobiography Lwb Diesel,Diesel,SUV,4367 cc,335bhp@3500rpm,740Nm@1750-2250rpm,,392.95,4.0,4WD,BS IV,8,8.69 km/litre,,Yes
+Land Rover Rover,Range,4.4L Sdv8 Vogue Se Lwb Diesel,Diesel,SUV,4367 cc,335bhp@3500rpm,740Nm@1750-2250rpm,,236.76,7.0,4WD,BS IV,8,,,Yes
+Land Rover Rover,Range,3.0L V6 Vogue Se Lwb Petrol,Petrol,SUV,2995 cc,335bhp@6500RPM,450Nm@3500-5000RPM,11.6,213.99,7.0,4WD,BS IV,8,8.1 km/litre,,Yes
+Maserati,Grancabrio,Standard,Petrol,Convertible,4691 cc,450PS@7000rpm,510Nm@4750rpm,9.8,198.66,4.0,RWD (Rear Wheel Drive),BS IV,6,4 km/litre,,
+Maserati,Mercedes-Benz Amg-Gt,S,Petrol,Coupe,3982 cc,510PS@6250rpm,650Nm@1750-4750rpm,7.8,215.83,2.0,AWD (All Wheel Drive),BS IV,7,5 km/litre,,Yes
+Maserati,Mercedes-Benz Amg-Gt,R,Petrol,Coupe,3982 cc,585PS@6250rpm,700Nm@1900-5500rpm,7.8,232.64,2.0,AWD (All Wheel Drive),BS IV,7,5 km/litre,,Yes
+Maserati,Mercedes-Benz Amg-Gt,Roadster,Petrol,Coupe,3982 cc,476PS@6000rpm,630Nm@1700-5000rpm,7.8,227.34,2.0,AWD (All Wheel Drive),BS IV,7,5 km/litre,,Yes
+Maserati,Mercedes-Benz Amg Gt 4-Door Coupe,63 S 4Matic+,Petrol,Coupe,,639PS@6250rpm,700Nm@1900 rpm,,242.0,4.0,AWD (All Wheel Drive),BS 6,7,,Biturbo engine,Yes
+Lamborghini,Huracan,Lp 610-4,Petrol,Coupe,5204 cc,610PS@8250rpm,560Nm@6500rpm,10.6,371.34,2.0,AWD (All Wheel Drive),BS IV,7,5.6 km/litre,,
+Lamborghini,Huracan,Lp 580-2,Petrol,Coupe,5204 cc,580PS@8000rpm,540Nm@6500rpm,11.24,324.52,2.0,RWD (Rear Wheel Drive),BS IV,7,5.8 km/litre,,
+Lamborghini,Huracan,Avio,Petrol,Coupe,5204 cc,610PS@8250rpm,560Nm@6500rpm,8.0,351.51,2.0,AWD (All Wheel Drive),BS IV,7,10.6 km/litre,,
+Lamborghini,Huracan,Performante,Petrol,Coupe,5204 cc,639PS@8250rpm,600Nm@6500rpm,10.6,376.14,2.0,AWD (All Wheel Drive),BS IV,7,5.6 km/litre,,
+Lamborghini,Huracan,Lp 580-2 Spyder,Petrol,Coupe,5204 cc,571 bhp @ 8000 rpm,540 Nm @ 6500 rpm,11.24,355.35,2.0,RWD (Rear Wheel Drive),BS IV,7,5.8 km/litre,,
+Lamborghini,Huracan,Lp 610-4 Spyder,Petrol,Coupe,5204 cc,602 bhp @ 8250 rpm,560Nm@6500rpm,10.6,407.43,2.0,AWD (All Wheel Drive),BS IV,7,5.6 km/litre,,
+Lamborghini,Huracan,Evo,Petrol,Coupe,5204 cc,631Bhp@8250rpm,600Nm@6500rpm,10.6,373.0,2.0,AWD (All Wheel Drive),BS IV,7,5.6 km/litre,,
+Lamborghini,Huracan,Evo Spyder,Petrol,Convertible,5204 cc,631Bhp@8250rpm,600Nm@6500rpm,10.6,410.0,2.0,AWD (All Wheel Drive),BS IV,7,5.6 km/litre,,
+Lamborghini,Huracan,Evo Rwd,Petrol,Coupe,5204 cc,610PS@8000 rpm,560Nm@6500rpm,10.6,322.0,2.0,RWD (Rear Wheel Drive),BS 6,7,5.6 km/litre,,
+Ferrari,488 Gtb,Std,Petrol,Coupe,3902 cc,670PS@8000rpm,760NM@3000rpm,5.5,367.61,2.0,AWD (All Wheel Drive),BS IV,7,3.2 km/litre,,
+Ferrari,488 Gtb,Spider,Petrol,Coupe,3902 cc,670PS@8000rpm,760NM@3000rpm,5.5,393.2,2.0,AWD (All Wheel Drive),BS IV,7,3.2 km/litre,,
+Ferrari,Gtc4 Lusso,V8 T,Petrol,Coupe,3900 cc,610PS@7000rpm,760Nm@5250RPM,5.5,420.0,4.0,RWD (Rear Wheel Drive),BS IV,7,,,
+Ferrari,Gtc4 Lusso,V12,Petrol,Coupe,6262 cc,681PS@8000rpm,697Nm@5250RPM,5.5,520.0,4.0,AWD (All Wheel Drive),BS IV,7,,,
+Lamborghini,Aventador,Lp 700-4,Petrol,Convertible,6498 cc,700PS@8250RPM,690Nm@5500rpm,5.0,478.94,2.0,4WD,BS IV,7,3 km/litre,,
+Lamborghini,Aventador,Lp700-4 Roadster,Petrol,Convertible,6498 cc,700PS@8250RPM,690Nm@5506RPM,8.8,532.1,2.0,4WD,BS IV,7,3.6 km/litre,,Yes
+Lamborghini,Aventador,S,Petrol,Coupe,6498 cc,740PS@8400rpm,690Nm@5500rpm,5.0,474.68,2.0,4WD,BS IV,7,3.6 km/litre,,
+Lamborghini,Rolls-Royce Dawn,Convertible,Petrol,Convertible,6598 cc,571PS@6000RPM,780Nm@1500-5000RPM,7.9,592.16,4.0,RWD (Rear Wheel Drive),BS IV,8,7.9 km/litre,,Yes
+Lamborghini,Rolls-Royce Drophead Coupe,Phantom,Petrol,Convertible,6749 cc,453PS@5350rpm,720Nm@3500rpm,9.8,837.55,4.0,RWD (Rear Wheel Drive),BS IV,8,4.38 km/litre,,Yes
+Maruti Suzuki,Omni,5 Str Bs-Iv,Petrol,MPV,796 cc,34.7PS@5000rpm,59Nm@2500rpm,16.8,2.83,5.0,RWD (Rear Wheel Drive),BS IV,4,13 km/litre,,
+Maruti Suzuki,Omni,E 8 Str Bs-Iv,Petrol,MPV,796 cc,34.7PS@5000rpm,59Nm@2500rpm,16.8,2.84,8.0,RWD (Rear Wheel Drive),BS IV,4,13 km/litre,,
+Maruti Suzuki,Go+,Datsun D,Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,4.12,7.0,FWD (Front Wheel Drive),BS IV,5,12.8 km/litre,,
+Maruti Suzuki,Go+,Datsun T,Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,5.53,7.0,FWD (Front Wheel Drive),BS IV,5,12.8 km/litre,,
+Maruti Suzuki,Go+,Datsun T (O),Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,5.74,7.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Go+,Datsun A (O),Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,5.55,7.0,FWD (Front Wheel Drive),BS IV,5,20.62 km/litre,,
+Maruti Suzuki,Go+,Datsun A,Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,5.01,7.0,FWD (Front Wheel Drive),BS IV,5,20.62 km/litre,,
+Maruti Suzuki,Go+,Datsun T Vdc,Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,5.93,7.0,FWD (Front Wheel Drive),BS IV,5,12.8 km/litre,,
+Maruti Suzuki,Go+,Datsun T (O) Vdc,Petrol,MPV,1198 cc,68PS@5000rpm,104Nm@4000rpm,20.6,6.15,7.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Maruti Suzuki,Go+,Datsun T Cvt,Petrol,MPV,1198 cc,78PS@5000rpm,104Nm@4000rpm,20.6,6.58,7.0,FWD (Front Wheel Drive),BS IV,5,12.8 km/litre,,
+Maruti Suzuki,Go+,Datsun T (O) Cvt,Petrol,MPV,1198 cc,78PS@5000rpm,104Nm@4000rpm,20.6,6.8,7.0,FWD (Front Wheel Drive),BS IV,5,16.3 km/litre,,
+Fiat,Punto Evo Pure,1.2L Fire Dynamic,Petrol,Hatchback,1172 cc,68PS@6000rpm,96Nm@2500RPM,15.0,4.82,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Fiat,Punto Evo Pure,1.3,Diesel,Hatchback,1248 cc,75 bhp @ 4000 rpm,197 Nm @ 1750 RPM,20.0,5.76,5.0,FWD (Front Wheel Drive),BS IV,5,,,Yes
+Ford,Figo,Ambiente 1.2 Ti-Vct,Petrol,Hatchback,1194 cc,96PS@6500rpm,120Nm@4250rpm,20.4,5.23,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Figo,Ambiente 1.5 Tdci,Diesel,Hatchback,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,25.5,6.23,5.0,FWD (Front Wheel Drive),BS IV,5,17 km/litre,,
+Ford,Figo,Titanium 1.2 Ti-Vct,Petrol,Hatchback,1196 cc,96PS@6500rpm,120Nm@4250rpm,20.4,6.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Figo,Titanium1.5 Tdci,Diesel,Hatchback,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,25.5,7.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Figo,Titanium Blu 1.2 Ti-Vct,Petrol,Hatchback,1194 cc,96PS@6500rpm,120Nm@4250rpm,20.4,6.65,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Ford,Figo,Titanium Blu 1.5 Tdci,Diesel,Hatchback,1498 cc,100PS@3750RPM,215Nm@1750-3000RPM,25.5,7.65,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Maruti Suzuki,Baleno,1.3 Delta,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,27.39,7.47,5.0,FWD (Front Wheel Drive),BS IV,5,27.39 km/litre,,
+Maruti Suzuki,Baleno,1.3 Alpha,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,27.39,8.68,5.0,FWD (Front Wheel Drive),BS IV,5,27.39 km/litre,,
+Maruti Suzuki,Baleno,1.3 Sigma,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,27.39,6.69,5.0,FWD (Front Wheel Drive),BS IV,5,27.39 km/litre,,
+Maruti Suzuki,Baleno,1.3 Zeta,Diesel,Hatchback,1248 cc,75PS@4000rpm,190Nm@2000rpm,27.39,8.08,5.0,FWD (Front Wheel Drive),BS IV,5,27.39 km/litre,,
+Maruti Suzuki,Baleno,1.2 Alpha,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,7.58,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Alpha Cvt,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,8.9,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Delta,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,6.37,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Delta Cvt,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.04,7.69,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Sigma,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,5.59,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Zeta,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,6.98,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Delta Dualjet,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,7.33,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Zeta Dualjet,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.4,7.9,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Maruti Suzuki,Baleno,1.2 Zeta Cvt,Petrol,Hatchback,1197 cc,83 Bhp@6000rpm,115 Nm@4000rpm,21.04,8.3,5.0,FWD (Front Wheel Drive),BS 6,5,21.4 km/litre,,
+Hyundai,Grand I10,1.2 Kappa Vtvt Magna,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,18.9,5.86,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10,1.2 Kappa Vtvt Sportz,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,19.77,6.21,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10,1.2 Kappa Vtvt Magna At,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,17.49,6.52,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10,1.2 Kappa Vtvt Sportz At,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,17.49,7.06,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10,1.2 Kappa Vtvt Sportz Dual Tone,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,19.77,6.41,5.0,FWD (Front Wheel Drive),BS IV,5,18.9 km/litre,,
+Hyundai,Grand I10,1.2 Kappa Vtvt Magna Cng,CNG,Hatchback,1197 cc,82bhp@6000RPM,114Nm@4000rpm,,6.53,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Fiat,Linea Classic,1.3 Multijet,Diesel,Sedan,1248 cc,76PS@4000RPM,197Nm@1750RPM,19.5,7.51,5.0,FWD (Front Wheel Drive),BS IV,5,16.2 km/litre,,Yes
+Fiat,Linea Classic,1.4,Petrol,Sedan,1368 cc,90PS@6000rpm,115Nm@4500RPM,14.9,6.46,5.0,FWD (Front Wheel Drive),BS IV,5,11.4 km/litre,,
+Fiat,Linea Classic,Plus 1.3 Multijet,Diesel,Sedan,1248 cc,76PS@4000RPM,197Nm@1750RPM,19.5,8.09,5.0,FWD (Front Wheel Drive),BS IV,5,16.2 km/litre,,Yes
+Nissan,Sunny,Xe Petrol,Petrol,Sedan,1498 cc,99PS@6000rpm,134Nm@4000rpm,16.95,7.07,5.0,FWD (Front Wheel Drive),BS IV,5,10.6 km/litre,,
+Nissan,Sunny,Xl Petrol,Petrol,Sedan,1498 cc,99PS@6000rpm,134Nm@4000rpm,16.95,8.36,5.0,FWD (Front Wheel Drive),BS IV,5,10.6 km/litre,,
+Nissan,Sunny,Xl Diesel,Diesel,Sedan,1461 cc,86Ps@3750rpm,200Nm@2000rpm,22.71,9.13,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,
+Nissan,Sunny,Xv Diesel,Diesel,Sedan,1461 cc,86Ps@3750rpm,200Nm@2000rpm,22.71,9.94,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,
+Nissan,Sunny,Xe Diesel,Diesel,Sedan,1461 cc,86Ps@3750rpm,200Nm@2000rpm,22.71,8.61,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,
+Nissan,Sunny,Xv Cvt,Petrol,Sedan,1498 cc,101PS@5600rpm,134Nm@4000rpm,17.97,9.94,5.0,FWD (Front Wheel Drive),BS IV,5,10.6 km/litre,,
+Nissan,Sunny,Special Edition Diesel,Diesel,Sedan,1461 cc,86Ps@3750rpm,200Nm@2000rpm,22.71,8.77,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,
+Maruti Suzuki,Ertiga,Lxi,Petrol,MPV,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,19.34,7.59,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ertiga,Zxi,Petrol,MPV,1462 cc,104bhp@6000rpm,138Nm@4400rpm,19.34,9.17,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ertiga,Vxi At,Petrol,MUV,1462 cc,103Bhp@6000rpm,130Nm@4400rpm,18.69,9.36,7.0,FWD (Front Wheel Drive),BS 6,4,,,Yes
+Maruti Suzuki,Ertiga,Zxi Plus,Petrol,MUV,1462 cc,103Bhp@6000rpm,130Nm@4400rpm,19.34,9.71,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ertiga,Vxi,Petrol,MUV,1462 cc,103Bhp@6000rpm,180Nm@4400rpm,19.34,8.34,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ertiga,Zxi At,Petrol,MPV,1462 cc,104bhp@6000rpm,138Nm@4400rpm,18.69,10.13,7.0,FWD (Front Wheel Drive),BS 6,4,,,
+Maruti Suzuki,Ertiga,1.5L Vdi,Diesel,MPV,1498 cc,95Bhp@4400rpm,225Nm@1750rpm,24.2,9.87,7.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Maruti Suzuki,Ertiga,1.5L Zdi,Diesel,MPV,1498 cc,95Bhp@4400rpm,225Nm@1750rpm,24.2,10.7,7.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Maruti Suzuki,Ertiga,1.5L Zdi Plus,Diesel,MPV,1498 cc,95Bhp@4400rpm,225Nm@1750rpm,24.2,11.21,7.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Maruti Suzuki,Ertiga,Vxi Cng (Cng +,CNG + Petrol,MUV,1462 cc,103Bhp@6000rpm,180Nm@4400rpm,19.34,8.88,7.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Baleno Rs,Rs 1.0,Petrol,Hatchback,998 cc,102PS@5500rpm,150Nm@1700-4500RPM,21.4,7.89,5.0,FWD (Front Wheel Drive),BS IV,5,21.4 km/litre,,Yes
+Honda,Wr-V,Vx Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.5,10.35,5.0,FWD (Front Wheel Drive),BS IV,7,25.5 km/litre,,Yes
+Honda,Wr-V,Vx Petrol,Petrol,SUV,1199 cc,90PS@6000rpm,110Nm@4800rpm,17.5,9.25,5.0,FWD (Front Wheel Drive),BS IV,7,17.5 km/litre,,
+Honda,Wr-V,S Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.5,9.25,5.0,FWD (Front Wheel Drive),BS IV,7,25.5 km/litre,,Yes
+Honda,Wr-V,S Petrol,Petrol,SUV,1199 cc,90PS@6000rpm,110Nm@4800rpm,17.5,8.15,5.0,FWD (Front Wheel Drive),BS IV,7,17.5 km/litre,,
+Honda,Wr-V,Edge Plus Edition Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.5,9.16,5.0,FWD (Front Wheel Drive),BS IV,7,25.5 km/litre,,Yes
+Honda,Wr-V,Edge Plus Edition Petrol,Petrol,SUV,1199 cc,90PS@6000rpm,110Nm@4800rpm,17.5,8.08,5.0,FWD (Front Wheel Drive),BS IV,7,17.5 km/litre,,
+Honda,Wr-V,Exclusive Edition Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.5,10.48,5.0,FWD (Front Wheel Drive),BS IV,7,25.5 km/litre,,Yes
+Honda,Wr-V,Exclusive Edition Petrol,Petrol,SUV,1199 cc,90PS@6000rpm,110Nm@4800rpm,17.5,9.35,5.0,FWD (Front Wheel Drive),BS IV,7,17.5 km/litre,,
+Honda,Wr-V,V Diesel,Diesel,SUV,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.5,9.95,5.0,FWD (Front Wheel Drive),BS IV,7,25.5 km/litre,,Yes
+Mahindra,Tuv300,T4 Plus,Diesel,SUV,1493 cc,84PS@3750RPM,240Nm@1600-2800rpm,18.49,8.54,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300,T6 Plus,Diesel,SUV,1493 cc,84PS@3750RPM,240Nm@1600-2800rpm,18.49,9.14,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300,T8,Diesel,SUV,1493 cc,84PS@3750RPM,240Nm@1600-2800rpm,18.49,9.77,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300,T10,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1500-2250rpm,18.49,10.0,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300,T10 (O),Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1500-2250rpm,18.49,10.32,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300,T10 Dual Tone,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1500-2250rpm,18.49,10.23,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Mahindra,Tuv300,T10 (O) Dual Tone,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1500-2250rpm,18.49,10.55,7.0,RWD (Rear Wheel Drive),BS IV,5,18.49 km/litre,,Yes
+Maruti Suzuki,S-Cross,1.3L Sigma,Diesel,Crossover,1248 cc,90PS@4000rpm,200Nm@1750rpm,23.65,8.81,5.0,FWD (Front Wheel Drive),BS IV,5,23.65 km/litre,,Yes
+Maruti Suzuki,S-Cross,1.3L Delta,Diesel,Crossover,1248 cc,90PS@4000rpm,200Nm@1750rpm,23.65,9.93,5.0,FWD (Front Wheel Drive),BS IV,5,23.65 km/litre,,Yes
+Maruti Suzuki,S-Cross,1.3L Zeta,Diesel,Crossover,1248 cc,90PS@4000rpm,200Nm@1750rpm,23.65,10.44,5.0,FWD (Front Wheel Drive),BS IV,5,23.65 km/litre,,Yes
+Maruti Suzuki,S-Cross,1.3L Alpha,Diesel,Crossover,1248 cc,90PS@4000rpm,200Nm@1750rpm,23.65,11.44,5.0,FWD (Front Wheel Drive),BS IV,5,23.65 km/litre,,Yes
+Renault,Captur,Rxe Petrol,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,13.86,9.5,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Renault,Captur,Rxe Diesel,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.37,10.5,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Renault,Captur,Platine Diesel Dual Tone,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.37,13.0,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Renault,Captur,Platine Petrol Dual Tone,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,13.86,12.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Mahindra,Xylo,D2 Bs-Iv,Diesel,SUV,2489 cc,95PS@3600rpm,218Nm@1400-2600rpm,13.9,9.63,7.0,FWD (Front Wheel Drive),BS IV,5,10.7 km/litre,,Yes
+Mahindra,Xylo,D4 Bs-Iv,Diesel,SUV,2489 cc,95PS@3600rpm,218Nm@1400-2600rpm,13.9,10.04,7.0,FWD (Front Wheel Drive),BS IV,5,10.3 km/litre,,Yes
+Mahindra,Xylo,H4 Bs-Iv,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@2400-2800rpm,14.02,10.32,7.0,FWD (Front Wheel Drive),BS IV,5,11.4 km/litre,,
+Mahindra,Xylo,H4 Abs Bs-Iv,Diesel,SUV,2179 cc,120PS@4000RPM,280Nm@2400-2800rpm,14.02,10.66,7.0,FWD (Front Wheel Drive),BS IV,5,11.4 km/litre,,
+Mahindra,Xylo,H8 Abs Airbags Bs-Iv,Diesel,SUV,2179 cc,121PS@4000rpm,280Nm@2400-2800rpm,14.02,12.28,8.0,FWD (Front Wheel Drive),BS IV,5,11.4 km/litre,,
+Kia,Seltos,Hte 1.5,Petrol,SUV,1497 cc,115PS@6300rpm,144Nm@4500 rpm,16.8,9.89,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htk 1.5,Petrol,SUV,1497 cc,115PS@6300rpm,144Nm@4500 rpm,16.8,10.29,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htk Plus 1.5,Petrol,SUV,1497 cc,115PS@6300rpm,144Nm@4500 rpm,16.8,11.49,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htx 1.5,Petrol,SUV,1497 cc,115PS@6300rpm,144Nm@4500 rpm,16.8,13.09,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htx Cvt 1.5,Petrol,SUV,1497 cc,115PS@6300rpm,144Nm@4500 rpm,16.8,14.09,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Hte 1.5 Diesel,Diesel,SUV,1493 cc,114PS@4000 rpm,250Nm@1500-2750rpm,20.0,10.34,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htk 1.5 Diesel,Diesel,SUV,1493 cc,115PS@4000RPM,250Nm@1500-2750rpm,20.0,11.54,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htk Plus 1.5 Diesel,Diesel,SUV,1493 cc,115PS@4000RPM,250Nm@1500-2750rpm,20.0,12.54,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htk Plus At 1.5 Diesel,Diesel,SUV,1493 cc,115PS@4000RPM,250Nm@1500-2750rpm,20.0,13.54,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htx Plus 1.5 Diesel,Diesel,SUV,1493 cc,115PS@4000RPM,250Nm@1500-2750rpm,20.0,15.34,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htx Plus At 1.5 Diesel,Diesel,SUV,1493 cc,115PS@4000RPM,250Nm@1500-2750rpm,20.0,16.34,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Gtk 1.4,Petrol,SUV,1353 cc,140PS@6000RPM,242Nm@1500-3200rpm,16.1,13.79,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Gtx 1.4,Petrol,SUV,1353 cc,140PS@6000RPM,242Nm@1500-3200rpm,16.1,15.29,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Gtx At 1.4,Petrol,SUV,1353 cc,140PS@6000RPM,242Nm@1500-3200rpm,16.5,16.29,5.0,FWD (Front Wheel Drive),BS 6,7,,,Yes
+Kia,Seltos,Gtx Plus 1.4,Petrol,SUV,1353 cc,140PS@6000RPM,242Nm@1500-3200rpm,16.1,16.29,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Kia,Seltos,Htx 1.5 Diesel,Diesel,SUV,1493 cc,115PS@4000RPM,250Nm@1500-2750rpm,20.0,14.14,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Nissan,Terrano,Xe D 85Ps,Diesel,SUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,20.45,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,17.1 km/litre,,
+Nissan,Terrano,Xv D Premium 110 Ps Amt,Diesel,SUV,1461 cc,110PS@3900rpm,248Nm@2250rpm,19.01,14.65,5.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,
+Nissan,Terrano,Xl (P),Petrol,SUV,1598 cc,104PS@5850rpm,145Nm@3750rpm,13.24,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,10.1 km/litre,,
+Nissan,Terrano,Xl D(O),Diesel,SUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,20.45,12.36,5.0,FWD (Front Wheel Drive),BS IV,5,17.1 km/litre,,Yes
+Nissan,Terrano,Xv D Premium 110 Ps,Diesel,SUV,1461 cc,110PS@3900rpm,248Nm@2250rpm,19.01,14.2,5.0,FWD (Front Wheel Drive),BS IV,6,16 km/litre,,
+Nissan,Terrano,Sport Edition,Diesel,SUV,1461 cc,85PS@3750rpm,200Nm@1900rpm,20.45,12.36,5.0,FWD (Front Wheel Drive),BS IV,5,17.1 km/litre,,
+Tata,Safari Storme,2.2 Lx 4X2,Diesel,SUV,2179 cc,150PS@4000rpm,320Nm@1700-2700rpm,14.0,11.09,7.0,FWD (Front Wheel Drive),BS IV,5,10.8 km/litre,,Yes
+Tata,Safari Storme,2.2 Ex 4X2,Diesel,SUV,2179 cc,150PS@4000rpm,320Nm@1700-2700rpm,14.0,13.35,7.0,FWD (Front Wheel Drive),BS IV,5,10.8 km/litre,,Yes
+Tata,Safari Storme,2.2 Vx 4X2 Varicor 400,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1750-2500rpm,14.1,14.8,7.0,RWD (Rear Wheel Drive),BS IV,6,10.8 km/litre,,Yes
+Tata,Safari Storme,2.2 Vx 4X4 Varicor 400,Diesel,SUV,2179 cc,156PS@4000rpm,400Nm@1750-2500rpm,14.1,16.44,7.0,AWD (All Wheel Drive),BS IV,6,"13,93 km/litre",,Yes
+Mg,Hector,1.5L Style,Petrol,SUV,1500 cc,141bhp,250NM,,12.48,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mg,Hector,2.0L Style,Diesel,SUV,2000 cc,168bhp,350NM,17.41,13.48,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Mg,Hector,2.0L Super,Diesel,SUV,2000 cc,168bhp,350NM,17.41,14.48,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Mg,Hector,2.0L Smart,Diesel,SUV,2000 cc,168bhp,350NM,17.41,15.88,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Mg,Hector,2.0L Sharp,Diesel,SUV,2000 cc,168bhp,350NM,17.41,17.28,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Mg,Hector,1.5L Super,Petrol,SUV,1500 cc,141bhp,250NM,,13.28,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mg,Hector,1.5L Super Hybrid,Hybrid,SUV,1500 cc,141bhp,250NM,,13.88,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mg,Hector,1.5L Sharp Hybrid,Hybrid,SUV,1500 cc,141bhp,250NM,,16.28,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mg,Hector,1.5L Smart Hybrid,Hybrid,SUV,1500 cc,141bhp,250NM,,14.98,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mg,Hector,1.5L Smart Dct,Petrol,SUV,1500 cc,141bhp,250NM,,15.68,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Mg,Hector,1.5L Sharp Dct,Petrol,SUV,1500 cc,141bhp,250NM,,17.18,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Tata,Nexon Ev,Xm,Electric,SUV,,129PS,245Nm,,13.99,5.0,FWD (Front Wheel Drive),BS VI,,,,Yes
+Tata,Nexon Ev,Xz Plus,Electric,SUV,,129PS,245Nm,,14.99,5.0,FWD (Front Wheel Drive),BS VI,,,,Yes
+Tata,Nexon Ev,Xz Plus Lux,Electric,SUV,,129PS,245Nm,,15.99,5.0,FWD (Front Wheel Drive),BS VI,,,,Yes
+Hyundai,Elantra,S,Petrol,Sedan,1999 cc,152PS@6200rpm,196Nm@4000rpm,14.6,15.89,5.0,FWD (Front Wheel Drive),BS 6,6,13.1 km/litre,,Yes
+Hyundai,Elantra,Sx,Petrol,Sedan,1999 cc,152PS@6200rpm,196Nm@4000rpm,14.6,18.49,5.0,FWD (Front Wheel Drive),BS 6,6,13.1 km/litre,,Yes
+Hyundai,Elantra,Sx At,Petrol,Sedan,1999 cc,152PS@6200rpm,196Nm@4000rpm,14.6,19.49,5.0,FWD (Front Wheel Drive),BS 6,6,13.1 km/litre,,Yes
+Hyundai,Elantra,Sx(O) At,Petrol,Sedan,1999 cc,152PS@6200rpm,196Nm@4000rpm,14.6,20.39,5.0,FWD (Front Wheel Drive),BS 6,6,13.1 km/litre,,Yes
+Hyundai,Tucson,2Wd Mt Diesel,Diesel,SUV,1995 cc,185PS@4000rpm,400NM@1750rpm,18.42,20.8,5.0,4WD,BS IV,5,"16,38 km/litre",,Yes
+Hyundai,Tucson,2Wd Mt Petrol,Petrol,SUV,1999 cc,155PS@6200rpm,192NM@4000rpm,13.03,18.77,5.0,FWD (Front Wheel Drive),BS IV,5,"13,3 km/litre",,Yes
+Hyundai,Tucson,2Wd At Gl Diesel,Diesel,SUV,1995 cc,185PS@4000rpm,400NM@1750rpm,16.38,23.64,5.0,FWD (Front Wheel Drive),BS IV,5,"16,38 km/litre",,Yes
+Hyundai,Tucson,2Wd At Gl Petrol,Petrol,SUV,1999 cc,155PS@6200rpm,192NM@4000rpm,12.95,21.87,5.0,FWD (Front Wheel Drive),BS IV,5,"13,3 km/litre",,Yes
+Hyundai,Tucson,4Wd At Gls Diesel,Diesel,SUV,1995 cc,185PS@4000rpm,400NM@1750rpm,16.38,26.97,5.0,4WD,BS IV,5,16.38 km/litre,,Yes
+Hyundai,Tucson,2Wd At Gls Petrol,Petrol,SUV,1999 cc,155PS@6200rpm,192NM@4000rpm,12.95,23.74,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,Yes
+Hyundai,Tucson,2Wd At Gl(O) Petrol,Petrol,SUV,1999 cc,155PS@6200rpm,192NM@4000rpm,12.95,22.47,5.0,FWD (Front Wheel Drive),BS IV,5,13.3 km/litre,,Yes
+Hyundai,Tucson,2Wd At Gl(O) Diesel,Diesel,SUV,1995 cc,185PS@4000rpm,400NM@1750rpm,16.38,24.24,5.0,FWD (Front Wheel Drive),BS IV,5,16.38 km/litre,,Yes
+Volkswagen,Passat,2.0 Tdi Comfortline,Diesel,Sedan,1968 cc,180PS@3600-4000rpm,350Nm@1750-2500rpm,17.42,30.22,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Volkswagen,Passat,2.0 Tdi Highline,Diesel,Sedan,1968 cc,180PS@3600-4000rpm,350Nm@1750-2500rpm,17.42,33.22,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Volkswagen,Passat,2.0 Tdi Comfortline Connect,Diesel,Sedan,1968 cc,180PS@3600-4000rpm,350Nm@1750-2500rpm,17.42,25.99,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Volkswagen,Passat,2.0 Tdi Highline Connect,Diesel,Sedan,1968 cc,180PS@3600-4000rpm,350Nm@1750-2500rpm,17.42,28.99,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Volkswagen,Mercedes-Benz A-Class,180,Petrol,Hatchback,1595 cc,122PS@5000rpm,200Nm@1250-4000rpm,15.5,27.85,5.0,FWD (Front Wheel Drive),BS IV,7,12.03 km/litre,,
+Volkswagen,Mercedes-Benz A-Class,200D,Diesel,Hatchback,2143 cc,136PS@4400RPM,300Nm@1600-3000rpm,15.5,28.87,5.0,FWD (Front Wheel Drive),BS IV,7,12.03 km/litre,,
+Volvo,V40 Cross Country,D3,Diesel,Hatchback,1984 cc,150PS@3500rpm,350Nm@1500-2750rpm,16.8,32.83,5.0,FWD (Front Wheel Drive),BS IV,6,13.05 km/litre,,Yes
+Volvo,V40 Cross Country,T4,Petrol,Hatchback,1596 cc,180PS@5700rpm,240Nm@1600-500rpm,16.0,29.62,5.0,FWD (Front Wheel Drive),BS IV,6,12 km/litre,,Yes
+Mini,Countryman,Cooper S,Petrol,Hatchback,1998 cc,192PS@5500rpm,280Nm@1350rpm,14.41,34.9,5.0,FWD (Front Wheel Drive),BS IV,8,,,
+Mini,Countryman,Cooper Sd,Diesel,Hatchback,1998 cc,190PS@5500rpm,400NM@1750rpm,19.19,37.4,5.0,FWD (Front Wheel Drive),BS IV,8,,,
+Mini,Countryman,Cooper S Jcw Inspired,Petrol,Hatchback,1998 cc,192PS@5500rpm,280Nm@1350rpm,14.41,41.4,5.0,FWD (Front Wheel Drive),BS IV,8,,,
+Mini,Countryman,Black Edition,Petrol,Hatchback,1998 cc,192PS@5500rpm,280Nm@1350rpm,14.41,42.4,5.0,FWD (Front Wheel Drive),BS IV,8,,,
+Mini,Mercedes-Benz C-Class,C 220D Prime,Diesel,Sedan,1950 cc,192bhp@3800rpm,400Nm@1600rpm,12.06,40.2,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Mini,Mercedes-Benz C-Class,C 220D Progressive,Diesel,Sedan,1950 cc,192bhp@3800rpm,400Nm@1600rpm,12.06,46.7,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Mini,Mercedes-Benz C-Class,C 300D Amg Line,Diesel,Sedan,1950 cc,241bhp@4200rpm,500Nm@1600rpm,16.05,49.75,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Mini,Mercedes-Benz C-Class,C 43 Amg,Petrol,Coupe,3982 cc,503bhp@5500rpm,700Nm@1750RPM,1449.0,75.0,5.0,RWD (Rear Wheel Drive),BS 6,7,,,Yes
+Mini,Mercedes-Benz C-Class,C 200 Prime,Petrol,Sedan,1497 cc,181bhp@5800rpm,280Nm@1600rpm,12.06,40.9,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Mini,Mercedes-Benz C-Class,C 200 Progressive,Petrol,Sedan,1497 cc,181bhp @5800rpm,280Nm@1600rpm,12.06,46.54,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Toyota,Prius,Z8,Hybrid,Sedan,1798 cc,98PS@5200rpm,142Nm@3600rpm,23.9,45.09,5.0,FWD (Front Wheel Drive),BS IV,5,15.1 km/litre,,
+Lexus,Es,300H,Hybrid,Sedan,2487 cc,176Bhp@5700rpm,221Nm@3600-5200rpm,17.8,56.95,5.0,FWD (Front Wheel Drive),BS IV,,17.8 km/litre,,
+Lexus,Nx 300H,F-Sport,Petrol,SUV,2494 cc,194PS@5700rpm,210Nm@4200-4400rpm,18.3,60.6,5.0,AWD (All Wheel Drive),BS IV,,,,
+Lexus,Nx 300H,Luxury,Petrol,SUV,2494 cc,194PS@5700rpm,210Nm@4200-4400rpm,18.3,59.9,5.0,AWD (All Wheel Drive),BS IV,,,,
+Jaguar,F-Pace,Prestige,Diesel,SUV,1999 cc,180ps@5500rpm,430Nm@1750-2000rpm,16.38,64.64,5.0,AWD (All Wheel Drive),BS IV,,21.27 km/litre,,Yes
+Jaguar,F-Pace,Prestige Petrol,Petrol,SUV,1997 cc,247bhp@5500rpm,369Nm@1300-4000rpm,21.27,64.23,5.0,AWD (All Wheel Drive),BS IV,,,,Yes
+Volvo,V90 Cross Country,D5 Inscription,Diesel,SUV,1969 cc,235PS@4250RPM,480Nm@1740RPM,17.2,65.31,5.0,AWD (All Wheel Drive),BS IV,8,13.2 km/litre,,
+Audi,A5 Cabriolet,2.0 Tdi,Diesel,Convertible,1968 cc,190ps @ 3800-4200rpm,400Nm @1750-3000rpm,17.2,69.48,4.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Audi,Mercedes-Benz Gle,300D 4Matic,Diesel,SUV,1950 cc,245PS@4200rpm,500Nm@1600rpm,,73.7,5.0,AWD (All Wheel Drive),BS 6,9,,9G-TRONIC,Yes
+Audi,Mercedes-Benz Gle,400D 4Matic Hip Hop Edition,Diesel,SUV,2925 cc,330PS@3600-4200rpm,700Nm@1200-3200rpm,,125.0,5.0,AWD (All Wheel Drive),BS 6,9,,9G-TRONIC,Yes
+Audi,Mercedes-Benz Cls,300D,Diesel,Sedan,1950 cc,245Bhp@4200RPM,500Nm@1600-2400RPM,,84.7,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Bmw,X7,Xdrive 40I,Petrol,SUV,2998 cc,335 bhp @ 5500 rpm,450 Nm @ 1500 rpm,13.38,104.9,7.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Bmw,X7,Xdrive30D Dpe Signature,Diesel,SUV,2993 cc,262 bhp @ 4000 rpm,620 Nm @ 1500 rpm,13.38,102.5,7.0,AWD (All Wheel Drive),BS 6,8,,,Yes
+Bmw,M4,Coupe,Petrol,Coupe,2979 cc,431PS@7300RPM,550Nm@1850-5500rpm,10.75,135.9,4.0,RWD (Rear Wheel Drive),BS IV,7,7.32 km/litre,,
+Porsche,911,Carrera S,Petrol,Coupe,2981 cc,450hp@6500rpm,530Nm@5000rpm,8.9,174.2,4.0,AWD (All Wheel Drive),BS 6,8,7.9 km/litre,,
+Porsche,911,Carrera S Cabriolet,Petrol,Convertible,2981 cc,450hp@6500rpm,530Nm@5000rpm,9.1,188.44,4.0,AWD (All Wheel Drive),BS 6,8,11.6 km/litre,,
+Nissan,Gtr,3.8 V6,Petrol,Coupe,3799 cc,570PS@6800rpm,637Nm@3200rpm,9.0,212.4,4.0,AWD (All Wheel Drive),BS IV,6,9 km/litre,,Yes
+Aston Martin,Vantage,Coupe,Petrol,Coupe,3982 cc,505bhp@6000rpm,685Nm@2000-5000rpm,8.0,295.0,2.0,RWD (Rear Wheel Drive),BS IV,8,5 km/litre,,Yes
+Aston Martin,Rapide,Luxe,Petrol,Sedan,5935 cc,560PS@6650rpm,630Nm@5500rpm,12.9,388.46,4.0,RWD (Rear Wheel Drive),BS IV,8,9.1 km/litre,,Yes
+Ferrari,812 Superfast,Superfast,Petrol,Coupe,6496 cc,789 bhp @ 8500 rpm,718 Nm @ 7000 rpm,14.9,520.0,2.0,AWD (All Wheel Drive),BS IV,7,,,
+Maruti Suzuki,Alto 800 Tour,H1,Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,23.7,3.54,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,
+Maruti Suzuki,Alto 800 Tour,H1 (O),Petrol,Hatchback,796 cc,48PS@6000rpm,69Nm@3500rpm,24.7,3.57,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,
+Hyundai,Grand I10 Nios,Magna 1.2 Crdi,Diesel,Hatchback,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,20.7,6.75,5.0,FWD (Front Wheel Drive),BS 6,5,20.7 km/litre,,Yes
+Hyundai,Grand I10 Nios,Era 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,5.05,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Magna 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,5.9,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Magna Amt 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,6.43,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Sportz 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,6.43,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Sportz Amt 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,7.03,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Sportz Dual Tone 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,6.73,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Asta 1.2 Vtvt,Petrol,Hatchback,1197 cc,83PS@6000rpm,114Nm@4000rpm,20.7,7.19,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Sportz Amt 1.2 Crdi,Diesel,Hatchback,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,20.7,7.9,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Grand I10 Nios,Asta 1.2 Crdi,Diesel,Hatchback,1186 cc,75PS@4000rpm,190NM@1750-2250RPM,20.7,8.04,5.0,FWD (Front Wheel Drive),BS 6,5,,,Yes
+Hyundai,Xcent,S 1.2,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@6000rpm,20.14,6.44,5.0,FWD (Front Wheel Drive),BS IV,5,15.7 km/litre,,
+Hyundai,Xcent,S At 1.2,Petrol,Sedan,1197 cc,82PS@6000rpm,114Nm@6000rpm,17.36,7.34,5.0,FWD (Front Wheel Drive),BS IV,4,15.7 km/litre,,
+Hyundai,Xcent,Sx 1.2,Petrol,Sedan,1197 cc,82PS@6000rpm,114Nm@6000rpm,20.14,7.06,5.0,FWD (Front Wheel Drive),BS IV,5,15.7 km/litre,,
+Hyundai,Xcent,Sx 1.2 (O),Petrol,Sedan,1197 cc,82PS@6000rpm,114Nm@6000rpm,,7.82,5.0,FWD (Front Wheel Drive),BS IV,5,15.7 km/litre,,
+Hyundai,Xcent,S 1.2 Crdi,Diesel,Sedan,1120 cc,72PS@4000rpm,180Nm@1750rpm,,7.42,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Hyundai,Xcent,E,Petrol,Sedan,1197 cc,83PS@6000rpm,114Nm@6000rpm,,5.81,5.0,FWD (Front Wheel Drive),BS IV,5,15.7 km/litre,,
+Hyundai,Xcent,Sx 1.2 Crdi,Diesel,Sedan,1120 cc,75PS@4000rpm,190NM@1750-2250RPM,25.4,7.99,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,Yes
+Hyundai,Xcent,Sx 1.2 Crdi (O),Diesel,Sedan,1120 cc,72PS@4000rpm,190NM@1750-2250RPM,25.4,8.75,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,
+Hyundai,Xcent,E Crdi,Diesel,Sedan,1197 cc,75PS@4000rpm,190NM@1750-2250RPM,,6.73,5.0,FWD (Front Wheel Drive),BS IV,5,19 km/litre,,
+Nissan,Micra,Xl (O) Cvt,Petrol,Hatchback,1198 cc,77PS@6000rpm,104Nm@4000rpm,19.34,6.63,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Nissan,Micra,Xv Cvt,Petrol,Hatchback,1198 cc,77PS@6000rpm,104Nm@4400rpm,19.34,7.82,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Nissan,Micra,Xld (O),Diesel,Hatchback,1461 cc,64PS@4000rpm,160Nm@2000rpm,23.08,7.44,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Nissan,Micra,Xvd,Diesel,Hatchback,1461 cc,64PS@4000rpm,160Nm@2000rpm,23.08,8.13,5.0,FWD (Front Wheel Drive),BS IV,5,19.5 km/litre,,
+Mahindra,Bolero,Zlx,Diesel,SUV,2523 cc,63PS@3200rpm,195Nm@1400-2200rpm,15.96,9.42,7.0,FWD (Front Wheel Drive),BS IV,5,9.4 km/litre,,Yes
+Mahindra,Bolero,Slx,Diesel,SUV,2523 cc,63PS@3200rpm,195Nm@1400-2200rpm,15.96,9.17,7.0,FWD (Front Wheel Drive),BS IV,5,12.3 km/litre,,Yes
+Mahindra,Bolero,Sle,Diesel,SUV,2523 cc,63PS@3200rpm,195Nm@1400-2200rpm,15.96,8.61,7.0,FWD (Front Wheel Drive),BS IV,5,12.3 km/litre,,Yes
+Mahindra,Bolero,Ex,Diesel,SUV,2523 cc,63PS@3200rpm,195Nm@1400-2200rpm,15.96,8.16,7.0,FWD (Front Wheel Drive),BS IV,5,9.4 km/litre,,Yes
+Mahindra,Bolero,Ex Non Ac,Diesel,SUV,2523 cc,63PS@3200rpm,195Nm@1400-2200rpm,15.96,7.74,7.0,FWD (Front Wheel Drive),BS IV,5,9.4 km/litre,,Yes
+Maruti Suzuki,Ciaz,1.3L Alpha Smart Hybrid,Diesel,Sedan,1248 cc,89Bhp@4000RPM,200Nm@1750rpm,28.09,11.03,5.0,FWD (Front Wheel Drive),BS IV,5,28.09 km/litre,,Yes
+Maruti Suzuki,Ciaz,1.3L Sigma Smart Hybrid,Diesel,Sedan,1248 cc,89Bhp@4000RPM,200Nm@1750rpm,28.09,9.2,5.0,FWD (Front Wheel Drive),BS IV,5,28.09 km/litre,,
+Maruti Suzuki,Ciaz,1.3L Delta Smart Hybrid,Diesel,Sedan,1248 cc,89Bhp@4000RPM,200Nm@1750rpm,28.09,9.81,5.0,FWD (Front Wheel Drive),BS IV,5,28.09 km/litre,,
+Maruti Suzuki,Ciaz,1.3L Zeta Smart Hybrid,Diesel,Sedan,1248 cc,89Bhp@4000RPM,200Nm@1750rpm,28.09,10.63,5.0,FWD (Front Wheel Drive),BS IV,5,28.09 km/litre,,Yes
+Maruti Suzuki,Ciaz,1.5L Sigma Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,21.56,8.2,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ciaz,1.5L Delta Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,21.56,8.82,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ciaz,1.5L Zeta Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,21.56,9.59,5.0,FWD (Front Wheel Drive),BS 6,5,21.56 km/litre,,
+Maruti Suzuki,Ciaz,1.5L Alpha Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,21.56,9.98,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki,Ciaz,1.5L Delta At Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,20.28,9.81,5.0,FWD (Front Wheel Drive),BS 6,4,,,
+Maruti Suzuki,Ciaz,1.5L Zeta At Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,20.28,10.59,5.0,FWD (Front Wheel Drive),BS 6,4,,,
+Maruti Suzuki,Ciaz,1.5L Alpha At Smart Hybrid,Petrol,Sedan,1462 cc,103Bhp@6000rpm,138Nm@4400rpm,20.28,10.99,5.0,FWD (Front Wheel Drive),BS 6,4,,,
+Maruti Suzuki,Ciaz,1.5L Alpha,Diesel,Sedan,1498 cc,94Bhp@4000RPM,225Nm@1500-2250rpm,26.82,11.38,5.0,FWD (Front Wheel Drive),BS IV,6,26.82 km/litre,,Yes
+Maruti Suzuki,Ciaz,1.5L Delta,Diesel,Sedan,1498 cc,94Bhp@4000RPM,225Nm@1500-2250rpm,26.32,9.98,5.0,FWD (Front Wheel Drive),BS IV,6,26032 km/litre,,
+Maruti Suzuki,Ciaz,1.5L Zeta,Diesel,Sedan,1498 cc,94Bhp@4000RPM,225Nm@1500-2250rpm,26.32,11.09,5.0,FWD (Front Wheel Drive),BS IV,6,26.32 km/litre,,Yes
+Skoda,Rapid,1.6 Mpi Ambition,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,15.41,9.99,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Skoda,Rapid,1.5 Tdi Cr Active,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.13,10.06,5.0,FWD (Front Wheel Drive),BS IV,5,14.5 km/litre,,Yes
+Skoda,Rapid,1.6 Mpi Active,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,15.41,8.82,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Skoda,Rapid,1.5 Tdi Cr Ambition,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.13,11.3,5.0,FWD (Front Wheel Drive),BS IV,5,14.5 km/litre,,Yes
+Skoda,Rapid,1.5 Tdi Cr Ambition At,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.72,12.5,5.0,FWD (Front Wheel Drive),BS IV,7,14.5 km/litre,,Yes
+Skoda,Rapid,1.6 Mpi Style At,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,14.84,12.44,5.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Skoda,Rapid,1.5 Tdi Cr Style At,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.72,14.0,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Skoda,Rapid,1.5 Tdi Cr Style,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.13,12.74,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Skoda,Rapid,1.6 Mpi Style,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,15.41,11.16,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Skoda,Rapid,1.6 Mpi Ambition At,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,14.84,10.0,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Skoda,Rapid,Onyx Mt Petrol,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,15.41,9.76,5.0,FWD (Front Wheel Drive),BS IV,5,12 km/litre,,
+Skoda,Rapid,Onyx At Petrol,Petrol,Sedan,1598 cc,105PS@5250rpm,153Nm@3750-3800rpm,14.84,11.0,5.0,FWD (Front Wheel Drive),BS IV,7,12 km/litre,,
+Skoda,Rapid,Onyx Mt Diesel,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.13,11.59,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Skoda,Rapid,Onyx At Diesel,Diesel,Sedan,1498 cc,110PS@4000rpm,250Nm@1500-2500rpm,21.72,12.74,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Fiat,Abarth Punto,1.4 T-Jet,Petrol,Hatchback,1368 cc,145PS@5500rpm,212Nm@2000-4000rpm,16.3,9.81,5.0,FWD (Front Wheel Drive),BS IV,5,17 km/litre,,Yes
+Hyundai,Creta,1.4 Crdi E Plus,Diesel,SUV,1396 cc,90PS@4000rpm,220Nm@1500-2750rpm,21.38,10.0,5.0,FWD (Front Wheel Drive),BS IV,6,21.38 km/litre,,
+Hyundai,Creta,1.6 Vtvt E Plus,Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,10.0,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,1.6 Vtvt Sx,Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,12.33,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,1.6 Vtvt Sx (O),Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,13.94,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,1.6 Vtvt Sx At,Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,13.77,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,1.6 Vtvt Sx Dual Tone,Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,12.87,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,1.4 Crdi S,Diesel,SUV,1396 cc,90PS@4000rpm,220Nm@1500-2750rpm,21.38,11.98,5.0,FWD (Front Wheel Drive),BS IV,6,21.38 km/litre,,
+Hyundai,Creta,1.6 Crdi Sx,Diesel,SUV,1582 cc,128ps@4000rpm,260Nm@1900-2750rpm,19.67,13.67,5.0,FWD (Front Wheel Drive),BS IV,6,17.01 km/litre,,
+Hyundai,Creta,1.6 Crdi Sx (O),Diesel,SUV,1582 cc,128ps@4000rpm,260Nm@1900-2750rpm,19.67,15.44,5.0,FWD (Front Wheel Drive),BS IV,6,17.01 km/litre,,
+Hyundai,Creta,1.6 Crdi Sx At,Diesel,SUV,1582 cc,128ps@4000rpm,260Nm@1900-2750rpm,17.01,15.27,5.0,FWD (Front Wheel Drive),BS IV,6,17.01 km/litre,,
+Hyundai,Creta,1.6 Crdi Sx Dual Tone,Diesel,SUV,1582 cc,128ps@4000rpm,260Nm@1900-2750rpm,19.67,14.21,5.0,FWD (Front Wheel Drive),BS IV,6,17.01 km/litre,,
+Hyundai,Creta,1.6 Crdi S At,Diesel,SUV,1582 cc,128ps@4000rpm,260Nm@1900-2750rpm,17.01,13.36,5.0,FWD (Front Wheel Drive),BS IV,6,17.01 km/litre,,
+Hyundai,Creta,1.6 Vtvt Sx (O) Executive,Petrol,SUV,1591 cc,121bhp@6400rpm,151Nm@4850rpm,15.29,14.23,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,1.6 Crdi Sx (O) Executive,Diesel,SUV,1582 cc,126bhp@4000RPM,260Nm@1900-2750rpm,19.67,15.72,5.0,FWD (Front Wheel Drive),BS IV,6,17.01 km/litre,,
+Hyundai,Creta,1.4 Crdi Ex,Diesel,SUV,1396 cc,90PS@4000rpm,220Nm@1500-2750rpm,21.38,11.07,5.0,FWD (Front Wheel Drive),BS IV,6,21.38 km/litre,,
+Hyundai,Creta,1.6 Vtvt Ex,Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,10.92,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,Sports Edition Petrol,Petrol,SUV,1591 cc,123PS@6400rpm,151Nm@4850rpm,15.29,12.8,5.0,FWD (Front Wheel Drive),BS IV,6,15.29 km/litre,,
+Hyundai,Creta,Sports Edition Diesel,Diesel,SUV,1582 cc,128ps@4000rpm,260Nm@1900-2750rpm,19.67,14.14,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Tata,Harrier,Revotorq Xe,Diesel,SUV,1956 cc,140PS@3750rpm,350Nm@1750-2500rpm,16.7,13.45,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Tata,Harrier,Revotorq Xm,Diesel,SUV,1956 cc,140PS@3750rpm,350Nm@1750-2500rpm,16.7,14.71,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Tata,Harrier,Revotorq Xt,Diesel,Hatchback,1956 cc,140PS@3750rpm,350Nm@1750-2500rpm,16.7,15.91,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Tata,Harrier,Revotorq Xz,Diesel,Hatchback,1956 cc,140PS@3750rpm,350Nm@1750-2500rpm,16.7,17.21,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Tata,Harrier,Revotorq Xz Dual Tone,Diesel,Hatchback,1956 cc,140PS@3750rpm,350Nm@1750-2500rpm,16.7,17.32,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Tata,Harrier,Revotorq Dark Edition,Diesel,Hatchback,1956 cc,140PS@3750rpm,350Nm@1750-2500rpm,16.7,17.31,5.0,FWD (Front Wheel Drive),BS 6,6,,,Yes
+Isuzu,Dmax V-Cross,Standard,Diesel,Pick-up,2499 cc,134PS@3600RPM,320NM@1800-2800RPM,10.3,16.55,5.0,AWD (All Wheel Drive),BS IV,5,7.3 km/litre,,Yes
+Isuzu,Dmax V-Cross,High Z,Diesel,Pick-up,2499 cc,134HP@3600RPM,320NM@1800-2800RPM,10.3,18.07,5.0,AWD (All Wheel Drive),BS IV,5,7.3 km/litre,,Yes
+Isuzu,Dmax V-Cross,Z Prestige,Diesel,Pick-up,1898 cc,150PS@3600rpm,350Nm@1800-2800rpm,10.3,19.99,5.0,AWD (All Wheel Drive),BS IV,6,7.3 km/litre,,Yes
+Mitsubishi,Outlander,2.4L Outlander,Petrol,SUV,2360 cc,167PS@6000RPM,222Nm@4100RPM,9.62,26.93,7.0,AWD (All Wheel Drive),,6,,,
+Mitsubishi,Mercedes-Benz Gla-Class,200 Sport,Petrol,SUV,1991 cc,183PS@5500rpm,300Nm@1200-1400rpm,13.8,34.38,5.0,4WD,BS IV,7,10 km/litre,,Yes
+Mitsubishi,Mercedes-Benz Gla-Class,200 D Style,Diesel,SUV,2143 cc,136PS@4000rpm,300Nm@1600-3000rpm,17.9,32.33,5.0,4WD,BS IV,7,13.4 km/litre,,Yes
+Mitsubishi,Mercedes-Benz Gla-Class,200 D Sport,Diesel,SUV,2143 cc,136PS@4000rpm,300Nm@1600-3000rpm,17.9,35.64,5.0,4WD,BS IV,7,13.4 km/litre,,Yes
+Mitsubishi,Mercedes-Benz Gla-Class,45 Amg 4Matic,Petrol,SUV,1991 cc,360PS@6000rpm,450Nm@2250-5000rpm,13.8,77.85,5.0,4WD,BS IV,7,10.2 km/litre,,Yes
+Mitsubishi,Mercedes-Benz Gla-Class,220 D 4Matic,Diesel,SUV,2143 cc,170PS@4000RPM,350Nm@1400-3400rpm,17.9,38.64,5.0,4WD,BS IV,7,13.4 km/litre,,Yes
+Mitsubishi,Mercedes-Benz Gla-Class,45 Aero Edition,Petrol,SUV,1991 cc,375PS@6000rpm,475Nm@2250-5000rpm,13.8,80.67,5.0,4WD,BS IV,7,10.2 km/litre,,Yes
+Honda,Accord Hybrid,2.0 At,Hybrid,Sedan,1993 cc,145PS@6200rpm,175Nm@4000rpm,23.1,43.21,5.0,FWD (Front Wheel Drive),BS IV,5,21 km/litre,,
+Bmw,5-Series,520D Luxury Line,Diesel,Sedan,1995 cc,190PS@4000rpm,400Nm@1750-2500rpm,18.12,59.3,5.0,RWD (Rear Wheel Drive),BS IV,8,8.4 km/litre,,Yes
+Bmw,5-Series,530D M Sport,Diesel,Sedan,2993 cc,258PS@4000rpm,560Nm@1500-3000rpm,14.69,66.8,5.0,RWD (Rear Wheel Drive),BS IV,8,13.1 km/litre,,Yes
+Bmw,5-Series,530I M Sport,Petrol,Sedan,1998 cc,252PS@5200rpm,350Nm@1450-4800rpm,15.01,59.8,5.0,RWD (Rear Wheel Drive),BS IV,8,15.01 km/litre,,Yes
+Bmw,6-Series,630D Gt Luxury Line,Diesel,Sedan,2993 cc,265PS@4000RPM,620Nm@2000-2500RPM,16.46,68.9,4.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Bmw,6-Series,630D Gt M Sport,Diesel,Sedan,2993 cc,265PS@4000RPM,620Nm@2000-2500RPM,16.46,74.5,4.0,AWD (All Wheel Drive),BS IV,8,,,Yes
+Bmw,6-Series,630I Gt Luxury Line,Petrol,Coupe,4395 cc,450PS@5500rpm,,7.94,64.4,4.0,RWD (Rear Wheel Drive),BS IV,8,4.45 km/litre,,
+Bmw,6-Series,620D Gt Luxury Line,Diesel,Sedan,1995 cc,188PS@4000RPM,400NM@1750rpm,21.76,64.4,4.0,RWD (Rear Wheel Drive),BS IV,8,,,Yes
+Porsche,Macan,S,Petrol,SUV,2995 cc,349PS@5400RPM,480Nm@1360rpm,,85.03,5.0,AWD (All Wheel Drive),BS IV,7,,,Yes
+Porsche,Macan,Base,Petrol,SUV,1984 cc,248PS@5000RPM,370Nm@1600rpm,10.8,69.98,5.0,AWD (All Wheel Drive),BS 6,7,,,Yes
+Jaguar,F-Type,5.0 Convertible R,Petrol,Convertible,5000 cc,495PS@6500RPM,625Nm@2500-5500rpm,,236.59,,,,8,12.05 km/litre,,
+Jaguar,F-Type,5.0 Coupe R,Petrol,Coupe,5000 cc,550PS@6500RPM,680Nm@2500RPM,14.3,221.55,2.0,RWD (Rear Wheel Drive),BS IV,8,7.81 km/litre,,
+Jaguar,F-Type,Svr Coupe,Petrol,Coupe,5000 cc,567PS@6500rpm,700Nm@3500rpm,12.05,265.02,2.0,AWD (All Wheel Drive),BS IV,8,,,
+Jaguar,F-Type,Svr Convertible,Petrol,Convertible,5000 cc,567PS@6500rpm,700Nm@3500rpm,12.05,280.05,2.0,AWD (All Wheel Drive),BS IV,8,,,
+Jaguar,F-Type,2.0L Coupe,Petrol,Coupe,1997 cc,297 bhp @ 5500 rpm,400 Nm @ 1500 rpm,15.3,90.93,2.0,RWD (Rear Wheel Drive),BS IV,8,,,Yes
+Jaguar,F-Type,2.0L Convertible,Petrol,Convertible,1997 cc,297 bhp @ 5500 rpm,400 Nm @ 1500 rpm,,101.45,2.0,RWD (Rear Wheel Drive),BS IV,8,,,Yes
+Jaguar,F-Type,2.0 Convertible R Dynamic,Petrol,Convertible,1997 cc,297 bhp @ 5500 rpm,400 Nm @ 1500 rpm,10.7,104.19,2.0,RWD (Rear Wheel Drive),BS IV,8,,,Yes
+Jaguar,F-Type,2.0 Coupe R Dynamic,Petrol,Coupe,1997 cc,297 bhp @ 5500 rpm,400 Nm @ 1500 rpm,10.85,93.66,2.0,RWD (Rear Wheel Drive),BS IV,8,,,Yes
+Bmw,M5,Competition,Petrol,Sedan,4395 cc,625PS@6000rpm,750Nm@1800-5860rpm,9.8,154.9,4.0,AWD (All Wheel Drive),BS 6,8,,,
+Lexus,Lx 570,V8,Diesel,SUV,5700 cc,380PS@6000rpm,546Nm@1600-2600rpm,18.0,232.9,7.0,FWD (Front Wheel Drive),BS IV,6,18 km/litre,,
+Ferrari,458 Spider,V8,Petrol,"Coupe, Convertible",3902 cc,669PS@8000rpm,760NM@3000rpm,5.5,433.68,2.0,AWD (All Wheel Drive),BS IV,7,3.2 km/litre,,
+Maruti Suzuki R,Wagon,Vxi,Petrol,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,22.5,4.79,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,Vxi Ags,Petrol,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,22.5,5.26,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,1.2L Zxi,Petrol,Hatchback,1197 cc,83PS@6000rpm,1130Nm@4200rpm,21.5,5.48,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,Lxi,Petrol,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,22.5,4.34,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,1.2L Vxi,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,21.5,5.14,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,1.2L Vxi Ags,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,21.5,5.6,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,1.2L Zxi Ags,Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,21.5,5.95,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,Lxi (O),Petrol,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,22.5,4.41,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,Vxi (O),Petrol,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,22.5,4.86,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,1.2L Vxi (O),Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,21.5,5.2,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,1.2L Vxi Ags (O),Petrol,Hatchback,1197 cc,83PS@6000rpm,113Nm@4200RPM,21.5,5.68,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,Vxi Ags (O),Petrol,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,22.5,5.33,5.0,FWD (Front Wheel Drive),BS 6,5,,,
+Maruti Suzuki R,Wagon,Lxi Cng,CNG,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,,5.0,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Maruti Suzuki R,Wagon,Lxi (O) Cng,CNG,Hatchback,998 cc,68PS@5500rpm,90Nm@3500rpm,,5.08,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Tata,Tiago Nrg,1.2L Revotron,Petrol,Crossover,1199 cc,85PS@6000rpm,114NM@3500rpm,23.84,5.95,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Tata,Tiago Nrg,1.05L Revotorq,Diesel,Crossover,1047 cc,70PS@4000rpm,140Nm@1800-3000rpm,27.28,6.9,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Tata,Tiago Nrg,1.2L Revotron Amt,Petrol,Crossover,1199 cc,85PS@6000rpm,114NM@3500rpm,23.84,6.4,5.0,FWD (Front Wheel Drive),BS IV,5,,,
+Mahindra,Nuvosport,N4,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1600-2800rpm,17.21,7.98,7.0,FWD (Front Wheel Drive),BS IV,5,13.8 km/litre,,Yes
+Mahindra,Nuvosport,N6,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1600-2800rpm,17.21,9.06,7.0,FWD (Front Wheel Drive),BS IV,5,13.8 km/litre,,Yes
+Mahindra,Nuvosport,N8,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1600-2800rpm,17.21,9.85,7.0,FWD (Front Wheel Drive),BS IV,5,13.8 km/litre,,Yes
+Mahindra,Nuvosport,N4 +,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1600-2800rpm,17.21,8.32,7.0,FWD (Front Wheel Drive),BS IV,5,13.8 km/litre,,Yes
+Mahindra,Nuvosport,N6 Amt,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1600-2800rpm,16.21,9.72,7.0,FWD (Front Wheel Drive),BS IV,5,12.8 km/litre,,Yes
+Mahindra,Nuvosport,N8 Amt,Diesel,SUV,1493 cc,100PS@3750RPM,240Nm@1600-2800rpm,16.21,10.49,7.0,FWD (Front Wheel Drive),BS IV,5,12.8 km/litre,,Yes
+Nissan,Kicks,Xl Petrol,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,14.23,9.55,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xv Petrol,Petrol,SUV,1498 cc,106PS@5600rpm,142Nm@4000rpm,14.23,10.95,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xl Diesel,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.45,11.09,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xv Diesel,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.45,12.51,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xv Premium,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.45,13.69,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xv Premium (O),Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.45,14.65,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xv Premium (O) Dual Tone,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.45,14.65,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Nissan,Kicks,Xe Diesel,Diesel,SUV,1461 cc,110PS@3850rpm,240Nm@1750rpm,20.45,9.89,5.0,RWD (Rear Wheel Drive),BS 6,6,,,
+Tata,Winger,15S,Diesel,MUV,2200 cc,73.5kW@4000rpm,190Nm@1250-3500rpm,,12.05,16.0,FWD (Front Wheel Drive),BS 6,5,,,
+Hyundai,Kona Electric,Premium,Electric,SUV,,136 bhp,395 Nm,,23.72,4.0,FWD (Front Wheel Drive),,Single Speed Reduction Gear,,,
+Toyota,Camry,Hybrid,Hybrid,Sedan,2487 cc,178PS@5700rpm,221Nm@3600-5200rpm,23.2,37.88,5.0,FWD (Front Wheel Drive),BS IV,,,,
+Audi,A5,Sportback,Diesel,Sedan,1968 cc,190ps @ 3800-4200rpm,400Nm @1750-3000rpm,19.2,60.61,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Land Rover,Discovery,3.0 Hse Diesel,Diesel,SUV,2993 cc,258PS@3750rpm,600Nm@2000rpm,18.0,102.05,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 Se Diesel,Diesel,SUV,2993 cc,258PS@3750rpm,600Nm@2000rpm,18.0,96.89,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 Hse Petrol,Petrol,SUV,2995 cc,394PS@3750rpm,450Nm@3500-5000RPM,9.17,84.34,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 Se Petrol,Petrol,SUV,2995 cc,394PS@3750rpm,450Nm@3500-5000RPM,9.17,80.78,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 S Diesel,Diesel,SUV,2993 cc,258PS@3750rpm,600Nm@2000rpm,18.0,88.77,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 S Petrol,Petrol,SUV,2995 cc,394PS@3750rpm,450Nm@3500-5000RPM,9.17,76.94,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 Hse Luxury Diesel,Diesel,SUV,2993 cc,258PS@3750rpm,600Nm@2000rpm,18.0,108.61,7.0,4WD,BS IV,8,,,Yes
+Land Rover,Discovery,3.0 Hse Luxury Petrol,Petrol,SUV,2995 cc,394PS@3750rpm,450Nm@3500-5000RPM,9.17,89.38,7.0,4WD,BS IV,8,,,Yes
+Lexus,Ls 500H,Luxury,Hybrid,SUV,3456 cc,299PS@6600rpm,350Nm@5100rpm,15.4,182.21,5.0,AWD (All Wheel Drive),BS IV,,,,
+Lexus,Ls 500H,Ultra Luxury,Hybrid,SUV,3456 cc,299PS@6600rpm,350Nm@5100rpm,15.4,187.36,5.0,AWD (All Wheel Drive),BS IV,,,,
+Lexus,Ls 500H,Distinct,Hybrid,SUV,3456 cc,299PS@6600rpm,350Nm@5100rpm,15.4,193.71,5.0,AWD (All Wheel Drive),BS IV,,,,
+Lexus,Rolls-Royce Phantom,Sedan,Petrol,Sedan,6749 cc,460PS@5350rpm,720Nm@3500rpm,23.0,950.0,5.0,RWD (Rear Wheel Drive),BS IV,8,10.2 km/litre,,
+Lexus,Rolls-Royce Phantom,Ewb,Petrol,Sedan,6749 cc,460PS@5350rpm,720Nm@3500rpm,23.0,754.0,5.0,RWD (Rear Wheel Drive),BS IV,8,10.2 km/litre,,
+Fiat,Punto Evo,Dynamic 1.2,Petrol,Hatchback,1172 cc,68PS@6000rpm,96Nm@2500RPM,15.7,5.36,5.0,FWD (Front Wheel Drive),BS IV,5,15.8 km/litre,,
+Fiat,Punto Evo,Active Multijet 1.3,Diesel,Hatchback,1172 cc,76PS@4000RPM,197Nm@1750RPM,20.5,6.31,5.0,FWD (Front Wheel Drive),BS IV,,"21,2 km/litre",,
+Fiat,Punto Evo,Dynamic Multijet 1.3,Diesel,Hatchback,1248 cc,76PS@4000RPM,197Nm@1750RPM,20.3,6.93,5.0,FWD (Front Wheel Drive),BS IV,,"21,2 km/litre",,
+Fiat,Punto Evo,Emotion Multijet 1.3,Diesel,Hatchback,1248 cc,76PS@4000RPM,197Nm@1750RPM,21.2,7.48,5.0,FWD (Front Wheel Drive),BS IV,5,"21,2 km/litre",,Yes
+Toyota,Yaris,J,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,9.4,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,G,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,10.55,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,V,Petrol,Sedan,1498 cc,107PS@6000rpm,140Nm@4200rpm,17.1,11.74,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,Vx Cvt,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.8,14.18,5.0,FWD (Front Wheel Drive),BS IV,7,,,
+Toyota,Yaris,G Cvt,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.8,11.75,5.0,FWD (Front Wheel Drive),BS IV,7,,,
+Toyota,Yaris,J Cvt,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.8,10.1,5.0,FWD (Front Wheel Drive),BS IV,7,,,
+Toyota,Yaris,V Cvt,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.8,12.94,5.0,FWD (Front Wheel Drive),BS IV,7,,,
+Toyota,Yaris,Vx,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,12.96,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,V (O),Petrol,Sedan,1498 cc,107PS@6000rpm,140Nm@4200rpm,17.1,11.97,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,J (O),Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,8.76,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,G (O),Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,9.74,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,J (O) Cvt,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,9.35,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,G (O) Cvt,Petrol,Sedan,1496 cc,107PS@6000rpm,140Nm@4200rpm,17.1,10.83,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Toyota,Yaris,V (O) Cvt,Petrol,Sedan,1498 cc,107PS@6000rpm,140Nm@4200rpm,17.1,13.17,5.0,FWD (Front Wheel Drive),BS IV,6,,,
+Skoda,Octavia,Ambition 1.4 Tsi,Petrol,Sedan,1395 cc,140PS@6000RPM,250Nm@1500-3500rpm,16.7,16.0,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Ambition 2.0 Tdi Cr,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,21.0,18.0,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Style 1.4 Tsi,Petrol,Sedan,1395 cc,140PS@6000RPM,250Nm@1500-3500rpm,16.7,19.0,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Style 1.8 Tsi At,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,15.1,20.6,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Skoda,Octavia,Style 2.0 Tdi Cr,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,21.0,20.8,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Style 2.0 Tdi Cr At,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,19.5,23.0,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,L & K 1.8 Tsi At,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,15.1,23.6,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Skoda,Octavia,L & K 2.0 Tdi Cr At,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,19.5,23.6,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Corporate Edition 1.4 Tsi,Petrol,Sedan,1395 cc,140PS@6000RPM,250Nm@1500-3500rpm,16.7,15.49,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Corporate Edition 2.0 Tdi,Diesel,Sedan,1968 cc,141PS@4000rpm,320Nm@1750-3000rpm,21.0,16.99,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Octavia,Onyx 1.8 Tsi Dsg,Petrol,Sedan,1798 cc,180PS@6200RPM,250NM@1250-5000rpm,15.1,20.0,5.0,FWD (Front Wheel Drive),BS IV,7,,,Yes
+Skoda,Octavia,Onyx 2.0 Tdi Dsg,Diesel,Sedan,1968 cc,143PS@4000rpm,320Nm@1750-3000rpm,19.5,22.0,5.0,FWD (Front Wheel Drive),BS IV,6,,,Yes
+Skoda,Mercedes-Benz Glc,200 Progressive,Petrol,SUV,1991 cc,197PS@5500-6100rpm,320Nm@1650-4000rpm,13.51,52.75,5.0,RWD (Rear Wheel Drive),BS 6,9,,,Yes
+Skoda,Mercedes-Benz Glc,220D 4Matic Progressive,Diesel,SUV,1950 cc,194PS@3800rpm,400Nm@1600-2800RPM,18.18,57.75,5.0,AWD (All Wheel Drive),BS 6,9,,,Yes
+Porsche,Cayenne Coupe,Base,Petrol,,2995 cc,340PS@5300-6400,450Nm@1340-5300,11.6,131.51,,AWD (All Wheel Drive),BS 6,8,,,Yes
+Porsche,Cayenne Coupe,Turbo,Petrol,,2995 cc,550PS@5750-6000,770Nm@2000-4500,15.3,197.63,,AWD (All Wheel Drive),BS 6,8,,,Yes
+Mahindra,Verito,1.5 D2,Diesel,Sedan,1461 cc,65PS@4000rpm,160Nm@2000rpm,21.0,7.48,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Mahindra,Verito,1.5 D4 Bs-Iv,Diesel,Sedan,1461 cc,65PS@4000rpm,160Nm@2000rpm,21.0,7.73,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Mahindra,Verito,1.5 D6 Bs-Iv,Diesel,Sedan,1461 cc,120PS@4000RPM,280Nm@2400-2800rpm,21.0,8.45,5.0,FWD (Front Wheel Drive),BS IV,5,18 km/litre,,Yes
+Mitsubishi,Pajero Sport,2.5 Mt,Diesel,SUV,2477 cc,178PS@4000rpm,400Nm@2000rpm,10.77,29.04,7.0,RWD (Rear Wheel Drive),BS IV,5,6.5 km/litre,,Yes
+Mitsubishi,Pajero Sport,2.5 At,Diesel,SUV,2477 cc,178PS@4000rpm,350Nm@1800-3500rpm,10.77,28.36,7.0,RWD (Rear Wheel Drive),BS IV,5,6.5 km/litre,,Yes
+Mitsubishi,Pajero Sport,Limited Edition,Diesel,SUV,2477 cc,178PS@4000rpm,400Nm@2000-2500rpm,10.77,29.53,7.0,4WD,BS IV,5,6.5 km/litre,,Yes
+Mitsubishi,Pajero Sport,Select Plus Mt,Diesel,SUV,2477 cc,178PS@4000rpm,400Nm@2000rpm,10.77,29.93,7.0,RWD (Rear Wheel Drive),BS IV,5,6.5 km/litre,,Yes
+Mitsubishi,Pajero Sport,Select Plus At,Diesel,SUV,2477 cc,178PS@4000rpm,350Nm@1800-3500rpm,10.77,29.52,7.0,RWD (Rear Wheel Drive),BS IV,5,6.5 km/litre,,Yes
+Bentley,Flying Spur,V8,Petrol,Sedan,3993 cc,507PS@6000rpm,660NM@1700rpm,4.0,341.67,4.0,AWD (All Wheel Drive),BS IV,8,2 km/litre,,Yes
+Bentley,Flying Spur,W12,Petrol,Sedan,5998 cc,616PS@6100rpm,800Nm@1600-6100rpm,4.0,393.82,4.0,AWD (All Wheel Drive),BS IV,8,2 km/litre,,Yes
+Honda,City,Sv Mt Petrol,Petrol,Sedan,1497 cc,119PS@6600rpm,145Nm@4600rpm,17.4,9.91,5.0,FWD (Front Wheel Drive),BS 6,5,14.3 km/litre,,
+Honda,City,V Mt Petrol,Petrol,Sedan,1497 cc,119PS@6600rpm,145Nm@4600rpm,17.8,10.66,5.0,FWD (Front Wheel Drive),BS 6,5,14.3 km/litre,,
+Honda,City,Vx Mt Petrol,Petrol,Sedan,1497 cc,119PS@6600rpm,145Nm@4600rpm,17.4,11.82,5.0,FWD (Front Wheel Drive),BS 6,5,14.3 km/litre,,
+Honda,City,Vx Cvt Petrol,Petrol,Sedan,1497 cc,119PS@6600rpm,145Nm@4600rpm,18.0,13.12,5.0,FWD (Front Wheel Drive),BS 6,5,14.3 km/litre,,
+Honda,City,Sv Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.6,11.11,5.0,FWD (Front Wheel Drive),BS IV,6,22.6 km/litre,,Yes
+Honda,City,V Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.6,11.91,5.0,FWD (Front Wheel Drive),BS IV,6,22.6 km/litre,,Yes
+Honda,City,Vx Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.1,13.02,5.0,FWD (Front Wheel Drive),BS IV,6,22.6 km/litre,,Yes
+Honda,City,Zx Mt Diesel,Diesel,Sedan,1498 cc,100PS@3600rpm,200Nm@1750rpm,25.1,14.21,5.0,FWD (Front Wheel Drive),BS IV,6,22.6 km/litre,,Yes
+Honda,City,Zx Cvt Petrol,Petrol,Sedan,1497 cc,119PS@6600rpm,145Nm@4600rpm,22.6,14.31,5.0,FWD (Front Wheel Drive),BS 6,5,18 km/litre,,
+Honda,City,V Cvt Petrol,Petrol,Sedan,1497 cc,119PS@6600rpm,145Nm@4600rpm,17.8,12.01,5.0,FWD (Front Wheel Drive),BS 6,5,14.3 km/litre,,
+Mitsubishi,Montero,3.2 At,Diesel,SUV,3200 cc,202ps@3800rpm,441Nm@2000rpm,11.56,68.63,7.0,AWD (All Wheel Drive),BS IV,5,8.25 km/litre,,Yes
